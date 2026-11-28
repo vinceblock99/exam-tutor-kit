@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Part 2: Business Tax Preparation",
+    "difficulty": 4,
+    "question": "A cash-method contractor receives a $50,000 advance payment in December 2025 for construction work substantially performed in 2026. Under the general rule for advance payments for services, when is this income recognized?",
+    "options": {
+      "A": "Entirely in 2025, the year of receipt, with no deferral available for an advance payment under the applicable rules",
+      "B": "Always entirely in 2026, the year the work is performed, regardless of receipt date or the taxpayer's accounting method",
+      "C": "Under the advance-payment deferral rules, which can allow limited deferral tied to the taxpayer's financial statement treatment",
+      "D": "Half in 2025 and half in 2026, applying a mandatory 50/50 split required of every advance payment for services"
+    },
+    "answer": "C",
+    "explanation": "Advance payments for services generally follow specific deferral rules under the code that can allow limited deferral of the recognized portion to the next tax year when the taxpayer also uses that treatment for its applicable financial statement, rather than a blanket rule that cash-method income is always taxed immediately or always deferred to the performance year. There is no mandatory 50/50 split, and the outcome depends on the taxpayer's accounting method and whether the deferral method's conditions are met, not a one-size-fits-all rule."
+  },
+  {
+    "n": 2,
+    "domain": "Part 2: Business Entities and Considerations",
+    "difficulty": 3,
+    "question": "Founders transfer appreciated property to a new corporation solely for its stock and end up controlling 85% of it. Is gain recognized?",
+    "options": {
+      "A": "Yes, gain is recognized on every incorporation transaction regardless of the ownership percentage the founders retain afterward",
+      "B": "Yes, unless the newly formed corporation is organized outside the United States",
+      "C": "No, and their stock basis is stepped up to the property's fair market value",
+      "D": "No — Section 351 defers gain when transferors of property receive stock and control 80% or more immediately after"
+    },
+    "answer": "D",
+    "explanation": "Section 351 makes incorporation tax-neutral: property for stock with 80% control immediately after means no recognized gain, with carryover basis preserving it for later — never a step-up to fair market value. Gain recognition on every incorporation and a foreign-incorporation exception both misstate the control test, which turns on the 80% threshold, not on where the corporation is organized."
+  },
+  {
+    "n": 3,
+    "domain": "Part 3: Practices and Procedures",
+    "difficulty": 2,
+    "question": "An EA is found to have willfully evaded her own taxes. Which office acts, and what sanctions are on the table?",
+    "options": {
+      "A": "No office has jurisdiction, since an EA's personal tax matters stay private",
+      "B": "The IRS Office of Professional Responsibility — censure, suspension, disbarment from practice, and monetary penalties",
+      "C": "The state bar association where the enrolled agent resides",
+      "D": "The United States Tax Court, which holds independent authority to impose a jail sentence for willful tax evasion by a licensed practitioner"
+    },
+    "answer": "B",
+    "explanation": "OPR enforces Circular 230; willful failure to comply with one's own tax obligations is disreputable conduct supporting censure, suspension or disbarment, plus monetary penalties — an EA's own compliance is squarely within OPR's reach, not private. A state bar has no authority over an enrolled agent's IRS practice status, and criminal prosecution with jail time is a separate track through the courts, not a Tax Court sanction."
+  },
+  {
+    "n": 4,
+    "domain": "Part 3: Representation before the IRS",
+    "difficulty": 4,
+    "question": "An enrolled agent receives a Revenue Agent Report (RAR) proposing a $22,000 deficiency along with a 30-day letter. What does the 30-day letter give the taxpayer the opportunity to do?",
+    "options": {
+      "A": "Request an Appeals conference to contest the proposed adjustments before a formal notice of deficiency is issued",
+      "B": "Pay the proposed deficiency in full within 30 days or automatically forfeit all further appeal or Tax Court rights",
+      "C": "File a Tax Court petition directly, since the 30-day letter itself functions as the formal notice of deficiency",
+      "D": "Request an extension of the assessment statute of limitations, which is the sole purpose of the 30-day letter"
+    },
+    "answer": "A",
+    "explanation": "A 30-day letter transmits the examiner's proposed adjustments and gives the taxpayer 30 days to request an Appeals conference before the IRS issues a formal notice of deficiency — it is an administrative off-ramp to Appeals, not itself the notice of deficiency that starts the Tax Court petition clock. The taxpayer does not automatically lose all appeal rights by not paying within 30 days, filing a Tax Court petition requires the later statutory notice of deficiency instead, and the letter's purpose is to offer an Appeals conference, not to request a statute extension."
+  },
+  {
+    "n": 5,
+    "domain": "Part 3: Specific Areas of Representation",
+    "difficulty": 2,
+    "question": "The IRS issues a Final Notice of Intent to Levy. How long does the taxpayer have to request a Collection Due Process hearing?",
+    "options": {
+      "A": "30 days",
+      "B": "10 days",
+      "C": "One year",
+      "D": "There is no hearing right once a final notice has been issued"
+    },
+    "answer": "A",
+    "explanation": "The Collection Due Process request window is 30 days from the final notice, not 10 days and not a full year; a timely request pauses levy action and preserves Tax Court review. Missing the window leaves only an equivalent hearing with weaker protections — the hearing right exists, but only if the deadline is met."
+  },
+  {
+    "n": 6,
+    "domain": "Part 2: Specialized Returns and Taxpayers",
+    "difficulty": 3,
+    "question": "A taxpayer rents out a single room in her primary residence for 10 days during 2025 while she also lived in the home the rest of the year, and rental use never exceeded 14 days for the year. How is the rental income treated?",
+    "options": {
+      "A": "It must be fully reported as rental income on Schedule E, with the associated expenses deducted in the ordinary way",
+      "B": "It is excluded from gross income entirely, and none of the related rental expenses are deductible, under the minimal-rental rule",
+      "C": "Half of the rental income is reported and half is excluded, applying a rule unique to rentals of fourteen days or fewer",
+      "D": "It is reported as self-employment income subject to SE tax because a portion of the home was rented out to strangers"
+    },
+    "answer": "B",
+    "explanation": "A dwelling unit used as a residence and rented for fewer than 15 days during the year falls under the minimal-rental-use rule: the rental income is excluded from gross income entirely, and correspondingly no rental expenses tied to that use are deductible. There is no requirement to report the income on Schedule E in this situation, no 50/50 reporting split exists for this rule, and short-term incidental room rental does not convert the income into self-employment earnings."
+  },
+  {
+    "n": 7,
+    "domain": "Part 1: Deductions and Credits",
+    "difficulty": 3,
+    "question": "A taxpayer donates a used car with a $6,000 fair market value to a qualified charity, which sells the car at auction for $4,200 without using it or materially improving it. How much may the taxpayer deduct?",
+    "options": {
+      "A": "$6,000, the full fair market value the taxpayer believed the car was worth at the time of the gift",
+      "B": "$3,000, a flat cap that applies to every noncash charitable contribution regardless of the asset",
+      "C": "Nothing, because vehicle donations to charity stopped qualifying for a federal income tax deduction after tax year 2005 under the old rules",
+      "D": "$4,200 — the deduction for a donated vehicle sold by the charity without significant use is limited to the gross proceeds from that sale"
+    },
+    "answer": "D",
+    "explanation": "When a charity sells a donated vehicle without significant intervening use or material improvement, the donor's deduction is limited to the gross proceeds of that sale — here $4,200 — and the charity must furnish Form 1098-C substantiating the amount. The full pre-sale fair market value is not automatically deductible, there is no flat $3,000 cap on noncash gifts generally, and vehicle donations remain deductible under these special substantiation rules rather than being barred entirely."
+  },
+  {
+    "n": 8,
+    "domain": "Part 1: Income and Assets",
+    "difficulty": 3,
+    "question": "Stock bought on March 10 of one year is sold on March 10 of the next. Is the gain long-term or short-term?",
+    "options": {
+      "A": "Long-term, because holding through the one-year anniversary date satisfies the more-than-one-year requirement",
+      "B": "Long-term only if the sale occurs after the market opens on the anniversary date, per the trade-date convention",
+      "C": "Short-term — the holding period must EXCEED one year, and it is exactly one year",
+      "D": "Short-term or long-term at the taxpayer's election, since the code allows either treatment on anniversary-date sales"
+    },
+    "answer": "C",
+    "explanation": "Long-term treatment requires holding MORE than one year; a sale on the purchase-date anniversary is exactly one year and stays short-term regardless of when during that day the trade executes. Selling one day later would flip it to long-term, and there is no elective treatment for anniversary-date sales — the holding period is a bright-line rule, not a choice."
+  },
+  {
+    "n": 9,
+    "domain": "Part 1: Taxation",
+    "difficulty": 3,
+    "question": "For a taxpayer whose prior-year AGI was over $150,000, which estimated-payment safe harbor avoids an underpayment penalty?",
+    "options": {
+      "A": "Paying 100% of the prior year's tax, the threshold that applied before her income crossed $150,000",
+      "B": "Paying half of the current year's projected tax liability in four equal installments",
+      "C": "No safe harbor is available once prior-year AGI exceeds $150,000",
+      "D": "Paying 110% of the prior year's tax (or 90% of the current year's)"
+    },
+    "answer": "D",
+    "explanation": "The prior-year safe harbor is 100% of last year's tax — but it rises to 110% when prior-year AGI exceeded $150,000. The alternative 90%-of-current-year harbor is income-blind and stays available at any income level, and the 100% figure only applies below that $150,000 line, which is exactly the trap for a high earner who quotes it."
+  },
+  {
+    "n": 10,
+    "domain": "Part 1: Preliminary Work with Taxpayer Data",
+    "difficulty": 3,
+    "question": "A client tells the preparer she received a letter from the IRS two years ago proposing additional tax for an underreported 1099-DIV, which she never responded to. During preliminary work this year, what should the preparer do with that information?",
+    "options": {
+      "A": "Review the prior IRS correspondence and any resulting account changes, since it can affect current-year balances or an open audit the new return should reflect",
+      "B": "Disregard it completely, since any IRS letter more than one year old has no bearing on the current return",
+      "C": "Advise the client that the notice automatically voids the two most recently filed returns and both must be redone",
+      "D": "File only an amended return for the year the letter addressed, treating this year's preliminary work as entirely unrelated to that old correspondence"
+    },
+    "answer": "A",
+    "explanation": "Preliminary work includes reviewing previous IRS correspondence with the taxpayer, because an unresolved proposed-adjustment notice can mean assessed tax, accruing penalties and interest, or an open examination that affects the client's current account and should inform this year's return. A notice does not expire simply because a year has passed, it does not automatically void unrelated returns, and while an amended return may eventually be needed for the notice year, the current year's preliminary work should still account for the open issue rather than treat it as unrelated."
+  },
+  {
+    "n": 11,
+    "domain": "Part 3: Filing Process",
+    "difficulty": 4,
+    "question": "A tax preparation firm's office was burglarized, and a laptop containing unencrypted client Social Security numbers and financial data was stolen. What does the IRS expect of a preparer regarding data security in a situation like this?",
+    "options": {
+      "A": "Nothing further once local police are notified; the IRS has no expectations regarding a preparer's own data security",
+      "B": "The preparer must immediately and permanently stop preparing returns for the affected clients only, with no other obligation",
+      "C": "A written security plan is expected, and a breach should trigger an incident response that includes notifying the IRS",
+      "D": "Data security expectations apply only to firms with more than one hundred employees, never to small or solo practices"
+    },
+    "answer": "C",
+    "explanation": "Paid preparers are expected to maintain safeguards for taxpayer data — including a written information security plan under the FTC Safeguards Rule as applied to tax preparers — and a theft or breach involving client data should trigger an incident response that includes notifying the IRS (through the Stakeholder Liaison and other established channels) in addition to any state or local requirements. This expectation is not limited to notifying police, it does not require permanently dropping the affected clients, and it applies to preparers of all sizes, not only large firms."
+  },
+  {
+    "n": 12,
+    "domain": "Part 1: Advising the Individual Taxpayer",
+    "difficulty": 1,
+    "question": "An early-career taxpayer wants retirement contributions that are taxed now but withdrawn tax-free later. Which account matches?",
+    "options": {
+      "A": "A traditional deductible IRA, which also taxes contributions going in",
+      "B": "A Roth IRA — after-tax contributions, qualified distributions tax-free",
+      "C": "A 401(k) with pre-tax deferrals, taxed again when the funds are withdrawn",
+      "D": "A taxable brokerage account, where gains are taxed annually as realized"
+    },
+    "answer": "B",
+    "explanation": "Roth accounts flip the traditional deal: no deduction now, but qualified distributions — after five years and age 59½ — emerge tax-free, and Roth IRAs impose no lifetime RMDs on the owner. A traditional deductible IRA does the opposite (deduct now, tax later, not both), a 401(k)'s pre-tax deferrals are taxed once on withdrawal rather than twice, and a taxable brokerage account offers no such deferral at all."
+  },
+  {
+    "n": 13,
+    "domain": "Part 1: Specialized Returns for Individuals",
+    "difficulty": 3,
+    "question": "A U.S. citizen held $12,000 in a foreign bank account at its highest point during 2025 and also has a separate foreign brokerage account. Which international reporting requirement is triggered, and by which form?",
+    "options": {
+      "A": "No reporting is required at all, since each individual account stayed under the $50,000 foreign-asset threshold",
+      "B": "Only Form 8938 applies, since FBAR reaches only accounts held at banks physically located outside North America",
+      "C": "FinCEN Form 114, the FBAR, since aggregate foreign account value exceeded $10,000 at some point during the year",
+      "D": "Reporting is required only if the accounts together earned more than $600 of interest, matching the 1099-INT rule"
+    },
+    "answer": "C",
+    "explanation": "FBAR reporting on FinCEN Form 114 is triggered once the aggregate value of a U.S. person's foreign financial accounts exceeds $10,000 at any time during the year, which this taxpayer's combined bank and brokerage holdings do — Form 8938 has its own, separate and typically higher dollar thresholds and different filing rules, so the two are not interchangeable. FBAR is not limited to non-North American banks, and it does not depend on how much interest an account earned; it is triggered by aggregate account value."
+  },
+  {
+    "n": 14,
+    "domain": "Part 2: Business Tax Preparation",
+    "difficulty": 2,
+    "question": "What does the qualified business income (QBI) deduction offer owners of pass-through businesses?",
+    "options": {
+      "A": "Complete exemption from federal tax on all business income earned by the owner, regardless of the entity's total annual revenue",
+      "B": "A credit equal to the payroll taxes the business paid during the year",
+      "C": "Nothing for pass-through owners; the deduction is reserved for C corporations",
+      "D": "A deduction of up to 20% of qualified business income, subject to income-based limits and service-business restrictions"
+    },
+    "answer": "D",
+    "explanation": "The QBI deduction gives sole proprietors, partners and S shareholders up to 20% of qualified business income, with wage/property limits and specified-service phase-outs at higher incomes. It is not a full exemption from tax on business income, and it is a deduction rather than a credit for payroll taxes paid. It is aimed at pass-through owners, not C corporations, which instead received a flat rate cut and have no QBI deduction."
+  },
+  {
+    "n": 15,
+    "domain": "Part 2: Business Entities and Considerations",
+    "difficulty": 4,
+    "question": "A controlled group of two corporations under common ownership wants to know why the IRS cares about their controlled-group status when computing certain tax benefits. What is the main consequence of controlled-group treatment?",
+    "options": {
+      "A": "Certain benefits, like the Section 179 dollar limit, must generally be shared among all members rather than claimed in full by each corporation",
+      "B": "Controlled-group status has no federal tax effect and exists purely for securities-law disclosure purposes only",
+      "C": "Controlled-group treatment consolidates the corporations into filing one single combined income tax return each year automatically",
+      "D": "Controlled-group status matters solely for determining eligibility to elect S corporation status, never for C corporations"
+    },
+    "answer": "A",
+    "explanation": "Controlled-group rules exist so that related corporations cannot multiply per-entity tax benefits by splitting into several nominally separate companies — group members generally must share limits like the Section 179 expensing cap rather than each claiming a full separate amount. Controlled-group status is not purely a securities-disclosure concept, it does not by itself force a single combined income tax return the way an affiliated group's consolidated election does, and it is relevant well beyond S corporation eligibility questions."
+  },
+  {
+    "n": 16,
+    "domain": "Part 3: Practices and Procedures",
+    "difficulty": 1,
+    "question": "Which practitioners hold UNLIMITED rights to practice before the IRS?",
+    "options": {
+      "A": "Anyone who has registered for and holds a valid PTIN",
+      "B": "Enrolled agents, CPAs, and attorneys",
+      "C": "Attorneys admitted to practice in the taxpayer's home state",
+      "D": "Annual Filing Season Program participants, for any return they prepared"
+    },
+    "answer": "B",
+    "explanation": "The unlimited-practice trio is EAs, CPAs and attorneys — any taxpayer, any matter, any IRS office. A PTIN alone permits paid preparation, not representation; an attorney's state bar admission does not by itself grant IRS practice rights; and AFSP participants hold only limited rights for returns they personally prepared, not unlimited representation."
+  },
+  {
+    "n": 17,
+    "domain": "Part 3: Representation before the IRS",
+    "difficulty": 3,
+    "question": "A taxpayer signs Form 2848 naming his enrolled agent as representative but leaves the 'acts authorized' section listing only 'income tax, Form 1040, 2024.' The IRS later proposes an adjustment to the taxpayer's 2023 return. May the EA represent him on the 2023 matter using that same form?",
+    "options": {
+      "A": "Yes, once a Form 2848 is on file for one year it authorizes representation on every other tax year for that taxpayer too",
+      "B": "No, since power of attorney authority is limited to the specific matters, forms, and years actually listed on the form",
+      "C": "Yes, because power of attorney authority extends automatically to the three years immediately preceding the year listed",
+      "D": "No representation is possible until the taxpayer physically appears at the IRS office to reauthorize it verbally"
+    },
+    "answer": "B",
+    "explanation": "A Form 2848 grants authority only for the specific matters, tax forms, and periods described on the form itself, so authority for 2024 income tax does not carry over to a 2023 adjustment — the practitioner needs a new or amended power of attorney naming 2023 to represent the client on that year. Filing one Form 2848 does not create blanket authority for all years, there is no automatic three-year look-back extension, and a new written authorization (not a verbal in-person reauthorization) is what is actually required."
+  },
+  {
+    "n": 18,
+    "domain": "Part 3: Specific Areas of Representation",
+    "difficulty": 3,
+    "question": "A taxpayer discovers an overpayment. Within what period must the refund claim be filed?",
+    "options": {
+      "A": "One year from the date the taxpayer discovers the overpayment",
+      "B": "Any time at all, since refund claims carry no statute of limitations",
+      "C": "The later of three years from filing the return or two years from paying the tax",
+      "D": "Five years from the return's original due date, regardless of when it was filed"
+    },
+    "answer": "C",
+    "explanation": "The refund window is the later of three-years-from-filing or two-years-from-payment, with recovery capped by look-back rules tied to which prong applies — it is not open-ended and does not run from the date of discovery. A flat five-year rule from the original due date does not describe the actual two-prong statute."
+  },
+  {
+    "n": 19,
+    "domain": "Part 2: Specialized Returns and Taxpayers",
+    "difficulty": 4,
+    "question": "A farmer elects income averaging (Schedule J) for a year with unusually high farm income compared to the prior three years. What does income averaging generally accomplish?",
+    "options": {
+      "A": "It permanently reduces the farmer's reportable farm income for future years by the amount that was averaged this year",
+      "B": "It defers payment of the tax owed on farm income for three years, with no change to the total amount ultimately due",
+      "C": "It applies only to farmers who also separately qualify for the disaster-area casualty loss provisions that same year",
+      "D": "It spreads elected current-year farm income over the prior three base years, which can lower the current year's tax"
+    },
+    "answer": "D",
+    "explanation": "Farm income averaging under Schedule J lets an eligible farmer treat an elected amount of the current year's farm income as if it had been earned evenly across the prior three base years, which can reduce the current year's tax bill when those base years were taxed in lower brackets — it changes how the current year's tax is computed, not future years' income. It does not defer payment with the amount due unchanged, and it is not conditioned on also having a disaster-area casualty loss in the same year."
+  },
+  {
+    "n": 20,
+    "domain": "Part 1: Deductions and Credits",
+    "difficulty": 3,
+    "question": "A taxpayer's home was damaged by a tornado that the President declared a federal disaster. Her homeowner's insurance reimbursed part of the loss. May she deduct the unreimbursed portion as a casualty loss?",
+    "options": {
+      "A": "Yes — nonbusiness casualty losses remain deductible when they occur in a presidentially declared disaster area, subject to the per-event and AGI floors",
+      "B": "No, since the 2017 law changes eliminated the personal casualty loss deduction in every circumstance nationwide, with no disaster-area exception written into the statute",
+      "C": "Yes, but only if she declines every dollar of insurance reimbursement and pays for the repairs entirely herself",
+      "D": "Yes, and the full unreimbursed loss is deductible with no floor or reduction of any kind"
+    },
+    "answer": "A",
+    "explanation": "Personal casualty and theft losses are generally suspended for 2018 through 2025, but Congress carved out an exception for losses attributable to a federally declared disaster, which remain deductible after subtracting a $100-per-event floor and 10% of AGI. The deduction is not barred outright, accepting an insurance reimbursement does not forfeit the exception (the reimbursement simply reduces the deductible loss), and the per-event and AGI floors still apply rather than allowing the full amount."
+  },
+  {
+    "n": 21,
+    "domain": "Part 1: Income and Assets",
+    "difficulty": 2,
+    "question": "A taxpayer sells stock at a loss and buys the identical stock back 20 days later. What happens to the loss?",
+    "options": {
+      "A": "Disallowed as a wash sale — the repurchase was within 30 days — and added to the new shares' basis",
+      "B": "Fully deductible this year, because the wash-sale rule applies only to repurchases within the same calendar month",
+      "C": "Deductible at half its value, with the remainder carried forward under the wash-sale rule",
+      "D": "Disallowed with no basis adjustment, since a repurchase inside the wash-sale window forfeits the loss for good"
+    },
+    "answer": "A",
+    "explanation": "Buying substantially identical securities within 30 days before or after a loss sale triggers the wash-sale rule: the loss is disallowed now but preserved by increasing the replacement shares' basis. The 30-day window is measured in days, not calendar months, the loss is not split in half, and it is deferred into the new basis rather than lost permanently."
+  },
+  {
+    "n": 22,
+    "domain": "Part 1: Taxation",
+    "difficulty": 4,
+    "question": "A member of the clergy receives a $30,000 salary plus a $12,000 parsonage allowance that his church designated in advance, spent entirely on housing costs within the allowance limit. How does income tax treatment of the allowance differ from its treatment under SECA self-employment tax rules?",
+    "options": {
+      "A": "Excluded from both income tax and self-employment tax, since a properly designated clergy housing allowance is entirely tax-free in every respect",
+      "B": "Included in income tax as ordinary salary, but excluded from self-employment tax entirely because it is treated as a housing benefit rather than wages",
+      "C": "Included in both income tax and self-employment tax in full, since the church's advance designation has no legal effect on taxability",
+      "D": "Excluded from income tax to the extent used for housing and not more than fair rental value, but still included in net earnings from self-employment for SE tax purposes"
+    },
+    "answer": "D",
+    "explanation": "A properly designated parsonage allowance is excluded from federal income tax up to the lesser of the amount used for housing or the home's fair rental value, but the clergy member's dual status still counts that allowance in net earnings from self-employment for SE tax purposes. It is therefore not exempt from both taxes. Reading it as taxable for income tax but excluded from SE tax reverses the actual treatment. The church's designation is what makes the income-tax exclusion available in the first place, so saying it has no legal effect is wrong."
+  },
+  {
+    "n": 23,
+    "domain": "Part 1: Preliminary Work with Taxpayer Data",
+    "difficulty": 2,
+    "question": "To claim a child as a qualifying child, which set of tests must be met?",
+    "options": {
+      "A": "A biological relationship confirmed by a birth certificate or DNA test, with no other requirement",
+      "B": "Relationship, age, residency, support, and joint-return tests",
+      "C": "The child's gross income limit and the parent's citizenship status",
+      "D": "Satisfying two of five listed factors, the taxpayer's choice of which two"
+    },
+    "answer": "B",
+    "explanation": "A qualifying child must satisfy relationship, age (under 19, or 24 if a full-time student, or any age if disabled), residency (more than half the year), support (the child didn't provide over half their own), and not file a joint return except for refund. All five must hold — they are conjunctive tests, not a menu; the gross-income limit belongs to the qualifying-RELATIVE test instead."
+  },
+  {
+    "n": 24,
+    "domain": "Part 3: Filing Process",
+    "difficulty": 3,
+    "question": "A preparer files 60 individual returns per year, all on paper at clients' insistence — without collecting any waivers. What rule is being ignored?",
+    "options": {
+      "A": "No rule is violated, since a preparer may freely choose the filing method",
+      "B": "A cap limiting any one tax return preparer to no more than fifty individual returns filed on paper each season",
+      "C": "The e-file mandate — specified preparers filing more than 10 covered returns must file electronically, with documented client opt-outs",
+      "D": "A requirement that applies only to returns prepared for corporations"
+    },
+    "answer": "C",
+    "explanation": "Specified tax return preparers expecting to file more than 10 covered returns must e-file; a client's genuine preference for paper is honored through a documented election, not the preparer's free choice. There is no 50-return cap, and the mandate reaches individual returns, not only corporate ones — sixty paper returns with no waivers is a mandate violation."
+  },
+  {
+    "n": 25,
+    "domain": "Part 1: Advising the Individual Taxpayer",
+    "difficulty": 2,
+    "question": "A single taxpayer sells her main home, owned and occupied for 6 of the last 8 years, with a $200,000 gain. How much is taxable?",
+    "options": {
+      "A": "All $200,000, because the Section 121 exclusion applies only to married couples filing jointly",
+      "B": "Nothing — the gain is within the $250,000 Section 121 exclusion",
+      "C": "Half of the gain, with the untaxed portion added back when she next sells a home",
+      "D": "It is deferred only if she buys a costlier home within two years of the sale"
+    },
+    "answer": "B",
+    "explanation": "Section 121 excludes up to $250,000 of main-home gain for a single filer ($500,000 for joint filers) when the two-of-five-year ownership and use tests are met, and hers are, comfortably, so the $200,000 gain is not taxable. Single filers get their own $250,000 exclusion rather than being shut out of the provision, so the claim that only married couples qualify is wrong. Nothing is added back on a future sale, so the half-taxable theory fails. The buy-a-bigger-house rollover rule was repealed decades ago, so deferral does not depend on buying a costlier home within two years."
+  },
+  {
+    "n": 26,
+    "domain": "Part 1: Specialized Returns for Individuals",
+    "difficulty": 4,
+    "question": "A widow's late husband died in 2024 with an unused portion of his $13,990,000 basic exclusion amount. What must the estate do to allow the widow to use that unused exclusion for her own future estate?",
+    "options": {
+      "A": "Timely file Form 706 for the husband's estate and elect portability, even if filing is not otherwise required",
+      "B": "Nothing — unused exclusion amounts transfer automatically to a surviving spouse whether or not any return is filed",
+      "C": "The widow must file her own Form 706 while alive, since portability is elected on the survivor's return, not the decedent's",
+      "D": "Portability is unavailable to a widow under any circumstance; the unused exclusion amount always simply expires unused"
+    },
+    "answer": "A",
+    "explanation": "Portability of a deceased spouse's unused exclusion is not automatic — the executor must make the election on a timely filed Form 706 for the first spouse's estate, even when that estate's value is otherwise below the filing threshold and no return would otherwise be required. It does not transfer without an election, the election is made on the deceased spouse's estate return rather than a future return the surviving spouse files during her own lifetime, and portability is available to survivors generally, not barred outright."
+  },
+  {
+    "n": 27,
+    "domain": "Part 2: Business Tax Preparation",
+    "difficulty": 2,
+    "question": "A contractor deducts the daily drive from home to his first job site as a business expense. Is it allowed?",
+    "options": {
+      "A": "Yes, since driving from home to any job site counts as deductible business mileage under current law",
+      "B": "Yes, but only at half of the standard mileage rate for that tax year",
+      "C": "No — commuting between home and a regular work location is personal and nondeductible",
+      "D": "Yes, once the one-way commute exceeds fifty miles in a single day"
+    },
+    "answer": "C",
+    "explanation": "Commuting is personal regardless of distance, so a fifty-mile threshold does not convert it into deductible mileage, and there is no half-rate compromise for commuting drives. Deductible travel begins between work locations — job site to job site — or from a qualifying home office to client sites, which is what makes the home-office rules valuable to the self-employed."
+  },
+  {
+    "n": 28,
+    "domain": "Part 2: Business Entities and Considerations",
+    "difficulty": 4,
+    "question": "A two-member LLC taxed as a partnership dissolves when one member buys out the other's entire interest, leaving a single remaining owner. What happens to the entity's federal tax classification?",
+    "options": {
+      "A": "Nothing changes; the LLC continues filing Form 1065 as a partnership indefinitely no matter how many members remain",
+      "B": "The LLC automatically becomes a C corporation the instant its membership count drops down to just one person",
+      "C": "The buyout is disregarded for federal tax purposes entirely, since only the LLC's state registration status matters",
+      "D": "The partnership terminates, and the now-single-member LLC becomes disregarded unless a corporate election is made"
+    },
+    "answer": "D",
+    "explanation": "A partnership terminates when it no longer has at least two partners, so a buyout that leaves a single owner ends the partnership tax classification, and under check-the-box rules a single-member LLC is by default a disregarded entity (reported on the owner's own return) rather than continuing to file Form 1065. It does not become a C corporation automatically — that still requires an affirmative election — and the change in ownership very much matters for federal tax classification even though state LLC registration may not need to change."
+  },
+  {
+    "n": 29,
+    "domain": "Part 3: Practices and Procedures",
+    "difficulty": 3,
+    "question": "Under Circular 230, when may a practitioner charge a contingent fee?",
+    "options": {
+      "A": "For any service the practitioner chooses to bill that way, including original return preparation",
+      "B": "Not permitted for representation matters generally, since Circular 230 reserves contingent billing exclusively for narrow court-awarded fee arrangements",
+      "C": "Only in limited cases — such as IRS examination challenges, refund claims under review, and judicial proceedings — not for preparing original returns",
+      "D": "Only for engagements that are expected to produce a refund for the client"
+    },
+    "answer": "C",
+    "explanation": "Circular 230 confines contingent fees to narrow settings — services in connection with an IRS examination or challenge, certain refund claims under review, and judicial proceedings — and representation matters generally are not limited to court-awarded fees alone. Charging contingently to prepare an original return invites exactly the aggressive-position incentive the rule targets, and an expected refund is not itself the trigger for permitting a contingent fee."
+  },
+  {
+    "n": 30,
+    "domain": "Part 3: Representation before the IRS",
+    "difficulty": 3,
+    "question": "A taxpayer disagrees with the results of a correspondence audit resolved through a CP-2000 notice for unreported 1099 income and wants to contest the IRS's proposed changes. What is the taxpayer's option at this stage?",
+    "options": {
+      "A": "File a Tax Court petition immediately, since a CP-2000 notice is itself treated as a statutory notice of deficiency",
+      "B": "Respond within the stated deadline with an explanation and documentation disputing the proposed changes before assessment",
+      "C": "Do nothing, since a CP-2000 notice is only informational and creates no obligation to respond by a stated deadline",
+      "D": "Request a Collection Due Process hearing, the procedure specifically reserved for responding to a CP-2000 notice"
+    },
+    "answer": "B",
+    "explanation": "A CP-2000 proposes changes based on a mismatch between reported income and third-party information returns, and the taxpayer's avenue to contest it is responding within the stated deadline with an explanation and documentation, which the IRS reviews before any additional assessment — it is not itself a statutory notice of deficiency that supports an immediate Tax Court petition. The notice does require a timely response to avoid the proposed changes becoming final, and Collection Due Process hearings address collection actions like liens and levies, not an income-matching notice like this one."
+  }
+]

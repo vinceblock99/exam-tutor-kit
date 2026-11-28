@@ -1,0 +1,228 @@
+{
+  "exam": {
+    "slug": "aws-cloud-practitioner",
+    "name": "AWS Certified Cloud Practitioner",
+    "shortName": "AWS CCP (CLF-C02)",
+    "officialSourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+    "glance": {
+      "cost": {
+        "amount": 100,
+        "currency": "USD"
+      },
+      "passingScore": "700/1000",
+      "governingBody": "Amazon Web Services (AWS)",
+      "questionCount": 65,
+      "durationMinutes": 90
+    },
+    "bankSize": 124,
+    "categories": [
+      {
+        "name": "Billing, Pricing, and Support",
+        "questions": 15
+      },
+      {
+        "name": "Cloud Concepts",
+        "questions": 30
+      },
+      {
+        "name": "Cloud Technology and Services",
+        "questions": 42
+      },
+      {
+        "name": "Security and Compliance",
+        "questions": 37
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/aws-cloud-practitioner",
+      "practiceTest": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The exam can be taken at a Pearson VUE testing center or as an online proctored exam",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Certification Page",
+          "sourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "sourceQuote": "Test in-person or online Pearson VUE testing center or online proctored exam"
+        },
+        {
+          "label": "",
+          "statement": "Unanswered questions are scored as incorrect, and there is no penalty for guessing",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "Unanswered questions are scored as incorrect; there is no penalty for guessing."
+        },
+        {
+          "label": "",
+          "statement": "The exam has a pass or fail designation",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "The AWS Certified Cloud Practitioner (CLF-C02) exam has a pass or fail designation."
+        },
+        {
+          "label": "",
+          "statement": "Candidates can take exams in person at a Pearson VUE test center or remotely through OnVUE online proctoring",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Certification Page",
+          "sourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "sourceQuote": "Test in-person or online Pearson VUE testing center or online proctored exam"
+        },
+        {
+          "label": "",
+          "statement": "To schedule an exam, candidates visit aws.amazon.com/certification, select Schedule an exam, and sign in with an AWS Builder ID",
+          "source": "Pearson VUE",
+          "sourceTitle": "AWS Certification — Pearson VUE Test Delivery",
+          "sourceUrl": "https://www.pearsonvue.com/us/en/aws.html",
+          "sourceQuote": "To register for an exam, sign in to aws.amazon.com/certification and select \"Schedule an exam.\" Next, log into your AWS account by choosing AWS Builder ID or one of the sign-in methods."
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "",
+          "statement": "This certification is valid for 3 years",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Certification Page",
+          "sourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "sourceQuote": "This certification is valid for 3 years"
+        },
+        {
+          "label": "",
+          "statement": "The exam has four content domains with published weightings",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "The exam has the following content domains and weightings: Content Domain 1: Cloud Concepts (24% of scored content) Content Domain 2: Security and Compliance (30% of scored content) Content Domain 3: Cloud Technology and Services (34% of scored content) Content Domain 4: Billing, Pricing, and Suppor"
+        },
+        {
+          "label": "",
+          "statement": "Candidates are given 90 minutes to complete the exam",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Certification Page",
+          "sourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "sourceQuote": "Exam duration 90 minutes"
+        },
+        {
+          "label": "",
+          "statement": "The minimum passing score is 700 on a scaled score of 100 to 1,000",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "the minimum passing score is 700"
+        },
+        {
+          "label": "Number of questions",
+          "statement": "The exam contains 65 questions",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Certification Page",
+          "sourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+          "sourceQuote": "Exam format 65 questions; either multiple choice or multiple response"
+        },
+        {
+          "label": "",
+          "statement": "The exam includes 50 questions that affect your score",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "The exam includes 50 questions that affect your score"
+        },
+        {
+          "label": "",
+          "statement": "15 unscored questions that do not affect your score",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "15 unscored questions that do not affect your score"
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Domain 1: Cloud Concepts is 24% of scored content",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "Content Domain 1: Cloud Concepts (24% of scored content)"
+        },
+        {
+          "label": "",
+          "statement": "Domain 1 covers concepts of cloud economics, including fixed versus variable costs and rightsizing",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Exam Guide — Content Domain 1: Cloud Concepts",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain1.html",
+          "sourceQuote": "Understanding the concept of rightsizing"
+        },
+        {
+          "label": "",
+          "statement": "Domain 1 addresses the benefits of and strategies for migration to the AWS Cloud, including the AWS Cloud Adoption Framework",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Exam Guide — Content Domain 1: Cloud Concepts",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain1.html",
+          "sourceQuote": "Task Statement 1.3: Understand the benefits of and strategies for migration to the AWS Cloud. Knowledge of: Cloud adoption strategies"
+        },
+        {
+          "label": "",
+          "statement": "Content Domain 1: Cloud Concepts is organized into four task statements",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Exam Guide — Content Domain 1: Cloud Concepts",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain1.html",
+          "sourceQuote": "Task Statement 1.1 … Task Statement 1.2 … Task Statement 1.3 … Task Statement 1.4"
+        },
+        {
+          "label": "",
+          "statement": "Domain 1 covers identifying design principles of the AWS Cloud, including the pillars of the AWS Well-Architected Framework",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner Exam Guide — Content Domain 1: Cloud Concepts",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02-domain1.html",
+          "sourceQuote": "Task Statement 1.2: Identify design principles of the AWS Cloud. Knowledge of: AWS Well-Architected Framework Skills in: Understanding the pillars of the Well-Architected Framework"
+        },
+        {
+          "label": "",
+          "statement": "Domain 2: Security and Compliance is 30% of scored content",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "Content Domain 2: Security and Compliance (30% of scored content)"
+        },
+        {
+          "label": "",
+          "statement": "Domain 3: Cloud Technology and Services is 34% of scored content",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "Content Domain 3: Cloud Technology and Services (34% of scored content)"
+        },
+        {
+          "label": "",
+          "statement": "Domain 4: Billing, Pricing, and Support is 12% of scored content",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "Content Domain 4: Billing, Pricing, and Support (12% of scored content)"
+        },
+        {
+          "label": "",
+          "statement": "The exam uses two types of questions: multiple choice and multiple response",
+          "source": "AWS",
+          "sourceTitle": "AWS Certified Cloud Practitioner (CLF-C02) Exam Guide",
+          "sourceUrl": "https://docs.aws.amazon.com/aws-certification/latest/cloud-practitioner-02/cloud-practitioner-02.html",
+          "sourceQuote": "There are two types of questions on the exam: Multiple choice … Multiple response"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Model the data",
+    "difficulty": 3,
+    "question": "A 1.8-billion-row Import fact table stores one row per point-of-sale scan, but every report aggregates to store, product, and day. The model exceeds the capacity's memory limit. Which data-reduction technique addresses the size while keeping the reports correct?",
+    "options": {
+      "A": "Convert the fact table's numeric columns to Text so the VertiPaq dictionary can compress them further",
+      "B": "Add a calculated column with the day-level total so visuals read the column instead of summing the rows",
+      "C": "Replace the integer keys with the descriptive Product and Store names so fewer lookup tables are needed",
+      "D": "Pre-summarize the table in Power Query with Group By to one row per store, product, and day before loading"
+    },
+    "answer": "D",
+    "explanation": "Microsoft describes Group by and summarize as perhaps the most effective technique to reduce model size: loading pre-summarized data raises the grain of the fact table, and because the reports never go below store, product, and day, nothing they show is lost. Text columns compress worse than numbers and can't be summed. A calculated column adds storage on every one of the 1.8 billion rows instead of removing rows. Replacing integer keys with names increases cardinality and size while dismantling the star schema."
+  },
+  {
+    "n": 2,
+    "domain": "Prepare the data",
+    "difficulty": 3,
+    "question": "A query merges customer records from an internal SQL Server database with exchange rates from a public web API. Refresh fails with 'Formula.Firewall: Query is accessing data sources that have privacy levels which cannot be used together.' What is the correct fix?",
+    "options": {
+      "A": "Set the SQL Server source to Private and the web API to Public, then keep the merge inside a single query",
+      "B": "Turn on 'Ignore the Privacy levels' (Fast Combine) in the published semantic model's settings in the service",
+      "C": "Assign compatible privacy levels, such as Organizational, to both sources so they may be combined",
+      "D": "Change the merge to an inner join so no data from the SQL Server source has to be sent to the web API"
+    },
+    "answer": "C",
+    "explanation": "The Data Privacy Firewall raises this error when one partition of a query combines sources whose privacy levels forbid folding data between them. Setting both sources to levels that may be combined, such as Organizational, lets the merge run. Private data can't fold into any other source, so Private plus Public still fails. Fast Combine is a Power BI Desktop and dataflow option, not something the semantic model settings in the service offer, and ignoring privacy levels risks leaking data to the public API. The join kind doesn't change which sources are combined, so an inner join doesn't satisfy the firewall."
+  },
+  {
+    "n": 3,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 2,
+    "question": "Selecting a region on a map currently shades the non-matching bars in a column chart while keeping them visible. Stakeholders want the column chart to show only the selected region's bars. How should the author change the interaction?",
+    "options": {
+      "A": "Turn on Edit interactions, select the map, and choose the Filter icon on the column chart",
+      "B": "Turn on Edit interactions, select the column chart, and choose the Highlight icon on the map",
+      "C": "Turn on Edit interactions, select the map, and choose the None icon on the column chart",
+      "D": "Set the column chart's Data colors to transparent for categories outside the selection"
+    },
+    "answer": "A",
+    "explanation": "Interactions are configured from the source visual: with Edit interactions on and the map selected, each other visual shows Filter, Highlight, and None icons, and choosing Filter on the column chart makes the map cross-filter it so only matching bars remain. Selecting the column chart and editing the map configures the opposite direction. None removes the interaction entirely. Transparent data colors are static formatting and don't respond to the selection."
+  },
+  {
+    "n": 4,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 2,
+    "question": "One app must serve both the sales and finance teams: sales should see three pages and finance a different set of content, without the team maintaining two apps. How should the app be configured?",
+    "options": {
+      "A": "Share the workspace with both teams and use report-level filters per team",
+      "B": "Create two audiences in the app and show or hide content per audience",
+      "C": "Publish the app twice under different names and assign each team to one copy",
+      "D": "Apply row-level security roles named Sales and Finance to the app's reports"
+    },
+    "answer": "B",
+    "explanation": "An app can have multiple audiences, and the publisher can show or hide different content to each audience, which keeps a single app while sales and finance each see their own pages. Publishing two apps doubles the maintenance the requirement rules out. Row-level security filters rows within a report; it doesn't control which reports or pages an audience receives. Sharing the workspace grants roles on everything in it and report-level filters can't hide content per team."
+  },
+  {
+    "n": 5,
+    "domain": "Model the data",
+    "difficulty": 2,
+    "question": "A Sales table has an integer OrderYear column. When a report author drags it into a table visual it appears as a summed total such as 40,480 instead of listing the individual years. Which column property should the modeler change?",
+    "options": {
+      "A": "Set the column's default summarization (Summarize by) to Don't summarize",
+      "B": "Set the column's data type to Text so the years are treated as categories",
+      "C": "Set the column's Data category to Year so the visual sorts it chronologically",
+      "D": "Hide the column and expose a measure MAX(Sales[OrderYear]) for the visual instead"
+    },
+    "answer": "A",
+    "explanation": "Numeric columns default to Sum, so a year column is aggregated like a measure. Microsoft's guidance for numeric ID-style columns that Power BI shouldn't sum is the Do Not Summarize option, which makes each value appear separately in visuals while the column stays numeric for sorting and arithmetic. Changing the type to Text would stop the summing but breaks numeric comparisons and date math. There is no Year data category that controls aggregation. A MAX measure returns one value per context and would still hide the list of years."
+  },
+  {
+    "n": 6,
+    "domain": "Prepare the data",
+    "difficulty": 4,
+    "question": "In Power Query Online, an analyst opens the optimized query plan. A table operator is marked as non-folded rather than remote. What does that tell the analyst about this operator?",
+    "options": {
+      "A": "The source has switched to DirectQuery, where native queries are never displayed",
+      "B": "The step is blocked by a privacy level, so the firewall hides the native query",
+      "C": "The Power Query engine evaluates this operator locally; other parts of the query may still run at the source",
+      "D": "The step uses a parameter, and parameterized steps cannot be shown as native SQL"
+    },
+    "answer": "C",
+    "explanation": "A non-folded operator in the optimized query plan is evaluated by the Power Query engine rather than sent to the data source. Other operators may still fold, and the engine can reorder work. A disabled View Native Query menu alone is not a universal test for folding across connectors. The plan does not establish a privacy error, a switch to DirectQuery, or a ban on parameterized queries."
+  },
+  {
+    "n": 7,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 2,
+    "question": "A pixel-perfect invoice that must print consistently across hundreds of pages is required alongside an interactive dashboard. Which Power BI artifact suits the invoice?",
+    "options": {
+      "A": "A streaming dataset tile",
+      "B": "A paginated report",
+      "C": "A dashboard tile pinned from a visual",
+      "D": "A Q&A visual on the dashboard page"
+    },
+    "answer": "B",
+    "explanation": "Paginated reports are built for fixed layout and controlled pagination, which is what printed or exported multi-page documents require. Interactive report visuals, dashboard tiles, and streaming tiles are designed for on-screen exploration."
+  },
+  {
+    "n": 8,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 3,
+    "question": "A dataset must be shared so other authors can build their own reports on it without duplicating the model. What should be configured?",
+    "options": {
+      "A": "Read permission on the semantic model",
+      "B": "The Viewer role in the model's workspace",
+      "C": "Reshare permission on the semantic model",
+      "D": "Build permission on the semantic model"
+    },
+    "answer": "D",
+    "explanation": "Build permission is the semantic model permission that lets another author create new reports, dashboards, and Analyze in Excel workbooks on top of an existing model, so one governed model serves many reports. Option C, Reshare, only lets a user pass their own access on to others; it does not allow authoring. Option A, Read, lets a user view reports built on the model but not connect to it and build new content. Option B, the Viewer workspace role, grants Read on workspace items; Build must still be granted explicitly for Viewers, whereas Contributor and higher roles receive it implicitly."
+  },
+  {
+    "n": 9,
+    "domain": "Model the data",
+    "difficulty": 3,
+    "question": "A line chart by month must show rolling 12-month sales, so that the point for March 2026 sums April 2025 through March 2026 for every month on the axis. Which measure is correct with a marked Date table?",
+    "options": {
+      "A": "Rolling 12M = CALCULATE([Sales], PREVIOUSYEAR('Date'[Date]))",
+      "B": "Rolling 12M = CALCULATE([Sales], DATESINPERIOD('Date'[Date], MAX('Date'[Date]), -12, MONTH))",
+      "C": "Rolling 12M = CALCULATE([Sales], DATESBETWEEN('Date'[Date], MIN('Date'[Date]), MAX('Date'[Date])))",
+      "D": "Rolling 12M = CALCULATE([Sales], DATEADD('Date'[Date], -12, MONTH))"
+    },
+    "answer": "B",
+    "explanation": "DATESINPERIOD returns a table of dates that begins at the start date and continues for the specified number of intervals, so starting at the last date in context and going back 12 months produces the trailing twelve-month window for each point; it is designed to be passed as a filter to CALCULATE. DATESBETWEEN with MIN and MAX of the current context returns only the current month. DATEADD shifts the month back a year and returns the single month of March 2025. PREVIOUSYEAR returns the whole prior calendar year, not a trailing window."
+  },
+  {
+    "n": 10,
+    "domain": "Prepare the data",
+    "difficulty": 3,
+    "question": "A query references another query to derive a filtered subset, and both are loaded to the model. What is the practical difference between using Reference and using Duplicate for this?",
+    "options": {
+      "A": "Duplicate stays linked to the original, so both refresh from one source query",
+      "B": "Reference copies the M steps into a new query, so the two chains later diverge",
+      "C": "Reference starts from the original query's output, so upstream edits flow through",
+      "D": "Duplicate disables load for the copy automatically, so only the reference loads"
+    },
+    "answer": "C",
+    "explanation": "Reference creates a new query whose Source step is simply the original query's name, so any step added or changed in the original is inherited by the referencing query on the next evaluation; Duplicate copies the entire step list into an independent query. Option A describes the opposite of Duplicate, which has no link back to the original. Option B describes Duplicate, not Reference. Option D is false: both Duplicate and Reference create queries with Enable load turned on, and turning off load on the intermediate query is a manual choice."
+  },
+  {
+    "n": 11,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 3,
+    "question": "Compliance requires that readers of a report can export the aggregated numbers they see in visuals but never the row-level underlying data. Where does the report author enforce this?",
+    "options": {
+      "A": "In Report settings (File > Options and settings > Options), by allowing export of summarized data only",
+      "B": "In the semantic model settings, by turning off Build permission for every reader of the report",
+      "C": "In each visual's Format pane, by disabling the Export data option in the visual header for every visual",
+      "D": "In the workspace settings, by setting the license mode to Pro so exports are capped at 30,000 rows"
+    },
+    "answer": "A",
+    "explanation": "Export data options are set per report under Report settings in Power BI Desktop's Options dialog, and can be updated in the service; the author can allow summarized data only, summarized and underlying data, or no export, with admin portal settings able to override. Build permission governs building new content on the model, not exports from visuals. The visual header can hide the export menu but is not a policy control across the report. License mode doesn't cap exports; the documented limits are 150,000 rows for .xlsx and 30,000 rows for .csv regardless of workspace type."
+  },
+  {
+    "n": 12,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 2,
+    "question": "A data engineer has finished a well-tested semantic model and wants it flagged as endorsed for reuse today, but is not in the group the Power BI admin authorized for certification. What can the engineer do?",
+    "options": {
+      "A": "Certify the semantic model, because certification is available to anyone with Build permission on the model",
+      "B": "Apply a Highly Confidential sensitivity label, which appears as an endorsement badge in the hub",
+      "C": "Request certification through the workspace's Contributor role, which grants certification rights",
+      "D": "Promote the semantic model, which any owner or member with write permission on the workspace can do"
+    },
+    "answer": "D",
+    "explanation": "Power BI offers two endorsement levels: promotion, which any content owner or member with write permissions on the workspace can apply to highlight content they consider valuable, and certification, which only reviewers authorized by the Power BI administrator can apply. The engineer can promote now and follow the organization's process to get the model certified later. Build permission doesn't confer certification rights, the Contributor role doesn't either, and sensitivity labels classify data rather than endorse content."
+  },
+  {
+    "n": 13,
+    "domain": "Model the data",
+    "difficulty": 2,
+    "question": "A map visual plots a City column, but several cities such as Paris and Springfield land in the wrong country, and a GeoCode column holding values like AL is ambiguous between Alabama and Albania. What should the modeler configure?",
+    "options": {
+      "A": "Enable bi-directional filtering between the Geography table and the map's fact table",
+      "B": "Set the Data category of the columns (for example City, State or Province, Country) so the map geocodes them correctly",
+      "C": "Create a calculated column that concatenates the city, state, and country and plot the concatenated text as the latitude field",
+      "D": "Change the City column's Summarize by setting to Count so each city is plotted only once"
+    },
+    "answer": "B",
+    "explanation": "Data categorization tells Power BI how to interpret a column's values; geographic categories such as City, State or Province, and Country remove the ambiguity that makes a code like AL resolve as Alabama or Albania and let the map geocode the values correctly. Concatenated text is not a latitude, and a latitude field requires numeric coordinates. Summarize by controls aggregation of values, not geocoding. Cross-filter direction affects filter propagation between tables and has no effect on how a visual interprets location text."
+  },
+  {
+    "n": 14,
+    "domain": "Prepare the data",
+    "difficulty": 4,
+    "question": "A composite model has a 2-billion-row Sales table in DirectQuery mode and a 50-row Product table that is imported. A visual that combines Product attributes with Sales measures is slow, and Model view shows a limited relationship between the two tables. Which change should the analyst make?",
+    "options": {
+      "A": "Set the Product table's storage mode to Dual so it can join Sales at the source or be served from the cache",
+      "B": "Convert the Sales table to Import and enable incremental refresh with a 30-day refresh window",
+      "C": "Replace the relationship with a TREATAS filter inside every measure that uses the Product table",
+      "D": "Set the relationship's cross-filter direction to Both so imported Product filters are pushed to Sales"
+    },
+    "answer": "A",
+    "explanation": "A Dual table can act as either cached or not cached depending on the query, so when it joins a DirectQuery fact table the engine can send one native query to the source, which turns the limited relationship between an Import table and a DirectQuery table into a regular one. Importing 2 billion rows contradicts the reason the fact table is in DirectQuery. TREATAS in every measure is a workaround that still evaluates across two storage modes and adds maintenance. Cross-filter direction changes filter propagation, not the storage modes that make the relationship limited."
+  },
+  {
+    "n": 15,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 1,
+    "question": "A report page must show cells in a table shaded from light to dark according to profit margin. Which feature applies this?",
+    "options": {
+      "A": "A heat map visual from AppSource replacing the table",
+      "B": "Sparklines added to the margin column in the table",
+      "C": "Conditional formatting with a background color scale",
+      "D": "A diverging theme color applied through the report theme JSON"
+    },
+    "answer": "C",
+    "explanation": "Conditional formatting on a table or matrix column offers Gradient (a color scale with minimum, optional center, and maximum colors), Rules, and Field value styles for background color, font color, data bars, and icons; the gradient applied to Background color shades each cell by its profit margin. Option D sets the palette every visual starts from but cannot vary a cell by its value. Option A replaces the table with a different visual and loses the row detail the page requires. Option B draws a small trend line per row from a date column and does not color the margin cell."
+  },
+  {
+    "n": 16,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 2,
+    "question": "A manager wants an email whenever a dashboard tile showing weekly returns exceeds 500. The tile was pinned from a clustered column chart. Why is the Manage alerts option unavailable, and what change enables it?",
+    "options": {
+      "A": "Alerts work only on tiles in a Premium workspace; move the dashboard to a workspace on a capacity",
+      "B": "Alerts require an existing report subscription on the source report; create the weekly subscription first",
+      "C": "Alerts work only on streaming tiles created with Add tile; rebuild the tile from a streaming dataset",
+      "D": "Alerts work only on tiles pinned from gauge, KPI, and card visuals; pin a card showing the returns value"
+    },
+    "answer": "D",
+    "explanation": "Data alerts can be set only on tiles pinned from report visuals, and only on gauges, KPIs, and cards, so a column chart tile offers no alert option; pinning a card with the weekly returns value enables it. Alerts are available in any workspace to Pro users and don't need a capacity. Subscriptions and alerts are independent features. Tiles created directly on the dashboard with custom streaming data are actually the one kind of streaming tile that can't carry an alert."
+  },
+  {
+    "n": 17,
+    "domain": "Model the data",
+    "difficulty": 4,
+    "question": "After a Time Intelligence calculation group is added in Model view, report authors notice that numeric columns no longer show the summation icon and can't be dropped straight into a visual's Values well. What caused this change?",
+    "options": {
+      "A": "Adding a calculation group switches the model into DirectQuery mode, where implicit aggregation of columns isn't supported by visuals",
+      "B": "Adding the calculation group enabled Discourage implicit measures, because calculation items apply only to explicit measures",
+      "C": "Calculation groups convert every numeric column to Text, so columns must be wrapped in a measure before use",
+      "D": "The calculation group's precedence property was set higher than the Values well allows for implicit aggregation"
+    },
+    "answer": "B",
+    "explanation": "When a calculation group is created, Power BI prompts to turn on the Discourage implicit measures property; once on, the summation symbol disappears from data columns and they can't be added directly as values, because calculation items only apply to explicit measures. Existing implicit measures in visuals keep working. Column data types are unchanged, although model measures do switch to the variant type. Precedence only orders multiple calculation groups, and storage mode is untouched by adding a calculation group."
+  },
+  {
+    "n": 18,
+    "domain": "Prepare the data",
+    "difficulty": 4,
+    "question": "Which situation most clearly calls for a composite model that mixes Import and DirectQuery tables?",
+    "options": {
+      "A": "Small dimensions can be imported while a huge, frequently updated fact table stays in DirectQuery",
+      "B": "Every table comes from one Azure SQL database that is refreshed once a night and fits in memory",
+      "C": "The report must keep working offline, with no connection to any source, from a saved .pbix file",
+      "D": "All tables are already stored in a single 20 MB Excel workbook that analysts update each quarter"
+    },
+    "answer": "A",
+    "explanation": "A composite model assigns a storage mode per table, so small, slowly changing dimensions can be Import (or Dual) for fast slicers while a very large fact table that changes all day remains DirectQuery and is queried live at the source; this is the scenario the feature was designed for. Option B is a plain Import model: one source, nightly refresh, fits in memory. Option C requires pure Import, since DirectQuery tables cannot render without a live connection. Option D is a small, static Excel source that Import handles with no need for mixed storage modes."
+  },
+  {
+    "n": 19,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 2,
+    "question": "An analyst wants Power BI to flag unexpected spikes and dips in daily website sessions and explain the likely contributing factors. Which visual and feature combination supports this?",
+    "options": {
+      "A": "A scatter chart of sessions by day with automatic clustering enabled in the Analytics pane",
+      "B": "A decomposition tree with Explain the increase applied to each branch",
+      "C": "A card visual with a data alert configured on the published dashboard tile",
+      "D": "A line chart with a date axis, with Find anomalies enabled in the Analytics pane"
+    },
+    "answer": "D",
+    "explanation": "Anomaly detection enhances line charts by automatically detecting anomalies in time series data and providing explanations for each anomaly to help with root-cause analysis; it is turned on for a line chart from the Analytics pane. Clustering on a scatter chart groups similar points and does not flag time-series outliers. Explain the increase is an Analyze feature for bar and line data points, not a decomposition tree option. A data alert notifies on a threshold and offers no explanation."
+  },
+  {
+    "n": 20,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 2,
+    "question": "An analyst must ensure that a semantic model's scheduled refresh does not fail because a credential has expired. What is the appropriate maintenance action?",
+    "options": {
+      "A": "Move the semantic model to a Premium capacity so refresh no longer needs credentials",
+      "B": "Enable single sign-on so refresh runs under each viewer's own identity",
+      "C": "Update the stored data source credentials on the semantic model settings",
+      "D": "Increase the refresh timeout so the model retries until the credential is reset"
+    },
+    "answer": "C",
+    "explanation": "Scheduled refresh authenticates with the credentials stored under Data source credentials in the semantic model's settings (or on the gateway data source for on-premises sources); when a password or OAuth token expires the refresh fails with an invalid-credentials error until the owner re-enters them, and a non-owner must first take over the model to do so. Option A is false: capacity changes limits such as 48 refreshes per day, not the need for credentials. Option B is a gateway data source option that passes the report user's identity for DirectQuery, or the model owner's identity for Kerberos refresh; it never uses each viewer's identity for a scheduled refresh and does not repair an expired stored credential. Option D names a setting that does not exist, and no retry can succeed with an expired secret."
+  },
+  {
+    "n": 21,
+    "domain": "Model the data",
+    "difficulty": 3,
+    "question": "Customers can hold several bank accounts and accounts can be jointly owned by several customers. Transactions are recorded per account, and the report must slice transaction amounts by customer. How should the modeler relate Customer and Account?",
+    "options": {
+      "A": "Create a direct many-to-many relationship between Customer and Account on the customer name column and set it to filter both ways",
+      "B": "Add a bridging table with one row per customer-account pair, related one-to-many from Customer and from Account",
+      "C": "Merge Customer into Account in Power Query so every account row repeats each of its owners' details",
+      "D": "Relate Customer directly to Transaction on AccountID with cross-filter direction set to Both"
+    },
+    "answer": "B",
+    "explanation": "For a many-to-many relationship between two dimension-type tables, Microsoft's guidance is to add a bridging table that stores one row per association, create one-to-many relationships from each dimension to the bridge, and set one relationship to bi-directional so filters reach the fact table. A direct many-to-many relationship on a name column loses the ID-based integrity and produces ambiguous filter propagation. Merging owners into Account duplicates account rows and double counts transactions. Customer has no AccountID, so a direct relationship to Transaction can't be defined."
+  },
+  {
+    "n": 22,
+    "domain": "Prepare the data",
+    "difficulty": 3,
+    "question": "A DirectQuery report over Azure SQL Database works for most pages, but a table visual that lists individual transactions for a whole year returns an error instead of data. The same visual works when filtered to one month. What is the most likely cause?",
+    "options": {
+      "A": "Table visuals in DirectQuery mode can show at most 10,000 rows per page unless drillthrough is configured",
+      "B": "The semantic model exceeded the 1 GB size limit that applies to DirectQuery models on shared capacity",
+      "C": "The visual's query returned more than 1,000,000 rows, which exceeds the DirectQuery intermediate result limit",
+      "D": "Azure SQL Database rejects any DirectQuery statement that scans more than 100,000 rows in a single query"
+    },
+    "answer": "C",
+    "explanation": "DirectQuery has a documented one-million-row intermediate result limit: any query or intermediate operation that returns more than 1,000,000 rows fails, which is why a year of transaction detail errors while one month succeeds. Premium capacities can raise the limit through the Max Intermediate Row Set Count setting. Azure SQL Database imposes no 100,000-row scan rule, table visuals have no 10,000-row DirectQuery page cap, and the 1 GB model size limit on shared capacity applies to Import models, which store data, not to a DirectQuery model that stores only metadata."
+  },
+  {
+    "n": 23,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 2,
+    "question": "When readers hover over a bar for a product, a small page with three visuals filtered to that product should appear instead of the default tooltip. Which configuration is required?",
+    "options": {
+      "A": "Create a page, hide it from navigation, and set the bar visual's drillthrough target to that page",
+      "B": "Create a page, add the product field under Filters on this page, and set the bar visual's Tooltip type to Default",
+      "C": "Add the three visuals to the bar chart's Tooltips field well so they are shown when the bar is hovered",
+      "D": "Create a tooltip page (Tooltip canvas size, Tooltip slider on) with the product field in Tooltip fields"
+    },
+    "answer": "D",
+    "explanation": "A report tooltip page is created by setting the page's Canvas Settings size template to Tooltip, turning the Tooltip slider on in Page Information, and dragging the field it should respond to into Tooltip fields; visuals that use that field then show the tooltip page filtered to the hovered data point. Drillthrough navigates on click rather than on hover. A page-level filter with the Default tooltip type shows the standard tooltip. The Tooltips field well accepts fields, not visuals."
+  },
+  {
+    "n": 24,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 3,
+    "question": "Two hundred sales reps must each see only their own accounts in a shared report, and a UserAccess table maps each rep's sign-in name to account IDs. Which approach avoids creating and maintaining 200 roles?",
+    "options": {
+      "A": "One role with a DAX filter such as [UserEmail] = USERPRINCIPALNAME() on the UserAccess table",
+      "B": "One role per rep with a static filter such as [RepName] = \"Ana Souza\", assigned individually",
+      "C": "A single role with no filter, relying on the Viewer workspace role to restrict rows automatically",
+      "D": "A Power Query parameter for the rep's email that each rep edits in the service before viewing"
+    },
+    "answer": "A",
+    "explanation": "Dynamic row-level security uses USERPRINCIPALNAME() or USERNAME(), which return the signed-in user's UPN in the service, inside a single role's DAX filter; with the proper relationships from the UserAccess mapping table the one role filters differently for every rep. Static roles would mean 200 definitions and assignments to maintain. The Viewer role only makes RLS apply; a role with no filter shows everything. Power Query parameters shape the data at refresh for everyone and can't vary by viewer."
+  },
+  {
+    "n": 25,
+    "domain": "Model the data",
+    "difficulty": 3,
+    "question": "The company's fiscal year ends on June 30. A year-to-date sales measure must reset on July 1 rather than January 1, using the marked Date table. Which measure is correct?",
+    "options": {
+      "A": "YTD Sales = TOTALYTD([Sales], 'Date'[Date], \"7/1\")",
+      "B": "YTD Sales = CALCULATE([Sales], DATESYTD('Date'[Date]), 'Date'[FiscalYear] = YEAR(TODAY()))",
+      "C": "YTD Sales = TOTALYTD([Sales], 'Date'[Date], 6)",
+      "D": "YTD Sales = TOTALYTD([Sales], 'Date'[Date], \"6/30\")"
+    },
+    "answer": "D",
+    "explanation": "TOTALYTD accepts an optional year_end_date argument, a literal string with the date that defines the year end; the default is December 31, and \"6/30\" makes the year end on June 30 so the accumulation restarts on July 1. \"7/1\" would define a year ending July 1, so July 1 would still belong to the old year. A bare number such as 6 isn't a valid year-end string. The DATESYTD variant without a year-end argument still resets on January 1, and filtering FiscalYear to the current calendar year doesn't change where the accumulation starts."
+  },
+  {
+    "n": 26,
+    "domain": "Prepare the data",
+    "difficulty": 1,
+    "question": "A query in Power Query shows a column profile indicating that 12 percent of values in the CustomerID column are null. Which Power Query feature surfaced that percentage?",
+    "options": {
+      "A": "Advanced Editor",
+      "B": "Data source settings",
+      "C": "Column quality",
+      "D": "Query dependencies"
+    },
+    "answer": "C",
+    "explanation": "Column quality reports the share of valid, error, and empty values for a column, which is where the null percentage appears. Query dependencies show relationships between queries, and the Advanced Editor exposes the M code rather than profiling statistics."
+  },
+  {
+    "n": 27,
+    "domain": "Visualize and analyze the data",
+    "difficulty": 3,
+    "question": "A decomposition tree is used on a revenue measure with dimensions for region, channel, and product. What does the visual's high-value path do?",
+    "options": {
+      "A": "It automatically expands the branch with the largest contribution at each level",
+      "B": "It locks the first two levels so consumers cannot change the drill order",
+      "C": "It switches the analysis type from absolute to relative for every AI split",
+      "D": "It ranks dimensions by their correlation with the measure and hides the rest"
+    },
+    "answer": "A",
+    "explanation": "High value is one of the two AI splits (with Low value): at each node Power BI examines every field in Explain by, chooses the one whose top member gives the highest value of the measure, marks the level with a light bulb, and draws a dotted line to the recommended node, so the tree walks toward the biggest driver of revenue. Option B describes level locking, a separate authoring control. Option C describes the Analysis type setting that changes how an AI split judges 'high', not what the high-value path does. Option D is false: no dimensions are hidden, and the split picks by resulting value, not a correlation ranking."
+  },
+  {
+    "n": 28,
+    "domain": "Manage and secure Power BI",
+    "difficulty": 2,
+    "question": "A dashboard must combine tiles from three different semantic models into one view. Which Power BI artifact supports this?",
+    "options": {
+      "A": "An app, because its navigation can list reports built on multiple models",
+      "B": "A dashboard, because tiles can be pinned from multiple reports and models",
+      "C": "A scorecard, because each metric can connect to a different semantic model",
+      "D": "A composite model, because DirectQuery can chain several semantic models together"
+    },
+    "answer": "B",
+    "explanation": "A dashboard is a single-page canvas of tiles, and each tile is pinned from a report visual, a live report page, Q&A, Excel, or a paginated report, so tiles from reports on three different semantic models sit side by side in one view and each tile navigates back to its own report. Option A groups whole reports behind navigation; it does not place visuals from several models on one page. Option C tracks goals whose current and target values can come from different reports, but it shows metrics, not pinned visuals. Option D combines the models' data into one new model that a report can use; it is a modeling technique, not the artifact that hosts tiles."
+  },
+  {
+    "n": 29,
+    "domain": "Model the data",
+    "difficulty": 2,
+    "question": "Sales stores Quantity and UnitPrice per order line. A measure defined as Revenue = SUM(Sales[Quantity]) * SUM(Sales[UnitPrice]) returns totals far larger than the invoiced amounts. Which measure computes revenue correctly?",
+    "options": {
+      "A": "Revenue = SUM(Sales[Quantity]) * AVERAGE(Sales[UnitPrice])",
+      "B": "Revenue = CALCULATE(SUM(Sales[Quantity]) * SUM(Sales[UnitPrice]), ALL(Sales))",
+      "C": "Revenue = PRODUCTX(Sales, Sales[Quantity] + Sales[UnitPrice])",
+      "D": "Revenue = SUMX(Sales, Sales[Quantity] * Sales[UnitPrice])"
+    },
+    "answer": "D",
+    "explanation": "Revenue must be computed line by line: SUMX evaluates Quantity multiplied by UnitPrice for each row of Sales and then sums the results. Multiplying two column totals multiplies the sum of all quantities by the sum of all prices, which explodes the value. Sum of quantity times the average price is only correct when every line has the same price. PRODUCTX multiplies the row results together, and adding quantity to price is not a line amount at all. Wrapping the original formula in CALCULATE with ALL(Sales) only removes filters and keeps the wrong arithmetic."
+  },
+  {
+    "n": 30,
+    "domain": "Prepare the data",
+    "difficulty": 2,
+    "question": "An analyst groups a 3-million-row Orders query by CustomerKey to compute the sum of Amount and a count of rows, but also needs each customer's original order rows nested so they can be expanded later. Which Group By aggregation provides the nested rows?",
+    "options": {
+      "A": "Median, which retains the underlying rows so the middle value can be recalculated",
+      "B": "Count distinct rows, which keeps one nested table per distinct customer",
+      "C": "All rows, which outputs the grouped rows as a table value in the new column",
+      "D": "Count rows, which stores the row count together with a reference to the source table"
+    },
+    "answer": "C",
+    "explanation": "The All rows operation outputs all grouped rows in a table value with no aggregation, so each cell holds a nested table that can later be expanded back into columns. Count rows and Count distinct rows return only numbers; they don't store the rows or a reference to them. Median is a numeric aggregation of a column and, like the other numeric operations, discards the underlying rows. Sum and Count can be added as additional aggregations alongside All rows in the same Group By dialog."
+  }
+]

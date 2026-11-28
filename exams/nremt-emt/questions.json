@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "EMS Operations",
+    "difficulty": 3,
+    "question": "A candidate receives a failing result on the cognitive exam and asks to schedule the next attempt right away. Under the retake policy, what must happen before the candidate can test again?",
+    "options": {
+      "A": "Nothing — the candidate may retest as soon as an appointment is available",
+      "B": "The candidate must wait 15 days between attempts",
+      "C": "The candidate must wait 30 days between attempts",
+      "D": "The candidate must wait until the next certification cycle begins"
+    },
+    "answer": "B",
+    "explanation": "The retake policy requires a candidate to wait 15 days between attempts, so immediate rescheduling after a failing result is not permitted. There is a mandatory waiting period, so retesting as soon as an appointment opens is not allowed. The wait is 15 days, not 30; a full month is not the rule. Nor does the candidate wait for a new certification cycle, which belongs to the separate 2-year recertification cycle and has nothing to do with the interval between exam attempts."
+  },
+  {
+    "n": 2,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 2,
+    "question": "A newborn is delivered at term and appears pink and vigorous. Why does the EMT prioritize thoroughly drying the infant within the first minute of life?",
+    "options": {
+      "A": "Drying is mainly a comfort measure with little effect on the newborn's physiology",
+      "B": "Drying is only necessary if the infant appears cyanotic at delivery",
+      "C": "Newborns generate enough heat through shivering that drying is optional",
+      "D": "Evaporative heat loss from wet skin is the newborn's greatest early heat-loss risk"
+    },
+    "answer": "D",
+    "explanation": "Newborns lose heat rapidly through evaporation as amniotic fluid dries on wet skin, and because their thermoregulatory system is immature, thorough drying immediately after birth is a primary intervention to prevent hypothermia, not simply a comfort measure. A vigorous, pink-appearing infant is not exempt from this risk, so making drying conditional on cyanosis is incorrect. Newborns cannot shiver effectively to generate heat the way older children and adults can, relying instead on brown fat metabolism, so shivering is not a reason to treat drying as optional."
+  },
+  {
+    "n": 3,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 3,
+    "question": "An AED is being applied to an unresponsive six-year-old in cardiac arrest. Only adult AED pads are available on the ambulance; no pediatric attenuator pads are on hand. What should the EMT do?",
+    "options": {
+      "A": "Use the adult pads and adult AED, positioned so the pads do not touch each other",
+      "B": "Withhold defibrillation entirely until pediatric pads can be obtained from another unit",
+      "C": "Use the adult pads but reduce the number of shocks delivered regardless of what the AED advises",
+      "D": "Substitute standard adhesive bandages for pads since AED pads are not safe to use on children"
+    },
+    "answer": "A",
+    "explanation": "When pediatric attenuator pads or a pediatric-capable AED are not available, standard adult pads and an adult AED should still be used on a child in cardiac arrest rather than withholding defibrillation, positioning the pads so they do not touch each other or bridge across the chest. Delaying defibrillation to search for pediatric equipment costs valuable time in a shockable rhythm. The AED's own rhythm analysis and shock advisory should still be followed rather than the EMT independently limiting shocks. Adhesive bandages cannot deliver or sense electrical current and are not a substitute for AED pads under any circumstance."
+  },
+  {
+    "n": 4,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 3,
+    "question": "An oropharyngeal airway is inserted into a patient who begins to gag. What should the EMT do?",
+    "options": {
+      "A": "Leave it in place until the gagging subsides on its own, accepting the risk of vomiting and aspiration",
+      "B": "Insert it further past the point of resistance to bypass the gag reflex",
+      "C": "Remove the airway and be prepared to suction, since an intact gag reflex contraindicates its use",
+      "D": "Replace it immediately with a larger oropharyngeal airway of the next size"
+    },
+    "answer": "C",
+    "explanation": "A gag reflex means the patient can still protect the airway and cannot tolerate an oral airway, so the device is removed with suction ready, since gagging risks vomiting and aspiration. C is correct. A leaves the trigger in place and invites vomiting. B forces the airway past active resistance, which worsens gagging and can injure the pharynx. D swaps the size but does not address the real problem, an intact gag reflex, and a nasopharyngeal airway is generally the better-tolerated adjunct here instead."
+  },
+  {
+    "n": 5,
+    "domain": "Trauma",
+    "difficulty": 2,
+    "question": "A patient has a stab wound to the abdomen with loops of bowel visibly protruding through the wound. What is the correct field management of this injury?",
+    "options": {
+      "A": "Gently push the protruding bowel back into the abdominal cavity before dressing the wound",
+      "B": "Apply a dry, non-occlusive gauze dressing loosely over the area with no additional covering",
+      "C": "Leave the wound completely uncovered to allow visual monitoring of the bowel during transport",
+      "D": "Cover the exposed bowel with a moist, sterile dressing and an occlusive outer layer"
+    },
+    "answer": "D",
+    "explanation": "For an abdominal evisceration, the EMT covers the exposed bowel with a moist, sterile dressing and often an occlusive outer covering to prevent the tissue from drying out, and never attempts to push the protruding organs back into the abdominal cavity, since that risks introducing infection and further injury. Pushing bowel back into the abdomen is explicitly contraindicated in prehospital care for exactly this reason. A dry, non-occlusive dressing does not protect exposed bowel from drying and injury the way a moist, protected dressing does. Leaving the wound completely uncovered exposes the bowel to further contamination, drying, and heat loss, and is not appropriate simply to allow visual monitoring, which can be done with a covered wound as well."
+  },
+  {
+    "n": 6,
+    "domain": "EMS Operations",
+    "difficulty": 2,
+    "question": "An EMT arrives at a scene where a power line is down across the vehicle involved in a crash. What is the first priority?",
+    "options": {
+      "A": "Immediately approach the vehicle to begin assessing the patients inside",
+      "B": "Move the downed line aside with a wooden pole to clear access to the vehicle",
+      "C": "Ensure scene safety and keep everyone clear until the utility company confirms the line is de-energized",
+      "D": "Instruct the vehicle's occupants to exit the vehicle immediately and walk directly toward the waiting crew"
+    },
+    "answer": "C",
+    "explanation": "Scene safety precedes patient care, because an injured rescuer adds a patient and removes a provider; downed lines are handled only by the utility, and occupants are told to remain in the vehicle until the line is confirmed de-energized. C is correct. A approaches a vehicle in contact with a potentially energized line, risking electrocution. B uses an object to move a line, which does not reliably prevent conduction and remains a live-wire hazard. D has occupants exit into a field that may still be energized around the vehicle, which is generally the safer place to stay."
+  },
+  {
+    "n": 7,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 3,
+    "question": "A woman in her third trimester reports sudden onset of painless, bright red vaginal bleeding with a soft, non-tender abdomen and no history of trauma. How does this presentation help the EMT distinguish the likely cause of bleeding?",
+    "options": {
+      "A": "The painless, bright red bleeding with a soft abdomen is more consistent with placenta previa than with placental abruption",
+      "B": "The painless bleeding rules out any serious obstetric cause and only requires routine prenatal follow-up",
+      "C": "A soft, non-tender abdomen with bleeding always indicates labor has begun and delivery is imminent",
+      "D": "This presentation is identical to placental abruption, so the two conditions cannot be distinguished in the field"
+    },
+    "answer": "A",
+    "explanation": "Painless, bright red vaginal bleeding with a soft, non-tender abdomen is the classic description of placenta previa, where the placenta covers or lies near the cervix, in contrast to placental abruption, which typically presents with painful bleeding and a rigid, tender abdomen; recognizing the pattern helps the EMT communicate a more accurate picture to the receiving hospital even though field diagnosis is not required. This bleeding is not routine and still requires transport and monitoring, so dismissing it as benign is wrong. A soft abdomen with bleeding does not by itself confirm active labor. The two conditions do have distinguishable field presentations, so claiming they cannot be told apart is incorrect."
+  },
+  {
+    "n": 8,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 3,
+    "question": "An EMT preparing to place AED pads notices a small rectangular medication patch on the patient's chest directly where a pad needs to go. What should the EMT do?",
+    "options": {
+      "A": "Place the pad directly on top of the patch, since the patch will not affect pad function",
+      "B": "Remove the patch with a gloved hand, wipe the area if needed, and then place the pad on the now-clear skin",
+      "C": "Move the pad to the opposite side of the chest without removing the patch, leaving it in place under the original planned site",
+      "D": "Cancel AED use entirely because a medication patch makes defibrillation unsafe"
+    },
+    "answer": "B",
+    "explanation": "A transdermal medication patch under an AED pad can block delivery of current and, in some cases, cause a burn, so the EMT should remove it with a gloved hand, wipe the area of any residual medication, and then apply the pad to clean skin. Placing the pad directly over the patch risks both reduced shock effectiveness and skin injury. Simply relocating the pad without removing the patch still leaves a barrier under whichever pad ends up covering that area if standard placement is needed, and does not address the medication residue itself as thoroughly as removal does. The presence of a patch does not make defibrillation unsafe overall; it only requires this quick modification before pad placement."
+  },
+  {
+    "n": 9,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 3,
+    "question": "A conscious patient with a history of congestive heart failure is in significant respiratory distress from pulmonary edema, anxious, and able to follow commands and maintain their own airway. What EMT-level intervention is appropriate if it is within local protocol?",
+    "options": {
+      "A": "Bag-valve mask ventilation at a controlled rate, since the patient is not breathing effectively enough on their own",
+      "B": "Continuous positive airway pressure (CPAP)",
+      "C": "Withhold any respiratory support device since the patient is still conscious",
+      "D": "Immediate advanced airway placement regardless of the patient's mental status"
+    },
+    "answer": "B",
+    "explanation": "CPAP is appropriate for a conscious, cooperative patient in significant respiratory distress from a condition like pulmonary edema who can follow commands and protect their own airway, because the positive pressure helps push fluid out of the alveoli and reduces the work of breathing without requiring the patient to be sedated or intubated. Bag-valve mask ventilation is used for patients who are not breathing adequately on their own, not for a conscious patient who is breathing spontaneously, however distressed. Withholding all respiratory support ignores an available, appropriate intervention for significant distress. Advanced airway placement is unnecessary and inappropriate for a conscious, cooperative patient who can protect their own airway."
+  },
+  {
+    "n": 10,
+    "domain": "Trauma",
+    "difficulty": 3,
+    "question": "A construction worker's arm is severed above the elbow in a machinery accident. Bleeding is controlled and the amputated part is recovered. How should the amputated part be prepared for transport?",
+    "options": {
+      "A": "Wrap the part in sterile gauze, place it in a plastic bag, and keep it cool without direct ice contact",
+      "B": "Submerge the amputated part directly in a container of ice water for the entire duration of transport to the hospital",
+      "C": "Wrap the part in a warm, moist towel to keep its tissue temperature elevated",
+      "D": "Leave the part uncovered and unpackaged so the trauma team can inspect it on arrival"
+    },
+    "answer": "A",
+    "explanation": "An amputated part is best preserved by wrapping it in sterile gauze, sealing it in a plastic bag, and keeping it cool on ice without direct contact, since direct ice or water contact can cause frostbite damage to viable tissue. A is correct. B, direct submersion in ice water, damages tissue through prolonged cold and water exposure. C keeps the part warm, which accelerates cellular breakdown rather than preserving it. D leaves the part unprotected and exposed to contamination and drying before reattachment can be attempted."
+  },
+  {
+    "n": 11,
+    "domain": "EMS Operations",
+    "difficulty": 3,
+    "question": "An EMT recertifying through the continuing-education pathway wants to confirm that the three NCCP components sum to the full recertification requirement. Adding the national component, the state/local component, and the individual component together, what total number of continuing-education hours results?",
+    "options": {
+      "A": "30 hours",
+      "B": "20 hours",
+      "C": "40 hours",
+      "D": "50 hours"
+    },
+    "answer": "C",
+    "explanation": "The NCCP components sum to 20 hours national, plus 10 hours state/local, plus 10 hours individual, which totals 40 hours, matching the full recertification requirement. C is correct. A, 30 hours, omits one of the three 10-hour components. B, 20 hours, counts only the national component and leaves out the other two entirely. D, 50 hours, overstates the total beyond what the three documented components actually sum to."
+  },
+  {
+    "n": 12,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 4,
+    "question": "A patient develops hives, lip swelling, and a hoarse voice minutes after eating shellfish, then becomes hypotensive and short of breath. Beyond assisting with any prescribed epinephrine, what should the EMT prepare for?",
+    "options": {
+      "A": "Delaying any oxygen administration until the visible hives have fully resolved",
+      "B": "Withholding all treatment entirely until advanced life support personnel arrive on scene to take over",
+      "C": "Applying a tourniquet above the site where the allergic trigger was ingested",
+      "D": "Rapid transport and continuous monitoring for airway compromise and worsening shock"
+    },
+    "answer": "D",
+    "explanation": "Anaphylaxis with airway and circulatory involvement can deteriorate rapidly even after epinephrine is given, so continuous reassessment, supportive care, and prompt transport are essential. D is correct. A delays oxygen based on a skin finding that has no bearing on airway or breathing status. B withholds all care while the reaction is actively progressing toward airway compromise and shock. C proposes a tourniquet for a systemic reaction absorbed through the gut, where there is no single entry site a tourniquet could isolate."
+  },
+  {
+    "n": 13,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 3,
+    "question": "A patient recovering at home from a heart attack three days ago now reports new chest pressure that is different from before, along with shortness of breath. The patient asks if this is just normal healing discomfort. What should the EMT communicate and do?",
+    "options": {
+      "A": "Reassure the patient this is expected post-heart-attack healing and no further evaluation is needed",
+      "B": "Advise the patient to take an over-the-counter pain reliever and monitor at home for another day",
+      "C": "Assume the pain is muscular from CPR performed during the original event and needs no further workup",
+      "D": "Recognize that new or changing chest pain after a recent heart attack can indicate a new cardiac event or complication"
+    },
+    "answer": "D",
+    "explanation": "New or different chest pain in the days following a heart attack can signal a new ischemic event, an extension of the original injury, or another complication, so it should not be assumed to be routine healing discomfort, and the EMT transports for prompt evaluation. Reassuring the patient that this is expected healing risks missing a serious new cardiac event. Recommending an over-the-counter pain reliever and home monitoring delays care for a potentially serious cardiac complication. Assuming the pain is simply musculoskeletal from prior CPR is a guess that is not supported without evaluation and could miss a genuine cardiac cause."
+  },
+  {
+    "n": 14,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 3,
+    "question": "An EMT is considering CPAP for a patient in respiratory distress. Which finding would make CPAP inappropriate for this patient?",
+    "options": {
+      "A": "A respiratory rate of 28 with accessory muscle use",
+      "B": "A pulse oximetry reading of 88 percent on room air",
+      "C": "The patient is unresponsive with inadequate respiratory effort",
+      "D": "Audible wheezing on auscultation of both lung fields"
+    },
+    "answer": "C",
+    "explanation": "CPAP requires a patient who can maintain their own airway and has adequate spontaneous respiratory effort to benefit from the added pressure support, so an unresponsive patient with inadequate respiratory effort who cannot protect their airway is not a candidate and instead needs bag-valve mask ventilation or more advanced airway management. A high respiratory rate with accessory muscle use, low oxygen saturation, and wheezing are all signs of respiratory distress that support the need for respiratory intervention, including CPAP when the patient remains conscious and cooperative, rather than findings that rule it out. Distinguishing an unresponsive, inadequately breathing patient from a distressed but conscious, adequately breathing one is the key contraindication to recognize."
+  },
+  {
+    "n": 15,
+    "domain": "Trauma",
+    "difficulty": 2,
+    "question": "A patient has an object impaled in the thigh after a fall onto a metal fence post. What is the correct field management of the impaled object?",
+    "options": {
+      "A": "Remove the object first to allow direct pressure to be applied to the wound",
+      "B": "Stabilize the object in place with bulky dressings and do not attempt removal",
+      "C": "Shorten the object by cutting it down as close to the skin surface as possible",
+      "D": "Apply a tourniquet directly over the impaled object itself proximal to the skin"
+    },
+    "answer": "B",
+    "explanation": "Impaled objects are stabilized in place with bulky dressings to prevent further movement and tissue damage, since removal can cause uncontrolled hemorrhage if the object is tamponading a vessel. B is correct. A removes the object first, the exact action that risks releasing a tamponading effect. C, cutting the object down, transmits vibration and movement into the wound track and is not a field EMT task on a post embedded this way. D places a tourniquet over the object itself rather than proximal to the injury, which cannot compress the vessel effectively."
+  },
+  {
+    "n": 16,
+    "domain": "EMS Operations",
+    "difficulty": 3,
+    "question": "An EMT encounters an unusual clinical situation not clearly covered by standing protocols and needs guidance before proceeding with an intervention. What is the appropriate action?",
+    "options": {
+      "A": "Contact online medical direction for real-time physician guidance",
+      "B": "Proceed with the intervention anyway based on personal judgment alone",
+      "C": "Wait until returning to base at the end of the shift to ask a supervisor",
+      "D": "Refuse to provide any further care until the situation somehow resolves itself"
+    },
+    "answer": "A",
+    "explanation": "When a situation falls outside standing protocols, contacting online medical direction lets a physician give real-time guidance tailored to the specific situation. A is correct. B substitutes personal judgment for the physician oversight the situation calls for, outside what protocols cover. C delays guidance for hours when the patient's needs are often time-sensitive. D withholds all care rather than seeking the guidance that would allow appropriate treatment to proceed."
+  },
+  {
+    "n": 17,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 3,
+    "question": "During assessment of a patient who has just been told they have a terminal illness, the patient becomes tearful and repeatedly states, \"If I just take better care of myself and follow every instruction, maybe this will go away.\" Which stage of the grieving process does this response BEST reflect?",
+    "options": {
+      "A": "Denial",
+      "B": "Depression",
+      "C": "Acceptance",
+      "D": "Bargaining"
+    },
+    "answer": "D",
+    "explanation": "Bargaining is the stage marked by attempts to negotiate or make a deal, often framed as \"if I do X, then Y won't happen,\" in an effort to postpone or reverse the loss. This patient accepts the diagnosis and is trying to strike a deal with fate by following every instruction, which is bargaining. Denial is a refusal to accept that the diagnosis is real (\"this can't be true\"), which is not what the patient says. Depression involves withdrawal and sadness over the loss, and acceptance is coming to terms with it; neither involves trying to change the outcome."
+  },
+  {
+    "n": 18,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 2,
+    "question": "After a shock is delivered, what should the EMT do immediately, before checking for a pulse or rhythm change?",
+    "options": {
+      "A": "Pause for thirty seconds to observe the patient for any spontaneous movement",
+      "B": "Check for a carotid pulse right away to see if the shock was successful",
+      "C": "Immediately resume chest compressions for a full two-minute cycle before the next rhythm check",
+      "D": "Administer rescue breaths only, without resuming compressions, for the next minute"
+    },
+    "answer": "C",
+    "explanation": "Immediately after a shock, chest compressions are resumed right away for a full two-minute cycle before the next rhythm and pulse check, because even a successfully converted rhythm typically needs a brief period of circulatory support to generate an effective pulse, and pausing to look for immediate signs of life wastes valuable compression time. Pausing thirty seconds to watch for movement needlessly delays compressions during a period when perfusion is still critical. Checking a pulse immediately after the shock, before any compressions, does not follow the standard resuscitation cycle and adds an unnecessary interruption. Providing only breaths without compressions ignores the need for continued circulatory support that compressions provide, regardless of whether the shock organized the rhythm."
+  },
+  {
+    "n": 19,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 2,
+    "question": "A pediatric patient presents with a muffled voice, drooling, high fever, and stridor, sitting upright and leaning forward. Which action should the EMT avoid?",
+    "options": {
+      "A": "Allowing the patient to remain seated upright in whatever position feels most comfortable",
+      "B": "Attempting to visualize the posterior oropharynx with a tongue depressor",
+      "C": "Administering high-flow oxygen by blow-by technique in a calm, non-threatening manner",
+      "D": "Preparing the unit for the possibility of a rapid transport to a pediatric-capable facility"
+    },
+    "answer": "B",
+    "explanation": "This presentation suggests a possible airway emergency such as epiglottitis, and attempting to visualize the posterior oropharynx with a tongue depressor can trigger complete airway obstruction through laryngospasm or swelling, so it must be avoided. B is correct as the action to avoid. A, allowing a position of comfort, is appropriate and should not be disturbed. C, blow-by oxygen delivered without agitating the child, is an appropriate supportive measure. D, preparing for rapid transport, is also appropriate given the risk of sudden deterioration."
+  },
+  {
+    "n": 20,
+    "domain": "Trauma",
+    "difficulty": 3,
+    "question": "A patient has an isolated, closed mid-shaft femur fracture with no apparent injury to the hip, knee, or lower leg. What device is appropriate for splinting this fracture, and why?",
+    "options": {
+      "A": "A traction splint",
+      "B": "A rigid board splint only, since traction splints are never appropriate for femur fractures",
+      "C": "A traction splint, applied even though the patient also has a suspected hip fracture, since traction is always beneficial regardless of associated injuries",
+      "D": "No splinting device at all, since femur fractures should only be stabilized at the hospital"
+    },
+    "answer": "A",
+    "explanation": "A traction splint is specifically indicated for an isolated, closed mid-shaft femur fracture without involvement of the hip, knee, or lower leg, because it applies counter-traction that reduces muscle spasm, realigns the fracture, and significantly reduces pain and further soft-tissue injury during transport. A rigid board splint alone does not provide the traction needed to counteract the strong thigh muscles pulling on a femur fracture. Using a traction splint when a hip fracture is also suspected is specifically contraindicated, since traction across an injured hip joint can worsen that injury, making the associated-injury caveat essential to this decision. Femur fractures should be splinted in the field before transport whenever possible, since movement of an unsplinted fracture increases pain, bleeding, and further tissue damage."
+  },
+  {
+    "n": 21,
+    "domain": "EMS Operations",
+    "difficulty": 2,
+    "question": "An EMT arrives at a residence for a reported fall and notices a large dog barking aggressively near the front door. What is the appropriate first action?",
+    "options": {
+      "A": "Enter the residence quickly to reach the patient before the aggressive dog can react any further",
+      "B": "Attempt to approach and pet the aggressive dog in order to calm it down",
+      "C": "Spray the dog directly with an irritant to clear a path into the residence",
+      "D": "Request that the dog be secured in another room or that animal control assist before entering"
+    },
+    "answer": "D",
+    "explanation": "An aggressive animal on scene is a safety hazard that must be addressed before entry, so the EMT requests the dog be secured elsewhere or waits for appropriate assistance such as animal control. D is correct. A rushes past an active hazard rather than resolving it first, risking injury to the crew. B, approaching to pet an aggressive dog, is far more likely to provoke a bite than to calm the animal. C escalates the confrontation and can injure the animal or provoke a more aggressive response."
+  },
+  {
+    "n": 22,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 4,
+    "question": "During delivery, the fetal head delivers but the anterior shoulder becomes lodged behind the mother's pubic bone and further progress stops. What initial positioning maneuver should the EMT have the mother perform?",
+    "options": {
+      "A": "Sharply flex the mother's thighs tightly up toward her abdomen (the McRoberts position)",
+      "B": "Have the mother lie flat with legs together to reduce pelvic diameter",
+      "C": "Have the mother stand and squat repeatedly to shift fetal position",
+      "D": "Apply firm fundal pressure immediately while the mother remains in a seated position"
+    },
+    "answer": "A",
+    "explanation": "This presentation describes shoulder dystocia, and the McRoberts maneuver — sharply flexing the mother's thighs up toward her abdomen — is the recommended first-line positioning technique because it rotates the pelvis and often frees the impacted shoulder without additional intervention. Lying flat with legs together does nothing to widen the pelvic outlet and can worsen the obstruction. Standing and squatting repeatedly is not the taught maneuver and delays a time-sensitive delivery. Fundal pressure is discouraged as an initial step because it can worsen impaction of the shoulder rather than relieving it."
+  },
+  {
+    "n": 23,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 3,
+    "question": "During a cardiac arrest resuscitation, the EMT team lead reminds the crew to maximize the chest compression fraction. What does this instruction mean in practice?",
+    "options": {
+      "A": "Increase the compression rate as fast as possible regardless of depth",
+      "B": "Increase compression depth beyond the recommended range to compensate for any pauses",
+      "C": "Minimize all pauses in chest compressions",
+      "D": "Switch to ventilation-only care whenever compressions are paused for a pulse check"
+    },
+    "answer": "C",
+    "explanation": "Chest compression fraction is the proportion of total resuscitation time that compressions are actually being delivered, and maximizing it means minimizing every avoidable pause — for rhythm analysis, airway attempts, moving the patient, or IV access — since more time with blood flowing correlates with better outcomes. Simply speeding up the compression rate does not address pauses and can push the rate outside the recommended range. Exceeding the recommended compression depth range does not compensate for hands-off time and can cause injury. Switching to ventilation-only during a pulse check does not address the compression fraction, and pulse checks themselves should be kept brief to limit the very pauses this instruction is meant to reduce."
+  },
+  {
+    "n": 24,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 4,
+    "question": "An EMT is called to assist a patient with a total laryngectomy (surgical removal of the larynx with a permanent neck stoma and no connection between the mouth and the trachea) who is in respiratory distress. How should this patient be ventilated if bag-valve mask support is needed?",
+    "options": {
+      "A": "Through the mouth and nose in the standard fashion, since a laryngectomy is managed identically to a tracheostomy",
+      "B": "Directly through the neck stoma",
+      "C": "By alternating between the mouth and the stoma every few breaths",
+      "D": "Ventilation cannot be performed on a laryngectomy patient under any circumstances"
+    },
+    "answer": "B",
+    "explanation": "A total laryngectomy permanently separates the airway from the mouth and nose, so the neck stoma is the only route air can reach the lungs, meaning any bag-valve mask ventilation must be delivered directly over the stoma rather than the face; this is an important distinction from a tracheostomy, where some patients may still have a natural upper airway connection. Attempting standard mouth-and-nose ventilation on a laryngectomy patient will fail completely, since no air can travel from the mouth to the lungs regardless of technique. Alternating between the mouth and stoma wastes critical time attempting a route that cannot work at all. Ventilation is very much possible and necessary in this patient; it simply must be directed at the correct anatomical opening."
+  },
+  {
+    "n": 25,
+    "domain": "Trauma",
+    "difficulty": 4,
+    "question": "A patient has a gunshot wound to the mid-thigh with an obvious deformity suggesting a fracture of the femur, but is otherwise stable with normal vital signs and no other injuries found. According to CDC field triage anatomic criteria, what does a penetrating injury of this type generally indicate for transport?",
+    "options": {
+      "A": "Because the patient's vital signs are currently normal, standard non-trauma-center transport is appropriate",
+      "B": "Anatomic criteria only apply to penetrating injuries of the head, neck, or torso, so this thigh wound does not meet any anatomic criterion",
+      "C": "The decision should be based solely on the patient's pain level rather than the injury itself",
+      "D": "Transport to a trauma center is generally indicated based on anatomic injury criteria, even with currently normal vital signs"
+    },
+    "answer": "D",
+    "explanation": "CDC field triage anatomic criteria include specific injury patterns, such as certain penetrating extremity injuries with suspected fracture, that indicate trauma center transport even when a patient's vital signs are currently normal, because significant injury can be present despite stable initial vitals, and anatomic criteria exist precisely to catch this group. Relying only on currently normal vital signs and choosing standard transport ignores this anatomic layer of the triage scheme, which exists as a separate check from the physiologic criteria. Anatomic criteria are broader than only head, neck, or torso injuries; they include other significant patterns such as this one, so this thigh wound is not automatically excluded. Pain level is a subjective symptom, not one of the objective anatomic criteria the triage scheme is built around."
+  },
+  {
+    "n": 26,
+    "domain": "EMS Operations",
+    "difficulty": 3,
+    "question": "A candidate has failed the cognitive exam four times and asks how many attempts remain under the attempt policy. What is the correct answer?",
+    "options": {
+      "A": "0 — the candidate has already reached the maximum",
+      "B": "1",
+      "C": "2",
+      "D": "3"
+    },
+    "answer": "C",
+    "explanation": "A maximum of six total attempts is permitted, so after four failed attempts, 6 minus 4 leaves 2 attempts remaining. C is correct. A wrongly assumes the maximum has already been reached after only four attempts. B undercounts the remaining attempts as one instead of two. D overcounts the remaining attempts as three, one more than the policy actually allows."
+  },
+  {
+    "n": 27,
+    "domain": "Medical, Obstetrics and Gynecology",
+    "difficulty": 3,
+    "question": "A patient with a history of heavy daily alcohol use who stopped drinking two days ago now has a generalized seizure. What should the EMT understand about this presentation?",
+    "options": {
+      "A": "Alcohol withdrawal seizures are a recognized, potentially serious complication",
+      "B": "Seizures are an expected and low-risk part of alcohol withdrawal that typically requires no transport",
+      "C": "This must be a febrile seizure unrelated to the alcohol history, since alcohol withdrawal does not cause seizures",
+      "D": "The seizure confirms epilepsy and the patient should be told their alcohol use is not related to the event"
+    },
+    "answer": "A",
+    "explanation": "Alcohol withdrawal seizures are a well-documented, potentially serious complication that can occur within the first two days after stopping heavy, sustained drinking, and repeated withdrawal episodes lower the seizure threshold further; this patient needs prompt transport for evaluation and monitoring since withdrawal can progress to more severe complications. Calling it expected and low-risk minimizes a genuine emergency. Dismissing the alcohol history as unrelated ignores the timeline and known pathophysiology. Labeling it definitively as epilepsy and decoupling it from the alcohol history is not something the EMT can conclude in the field and is not supported by the presentation."
+  },
+  {
+    "n": 28,
+    "domain": "Cardiology and Resuscitation",
+    "difficulty": 2,
+    "question": "An AED analyzes an adult in cardiac arrest and states \"no shock advised.\" The patient remains pulseless and apneic. What should the EMT do?",
+    "options": {
+      "A": "Assume the patient cannot be helped further and discontinue all resuscitative efforts",
+      "B": "Immediately resume high-quality chest compressions and ventilations rather than stopping care",
+      "C": "Re-apply the pads to a different location and re-analyze repeatedly until a shock is advised",
+      "D": "Assume the AED has malfunctioned and switch to a different device before continuing care"
+    },
+    "answer": "B",
+    "explanation": "A \"no shock advised\" result means the AED did not detect a shockable rhythm, which can reflect a non-shockable rhythm such as asystole or pulseless electrical activity rather than the absence of a problem, so the EMT immediately resumes high-quality chest compressions and ventilations, since CPR remains the primary treatment for these rhythms and resuscitation is not stopped based on this result alone. Discontinuing all efforts misreads \"no shock advised\" as meaning nothing more can be done, when in fact continued CPR and transport are still indicated. Repeatedly moving the pads and re-analyzing wastes critical compression time without changing the underlying rhythm, since pad placement is not the reason a non-shockable rhythm is present. Assuming the device has malfunctioned is not supported by a routine \"no shock advised\" result, which is an expected and common AED output, not a sign of equipment failure."
+  },
+  {
+    "n": 29,
+    "domain": "Airway, Respiration and Ventilation",
+    "difficulty": 3,
+    "question": "A patient with no history of chronic lung disease is in mild respiratory distress from a suspected pneumonia, with a pulse oximetry reading of 90 percent. Once supplemental oxygen is started, what is the appropriate general target for titration in this patient?",
+    "options": {
+      "A": "Titrate oxygen to keep saturation as close to 100 percent as possible at all times",
+      "B": "Withhold oxygen entirely since 90 percent is within an acceptable range for this patient",
+      "C": "Titrate to whatever flow rate is easiest to set up, without regard to a saturation target",
+      "D": "Titrate oxygen to a saturation of about 94 to 99 percent"
+    },
+    "answer": "D",
+    "explanation": "For a patient without chronic lung disease, supplemental oxygen is generally titrated to a saturation of roughly 94 to 99 percent. Pushing saturation toward 100 percent by delivering excessive oxygen offers no added benefit and can be associated with harm in some patients; the goal is adequate oxygenation, not the highest number possible. A saturation of 90 percent with respiratory distress is a reason to give oxygen, so withholding it fails a patient who needs correction. Choosing a flow rate with no saturation target defeats the purpose of pulse oximetry guiding therapy. Patients with chronic obstructive pulmonary disease may need a somewhat different target range per protocol."
+  },
+  {
+    "n": 30,
+    "domain": "Trauma",
+    "difficulty": 4,
+    "question": "A patient contacted a high-voltage power line and has only small, localized entry and exit burn marks visible on the skin. The patient reports muscle pain throughout the body and the EMT notes an irregular pulse. Why should the EMT be concerned despite the small visible burns?",
+    "options": {
+      "A": "Small visible burns always mean the injury is minor, and the internal complaint can be attributed to anxiety",
+      "B": "The irregular pulse is unrelated to the electrical contact and should be treated as a separate, coincidental problem",
+      "C": "Electrical injury can cause extensive internal damage, including cardiac arrhythmias and deep tissue injury",
+      "D": "Only the visible entry and exit wounds need to be dressed, with no other assessment required"
+    },
+    "answer": "C",
+    "explanation": "Electrical current travels through the body along the path of least resistance, and the visible skin burns at entry and exit points often significantly understate the true extent of internal injury, including muscle damage, fractures, and cardiac arrhythmias, so this patient's whole-body muscle pain and irregular pulse must be taken seriously and are consistent with the internal effects of electrical injury rather than downplayed based on the small visible wounds. Assuming small burns mean a minor injury overlooks this well-documented pattern of disproportionate internal damage. The irregular pulse is a recognized potential complication of electrical injury on the heart's conduction system, not an unrelated coincidence, and should be monitored closely with cardiac monitoring in mind. Limiting care to dressing the visible wounds ignores the systemic assessment and monitoring this mechanism specifically requires."
+  }
+]

@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 4,
+    "question": "A company is moving from a commercial on-premises database engine to a different open-source engine on AWS. Which combination of AWS tools supports converting the schema and stored procedures and then moving the data with the source kept running?",
+    "options": {
+      "A": "AWS Snowball for the schema and AWS Backup for the data",
+      "B": "AWS Glue for the schema and Amazon Kinesis for the data",
+      "C": "AWS CloudFormation for the schema and Amazon S3 for the data",
+      "D": "AWS Schema Conversion Tool and AWS Database Migration Service"
+    },
+    "answer": "D",
+    "explanation": "AWS Schema Conversion Tool translates schema objects and procedural code between different database engines, and AWS Database Migration Service copies the data while the source database stays operational, so together they handle a change of engine. AWS Glue does maintain a data catalog and transform data, but its role is analytics-oriented extract, transform, and load work rather than converting a commercial engine's stored procedures for a new target. Snowball is a physical data-transfer device and AWS Backup protects data without converting it. CloudFormation provisions resources from templates and does not convert a database schema, and S3 is storage, not a migration tool."
+  },
+  {
+    "n": 2,
+    "domain": "Security and Compliance",
+    "difficulty": 3,
+    "question": "An auditor asks a team to prove that no storage volume in the account has been left unencrypted at any point in the past six months, and to show when any non-compliant resource was created and corrected. Which service records that history?",
+    "options": {
+      "A": "Amazon CloudWatch",
+      "B": "AWS Shield",
+      "C": "AWS Config",
+      "D": "AWS Artifact"
+    },
+    "answer": "C",
+    "explanation": "AWS Config records the configuration of resources over time and evaluates them against rules, so it can show both the current compliance state and the historical timeline of when a resource drifted and when it was remediated. Amazon CloudWatch is the common wrong choice because it also collects data continuously, but CloudWatch records operational metrics and logs describing how resources are performing, not the configuration settings of the resources themselves. AWS Artifact supplies AWS compliance reports, not a customer's own resource history."
+  },
+  {
+    "n": 3,
+    "domain": "Cloud Concepts",
+    "difficulty": 2,
+    "question": "A hospital keeps its patient records system on servers inside its own building for regulatory reasons, while running analytics and reporting workloads on AWS with a private link between the two environments. Which cloud deployment model does this describe?",
+    "options": {
+      "A": "A fully cloud-based deployment",
+      "B": "A hybrid deployment",
+      "C": "A multi-tenant deployment",
+      "D": "An entirely on-premises deployment"
+    },
+    "answer": "B",
+    "explanation": "A hybrid deployment connects resources that remain in an organization's own facility with resources running in the cloud, which is the arrangement described: the records system stays on local servers while analytics run on AWS over a private link. A fully cloud-based deployment requires every part of the application to run in the cloud, and here the records system deliberately does not. An entirely on-premises deployment would have no AWS workloads, yet the analytics run there. Multi-tenant describes how a provider shares underlying infrastructure among customers and is not a deployment model."
+  },
+  {
+    "n": 4,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 5,
+    "question": "An engineering organization changes instance families several times a year as workloads evolve, and a growing share of its compute now runs as containers and functions rather than on instances. It wants a commitment-based discount that follows those shifts instead of binding it to one instance family. Which option fits best?",
+    "options": {
+      "A": "A Compute Savings Plan",
+      "B": "Standard Reserved Instances",
+      "C": "Capacity Reservations in each Region",
+      "D": "Dedicated Instances with a term commitment"
+    },
+    "answer": "A",
+    "explanation": "A Compute Savings Plan commits to a consistent hourly spend rather than to a specific resource, and the discount applies automatically across instance families, sizes, and Regions as well as to serverless container and function compute. Standard Reserved Instances are the natural instinct because they offer the deepest headline discount, but that discount is tied to a specific instance family in a Region and does not extend to container or function compute, so an organization that keeps changing shape would repeatedly strand its commitment."
+  },
+  {
+    "n": 5,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 5,
+    "question": "A multiplayer game server accepts long-lived, non-cacheable UDP sessions from players worldwide. The team wants traffic to enter the AWS network as close to each player as possible and be routed to the healthiest regional endpoint over static addresses. Which service fits better than a content delivery network?",
+    "options": {
+      "A": "Amazon CloudFront with an increased cache duration",
+      "B": "AWS Global Accelerator",
+      "C": "Amazon Route 53 with a weighted routing policy",
+      "D": "Elastic Load Balancing in each participating Region"
+    },
+    "answer": "B",
+    "explanation": "AWS Global Accelerator provides static entry addresses, pulls traffic onto the AWS backbone at a nearby edge, and routes each connection to the healthiest available endpoint, which suits non-cacheable session traffic including UDP. Amazon CloudFront is tempting whenever a question mentions global users and edge locations, but CloudFront exists to cache and deliver content, and a game session with no cacheable payload gains nothing from a longer cache duration. Route 53 influences DNS resolution but does not carry the session traffic itself."
+  },
+  {
+    "n": 6,
+    "domain": "Security and Compliance",
+    "difficulty": 2,
+    "question": "Which practice most directly reduces the risk that a compromised password alone grants access to the AWS root user?",
+    "options": {
+      "A": "Enabling multi-factor authentication (MFA) on the root user",
+      "B": "Sharing the root credentials across the operations team",
+      "C": "Using the root user for all daily administrative tasks",
+      "D": "Disabling CloudTrail to reduce log volume"
+    },
+    "answer": "A",
+    "explanation": "MFA adds a second factor so a stolen password alone is not enough to sign in, which is strongly recommended for the highly privileged root user. B increases exposure, C violates the guidance to avoid daily root use, and D removes an audit trail rather than improving authentication security."
+  },
+  {
+    "n": 7,
+    "domain": "Cloud Concepts",
+    "difficulty": 3,
+    "question": "A development team pushes application code to a service that provisions the servers, installs the language runtime, and configures load balancing on their behalf. The team never selects or signs in to an operating system. Which cloud service model are they consuming?",
+    "options": {
+      "A": "Infrastructure as a service",
+      "B": "Bare-metal server hosting",
+      "C": "Platform as a service",
+      "D": "Software as a service"
+    },
+    "answer": "C",
+    "explanation": "Platform as a service supplies the runtime environment and the operational plumbing beneath an application so the customer supplies only code and configuration. Infrastructure as a service is the classic wrong answer here because compute, storage, and networking are clearly involved, but with infrastructure as a service the customer chooses the instance, selects and patches the operating system, and configures the load balancer itself, none of which this team does. Software as a service would mean consuming a finished application, whereas this team is still writing and deploying its own."
+  },
+  {
+    "n": 8,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 3,
+    "question": "A startup currently has access only to documentation, whitepapers, and community forums, and cannot open a technical support case at all. It now wants to email AWS technical staff during business hours for general architecture guidance at the lowest possible cost. Which support plan is the minimum that meets this?",
+    "options": {
+      "A": "Basic Support",
+      "B": "Business Support",
+      "C": "Enterprise Support",
+      "D": "Developer Support"
+    },
+    "answer": "D",
+    "explanation": "Developer Support is the entry paid tier and is the first that permits opening technical support cases, providing email access to AWS technical staff during business hours for guidance of this kind. Business Support is the most tempting answer because it clearly satisfies the requirement too, but it adds around-the-clock access by phone and chat along with other capabilities the startup did not ask for, so it is not the lowest-cost plan that meets the stated need. Basic Support provides no technical case access whatsoever."
+  },
+  {
+    "n": 9,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 2,
+    "question": "A developer wants to run short, event-driven code without provisioning or managing any servers, paying only while the code executes. Which service is the BEST fit?",
+    "options": {
+      "A": "AWS Lambda",
+      "B": "Amazon EC2 Reserved Instances",
+      "C": "Amazon RDS",
+      "D": "AWS Direct Connect"
+    },
+    "answer": "A",
+    "explanation": "AWS Lambda is a serverless compute service that runs code in response to events and bills only for execution time, with no servers to manage. B requires managing EC2 instances, C is a managed relational database, and D is a networking connection; none are event-driven serverless compute."
+  },
+  {
+    "n": 10,
+    "domain": "Security and Compliance",
+    "difficulty": 3,
+    "question": "A healthcare application must protect records both while they sit in storage and while they move between the browser and the application servers. Which pair of controls addresses these two requirements respectively?",
+    "options": {
+      "A": "Multi-factor authentication for storage, and password policies for the network",
+      "B": "Encryption at rest for storage, and encryption in transit using TLS for the network",
+      "C": "Encryption in transit for storage, and encryption at rest for the network",
+      "D": "Object versioning for storage, and security groups for the network"
+    },
+    "answer": "B",
+    "explanation": "Encryption at rest protects data written to disk or object storage, and encryption in transit, normally implemented with TLS, protects data moving across a network, so that pairing matches storage and network respectively. Reversing the pairing, as one option does, assigns each control to the wrong place. Versioning guards against accidental overwrite and deletion rather than unauthorized reading of stored data, and a security group restricts which sources may connect without encrypting the traffic it allows. Multi-factor authentication and password policies control who can sign in; they do not encrypt data in storage or on the network."
+  },
+  {
+    "n": 11,
+    "domain": "Cloud Concepts",
+    "difficulty": 3,
+    "question": "Leadership asks what business outcomes the AWS Cloud Adoption Framework is intended to accelerate, beyond the technology change itself. Which outcome does the framework explicitly target?",
+    "options": {
+      "A": "A guaranteed reduction in application latency for every user",
+      "B": "Automatic compliance with every industry regulation",
+      "C": "A fixed, predictable monthly infrastructure bill",
+      "D": "Increased operational efficiency and reduced business risk"
+    },
+    "answer": "D",
+    "explanation": "The framework is organized around business outcomes such as reducing business risk, improving environmental, social, and governance performance, increasing revenue, and increasing operational efficiency. Option B is the trap for candidates who associate the framework's Governance and Security perspectives with compliance: the framework helps an organization build the capability to meet its obligations, but no framework and no provider makes a customer automatically compliant with regulations, because compliance depends on how the customer configures and operates its own workloads."
+  },
+  {
+    "n": 12,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 3,
+    "question": "A single AWS account hosts workloads belonging to four departments, and the finance team must split the monthly bill by department. Which mechanism makes those costs separable in billing reports?",
+    "options": {
+      "A": "Creating a separate IAM group for each department",
+      "B": "Placing each department's resources in its own VPC",
+      "C": "Applying and activating cost allocation tags on the resources",
+      "D": "Setting a separate AWS Budget for each department"
+    },
+    "answer": "C",
+    "explanation": "Cost allocation tags label resources with values such as a department name, and once activated in the billing console those tags become dimensions that split costs in billing reports and cost analysis. Option D is the most attractive wrong answer because budgets are undeniably a finance tool, but a budget monitors spending against a threshold and alerts when it is approached; it does not attribute existing charges to an owner, and in fact a per-department budget needs the tags to know which spending it is watching."
+  },
+  {
+    "n": 13,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 4,
+    "question": "A bank transfers large nightly batches between its own data center and AWS. Transfers over its internet circuit vary unpredictably in throughput, and the bank requires consistent bandwidth on a private link that does not traverse the public internet. Which option should it choose?",
+    "options": {
+      "A": "An AWS Site-to-Site VPN connection",
+      "B": "A larger internet circuit from its current provider",
+      "C": "AWS Direct Connect",
+      "D": "An AWS Client VPN endpoint"
+    },
+    "answer": "C",
+    "explanation": "AWS Direct Connect establishes a dedicated private network connection between a customer facility and AWS, delivering consistent bandwidth and avoiding the public internet entirely. AWS Site-to-Site VPN encrypts traffic, but the encrypted tunnel still travels over the public internet, so it inherits the throughput variability the bank wants to eliminate. A larger internet circuit adds capacity but remains the public internet, with the same unpredictability and no private path. Client VPN connects individual users rather than linking a data center to AWS."
+  },
+  {
+    "n": 14,
+    "domain": "Security and Compliance",
+    "difficulty": 4,
+    "question": "A security architect has standardized on a commercial intrusion prevention appliance from an independent software vendor and wants to run it on AWS with the charges appearing on the existing AWS invoice. Where should the architect obtain the product?",
+    "options": {
+      "A": "AWS Marketplace",
+      "B": "AWS Artifact",
+      "C": "AWS Service Catalog",
+      "D": "AWS Trusted Advisor"
+    },
+    "answer": "A",
+    "explanation": "AWS Marketplace is the curated store where customers find, subscribe to, and deploy third-party software, with charges consolidated onto the AWS bill, which fits a commercial appliance from an independent vendor. AWS Service Catalog also presents products for users to launch, but they are templates an organization has created and approved for its own internal use, not commercial offerings from outside vendors. AWS Artifact distributes compliance documentation and sells nothing. AWS Trusted Advisor inspects an account and recommends improvements; it is not a source of software."
+  },
+  {
+    "n": 15,
+    "domain": "Cloud Concepts",
+    "difficulty": 4,
+    "question": "An engineering group is asked to reduce the environmental impact of its cloud workloads by maximizing utilization of what it provisions and selecting more efficient hardware. Which pillar of the AWS Well-Architected Framework covers this objective?",
+    "options": {
+      "A": "Cost Optimization",
+      "B": "Sustainability",
+      "C": "Operational Excellence",
+      "D": "Performance Efficiency"
+    },
+    "answer": "B",
+    "explanation": "Sustainability is the Well-Architected pillar that addresses the environmental impact of running cloud workloads, including maximizing utilization so fewer resources are provisioned for the same result and choosing more efficient hardware. Cost Optimization often overlaps in practice, since higher utilization also lowers the bill, but its purpose is to reduce spend, whereas Sustainability aims to reduce environmental impact. A change can advance one without advancing the other. Operational Excellence concerns running and improving operations, and Performance Efficiency concerns using resources effectively to meet requirements; neither is about environmental impact."
+  },
+  {
+    "n": 16,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 3,
+    "question": "Before committing to a migration, a team wants to model the monthly cost of a proposed architecture that does not exist yet, adjusting instance sizes and storage volumes to compare options. Which AWS resource should they use?",
+    "options": {
+      "A": "AWS Cost Explorer",
+      "B": "AWS Cost and Usage Reports",
+      "C": "AWS Budgets",
+      "D": "AWS Pricing Calculator"
+    },
+    "answer": "D",
+    "explanation": "AWS Pricing Calculator produces cost estimates for architectures that have not been deployed, letting a team model configurations and compare alternatives before spending anything. AWS Cost Explorer is tempting because it is the well-known cost tool, but Cost Explorer visualizes and forecasts based on the account's actual historical usage, and an architecture that has never run generates no history for it to work from. Budgets likewise monitors real spending against thresholds."
+  },
+  {
+    "n": 17,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 3,
+    "question": "Regional managers want interactive dashboards and charts summarizing sales performance, accessible from a browser, without asking the data team to export spreadsheets each week. Which AWS service delivers this business intelligence capability?",
+    "options": {
+      "A": "Amazon QuickSight",
+      "B": "Amazon Athena",
+      "C": "Amazon OpenSearch Service",
+      "D": "AWS Glue"
+    },
+    "answer": "A",
+    "explanation": "Amazon QuickSight is the business intelligence service for building and sharing interactive dashboards and visualizations that non-technical users view in a browser, which removes the weekly spreadsheet export. Amazon Athena can produce the underlying query results, but it returns output to an analyst rather than presenting a maintained visual dashboard, so the manual weekly step would only move. Amazon OpenSearch Service provides search and log analytics, and AWS Glue prepares and catalogs data; neither is a dashboard tool for business users."
+  },
+  {
+    "n": 18,
+    "domain": "Security and Compliance",
+    "difficulty": 4,
+    "question": "An administrator holds an IAM identity with the AdministratorAccess policy attached and is asked to permanently close the organization's AWS account. The console does not offer the option. What explains this?",
+    "options": {
+      "A": "Administrator permissions must first be granted through a service control policy",
+      "B": "Account closure is available only after multi-factor authentication is disabled",
+      "C": "Account closure requires a support case rather than any console action",
+      "D": "Closing the account is one of the tasks that only the account root user can perform"
+    },
+    "answer": "D",
+    "explanation": "A small set of tasks is reserved for the account root user regardless of how broad an IAM identity's permissions are, and closing the AWS account is one of them. Option A is the plausible-sounding trap for candidates who know service control policies can restrict what member accounts do; a service control policy can only limit permissions, never grant a capability that is reserved to the root user in the first place. Option B inverts good practice, since disabling multi-factor authentication would weaken the account rather than unlock an action."
+  },
+  {
+    "n": 19,
+    "domain": "Cloud Concepts",
+    "difficulty": 3,
+    "question": "An application currently runs on a single large server. To improve resilience as well as capacity, the team adds several smaller identical servers behind a load balancer instead of upgrading to an even larger machine. Which scaling approach did the team choose?",
+    "options": {
+      "A": "Vertical scaling",
+      "B": "Horizontal scaling",
+      "C": "Rightsizing",
+      "D": "Vertical partitioning"
+    },
+    "answer": "B",
+    "explanation": "Horizontal scaling adds more instances of the same component and spreads load across them, which raises capacity and removes the single point of failure at the same time. Vertical scaling is the tempting choice because it also increases capacity, but it does so by making one machine bigger, which leaves that machine as a single point of failure and eventually hits a hardware ceiling. Rightsizing is a separate cost practice concerned with matching resource size to actual utilization, not with adding redundancy."
+  },
+  {
+    "n": 20,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 5,
+    "question": "A manufacturer has no in-house cloud skills and wants an outside organization to design and execute the migration of its plant systems, working alongside its staff for a year. Which route to expert assistance is intended for engagements of this kind?",
+    "options": {
+      "A": "Raising a technical support case for each design decision",
+      "B": "Posting the migration questions on AWS re:Post",
+      "C": "Engaging AWS Professional Services or an AWS Partner system integrator",
+      "D": "Enabling AWS Trusted Advisor across all accounts"
+    },
+    "answer": "C",
+    "explanation": "AWS Professional Services and the consulting partners in the AWS Partner Network, including system integrators, exist to be engaged for sustained delivery work such as designing and executing a migration alongside a customer's staff. Option A is the most plausible mistake because AWS Support really does employ expert engineers, but a support plan answers discrete technical questions and troubleshoots problems; it is not a delivery vehicle for a year-long project. AWS re:Post is a community question and answer service and cannot be tasked with execution."
+  },
+  {
+    "n": 21,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 4,
+    "question": "A ticketing site is unavailable during on-sale events because its fixed fleet of servers cannot absorb the surge, yet the same fleet sits mostly idle overnight. Which AWS capability addresses both halves of that problem?",
+    "options": {
+      "A": "Reserved capacity purchased for the peak fleet size",
+      "B": "EC2 Auto Scaling adjusting fleet size against demand",
+      "C": "Vertically resizing the servers to a larger instance type",
+      "D": "Adding a caching layer in front of the application"
+    },
+    "answer": "B",
+    "explanation": "EC2 Auto Scaling adds instances when demand rises and removes them when it falls, which resolves the surge failure and the overnight waste with a single mechanism. Option A is the trap for candidates who conflate purchasing options with capacity management: buying reserved capacity for the peak fleet size changes what the peak costs but leaves the same fixed number of servers idle at night, so it fixes neither problem. Option C raises the ceiling of one server but still requires guessing a fixed size in advance."
+  },
+  {
+    "n": 22,
+    "domain": "Security and Compliance",
+    "difficulty": 3,
+    "question": "Preparing for an annual industry audit, a team spends weeks manually gathering screenshots and exports to demonstrate that specific controls were operating. Which AWS service is built to collect that evidence continuously and map it to control frameworks?",
+    "options": {
+      "A": "AWS Audit Manager",
+      "B": "AWS Artifact",
+      "C": "AWS CloudTrail",
+      "D": "AWS Well-Architected Tool"
+    },
+    "answer": "A",
+    "explanation": "AWS Audit Manager continually collects evidence from a customer's AWS usage and organizes it against the controls of common frameworks, which replaces the manual evidence-gathering described. AWS Artifact is the near-miss, because it also relates to audits, but Artifact delivers AWS's own compliance reports and agreements covering AWS infrastructure, not evidence about how the customer configured and operated its own workloads. CloudTrail supplies raw API history without mapping it to any framework."
+  },
+  {
+    "n": 23,
+    "domain": "Cloud Concepts",
+    "difficulty": 3,
+    "question": "A team wants to formalize how it performs deployments, maintain runbooks for routine tasks, and refine its procedures after every incident so that day-to-day operations keep improving. Which Well-Architected pillar is the primary home for these practices?",
+    "options": {
+      "A": "Reliability",
+      "B": "Security",
+      "C": "Performance Efficiency",
+      "D": "Operational Excellence"
+    },
+    "answer": "D",
+    "explanation": "Operational Excellence covers running and monitoring systems to deliver business value and continually improving processes and procedures, which is what runbooks, deployment standards, and post-incident refinement describe. Reliability also touches recovery and change management, but its subject is whether the workload performs its intended function correctly and recovers from failure, not whether the team's operating procedures mature over time. Security concerns protecting data and systems, and Performance Efficiency concerns using computing resources efficiently; neither is about improving day-to-day operating practice."
+  },
+  {
+    "n": 24,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 4,
+    "question": "A company holds server-bound software licenses whose terms are counted per physical socket and per physical core, and it must document the underlying hardware to stay compliant when running that software on AWS. Which EC2 option is designed for this?",
+    "options": {
+      "A": "Spot Instances",
+      "B": "Dedicated Hosts",
+      "C": "Reserved Instances",
+      "D": "On-Demand Instances with dedicated tenancy"
+    },
+    "answer": "B",
+    "explanation": "Dedicated Hosts give the customer a physical server of its own, with visibility into the sockets and cores it contains, which is what per-socket and per-core license terms require in order to be reported and audited. Dedicated tenancy on On-Demand Instances guarantees that the hardware is not shared with other AWS accounts, but it does not expose or let the customer target the specific physical host, so the socket and core reporting needed for license compliance is unavailable. Reserved Instances are a billing construct and change nothing about tenancy. Spot Instances are a pricing model for spare capacity and likewise give no control over the underlying hardware."
+  },
+  {
+    "n": 25,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 3,
+    "question": "Analysts need to run complex aggregate queries that scan billions of historical sales rows to produce quarterly business reports. Running these queries against the live transactional database has been slowing down order processing. Which AWS service is designed for this analytical workload?",
+    "options": {
+      "A": "Amazon DynamoDB",
+      "B": "Amazon ElastiCache",
+      "C": "Amazon Redshift",
+      "D": "Amazon Aurora"
+    },
+    "answer": "C",
+    "explanation": "Amazon Redshift is a data warehouse built to run complex analytical queries across very large volumes of structured data, which separates reporting work from the transactional system entirely. Amazon Aurora is the tempting alternative because it is a high-performance relational database and could technically execute the queries, but it is optimized for transactional processing of many small operations rather than for scanning billions of rows per report, so the underlying contention problem would follow the workload. DynamoDB is a key-value store and is not intended for ad hoc analytical aggregation."
+  },
+  {
+    "n": 26,
+    "domain": "Security and Compliance",
+    "difficulty": 1,
+    "question": "A security team wants to enforce the principle of least privilege for developers accessing AWS. Which AWS service should they use to define granular permissions?",
+    "options": {
+      "A": "AWS Identity and Access Management (IAM)",
+      "B": "Amazon Route 53",
+      "C": "AWS Snowball",
+      "D": "Amazon Kinesis"
+    },
+    "answer": "A",
+    "explanation": "IAM lets you create users, groups, and roles and attach policies that grant only the permissions needed, supporting least privilege. B is a DNS service, C is a data-transfer appliance, and D is a streaming-data service; none manage access permissions."
+  },
+  {
+    "n": 27,
+    "domain": "Cloud Concepts",
+    "difficulty": 5,
+    "question": "An enterprise migration program is stalling because business units cannot say who owns cloud budgets, who approves risk decisions, or who signs off on compliance. Which AWS Cloud Adoption Framework perspective is designed to address these gaps?",
+    "options": {
+      "A": "The Platform perspective",
+      "B": "The Operations perspective",
+      "C": "The People perspective",
+      "D": "The Governance perspective"
+    },
+    "answer": "D",
+    "explanation": "The Governance perspective is concerned with orchestrating cloud initiatives while managing risk, controlling spend, and maintaining compliance oversight, which is what unassigned budget ownership and unclear risk approval represent. The People perspective is the most attractive alternative because the problem manifests as confusion among staff, but People addresses culture, skills, and organizational change rather than the decision rights and financial controls being described. Platform concerns building the technical environment and Operations concerns running it once built."
+  },
+  {
+    "n": 28,
+    "domain": "Billing, Pricing, and Support",
+    "difficulty": 3,
+    "question": "A team wants to be notified automatically when their monthly spending is forecast to exceed a set threshold. Which AWS tool should they configure?",
+    "options": {
+      "A": "AWS Budgets",
+      "B": "AWS Pricing Calculator",
+      "C": "Amazon CloudSearch",
+      "D": "AWS Global Accelerator"
+    },
+    "answer": "A",
+    "explanation": "AWS Budgets lets you set custom cost or usage thresholds and receive alerts when actual or forecasted spend exceeds them. B estimates costs for planning before deployment, C is a managed search service, and D improves network performance; none send spend-threshold alerts."
+  },
+  {
+    "n": 29,
+    "domain": "Cloud Technology and Services",
+    "difficulty": 4,
+    "question": "A contact center records customer calls as audio. Management wants each call converted to text and then wants the resulting transcripts assessed for customer sentiment. Which pair of AWS services performs these two steps in order?",
+    "options": {
+      "A": "Amazon Polly, then Amazon Translate",
+      "B": "Amazon Textract, then Amazon Rekognition",
+      "C": "Amazon Transcribe, then Amazon Comprehend",
+      "D": "Amazon Comprehend, then Amazon Transcribe"
+    },
+    "answer": "C",
+    "explanation": "Amazon Transcribe converts recorded speech into text, and Amazon Comprehend then applies natural language processing to that text to extract sentiment and other insights, so the order matters. Option D names the right two services in the wrong sequence, since Comprehend analyzes text and has nothing to work with until the audio has already been transcribed. Amazon Polly performs the reverse of Transcribe by generating speech from text, and Textract extracts text from scanned documents rather than audio."
+  },
+  {
+    "n": 30,
+    "domain": "Security and Compliance",
+    "difficulty": 2,
+    "question": "After an incident in which an object store was exposed to the internet by a permissive policy, an administrator wants an account-wide setting that overrides any bucket policy or access control list attempting to make data public. Which capability provides this backstop?",
+    "options": {
+      "A": "Enabling object versioning on every bucket",
+      "B": "Requiring multi-factor authentication for console sign-in",
+      "C": "Enabling Amazon S3 Block Public Access at the account level",
+      "D": "Turning on server-side encryption for all objects"
+    },
+    "answer": "C",
+    "explanation": "Block Public Access settings act as an override at the account and bucket level, so a policy or access control list that would otherwise grant public access has no effect. Option D is tempting because encryption feels like the general-purpose data protection control, but server-side encryption protects data at rest against access to the underlying storage; it does not stop an authorized-looking public request from retrieving and automatically decrypting the object. Versioning likewise protects against deletion, not exposure."
+  }
+]

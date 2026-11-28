@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Security Operations",
+    "difficulty": 3,
+    "question": "Counsel informs a company that litigation is reasonably anticipated and directs that automated deletion of specified employees' mailboxes, chat archives, and file shares must stop immediately, even though the retention schedule would otherwise purge them next month. What is this directive called, and what is the consequence of ignoring it?",
+    "options": {
+      "A": "A legal hold, and ignoring it risks spoliation of evidence with sanctions against the company",
+      "B": "A right to be forgotten request, and ignoring it risks a privacy penalty",
+      "C": "A data retention standard, and ignoring it risks an internal policy violation only",
+      "D": "A chain of custody requirement, and ignoring it risks evidence being ruled inadmissible"
+    },
+    "answer": "A",
+    "explanation": "A legal hold suspends routine destruction of potentially relevant records once litigation is anticipated, and it overrides the ordinary retention schedule; failing to preserve those records constitutes spoliation and can result in court sanctions and adverse inference. Option D is the most tempting because both concepts concern evidence handling in a legal context, but chain of custody documents who possessed evidence after it was collected, whereas a legal hold governs whether the material continues to exist at all. Option B inverts the direction entirely, since a right to be forgotten request seeks deletion rather than preservation."
+  },
+  {
+    "n": 2,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 3,
+    "question": "Authentication logs show a single source address attempting exactly two logons against each of 4,000 different corporate accounts over a six hour period, using the same two seasonal passwords each time. No individual account reached its lockout threshold. Which attack technique does this pattern indicate?",
+    "options": {
+      "A": "Brute force attack against a single privileged account",
+      "B": "Password spraying",
+      "C": "Credential stuffing using a breached password database",
+      "D": "Rainbow table attack against captured hashes"
+    },
+    "answer": "B",
+    "explanation": "Password spraying tries a very small number of common passwords across a very large number of accounts specifically so that no account accumulates enough failures to trip lockout, which matches the two attempts per account across 4,000 accounts. Credential stuffing also targets many accounts, but it replays username and password pairs harvested from a breach elsewhere, so each account would be tried with its own leaked password rather than the same two seasonal guesses. A brute force attack against a single privileged account concentrates many guesses on one target and would rapidly trigger lockout. A rainbow table attack is performed offline against stolen hashes, producing no authentication log entries at all."
+  },
+  {
+    "n": 3,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 3,
+    "question": "A former customer submits a verified request asking a company to erase all personal data it holds about them. The company confirms no legal obligation requires continued retention of that particular data. Which privacy concept obliges the company to act, and what must its data inventory make possible?",
+    "options": {
+      "A": "Data minimization, which requires the company to collect less personal data going forward",
+      "B": "Data sovereignty, which requires the company to confirm which country stores the data",
+      "C": "The right to be forgotten, which requires locating every copy of that individual's data",
+      "D": "Attestation, which requires the company to certify annually that requests were handled"
+    },
+    "answer": "C",
+    "explanation": "The right to be forgotten, or right to erasure, entitles a data subject to have their personal data deleted where no overriding legal basis for retention exists, and honoring it in practice depends on a complete and current data inventory, since data the company cannot find is data it cannot delete. Option A is the most tempting because minimization is a closely related privacy principle that also reduces stored data, but it constrains what is collected and retained as a matter of policy and creates no obligation triggered by an individual's request. Data sovereignty concerns geographic location rather than deletion."
+  },
+  {
+    "n": 4,
+    "domain": "Security Architecture",
+    "difficulty": 3,
+    "question": "A company is labeling its information assets. One dataset is a proprietary manufacturing process whose value depends entirely on remaining unknown to competitors and which is protected by no filing or registration. Which data type best describes it?",
+    "options": {
+      "A": "Regulated data",
+      "B": "Public data",
+      "C": "Human readable financial data",
+      "D": "Trade secret"
+    },
+    "answer": "D",
+    "explanation": "A trade secret derives its value from secrecy itself and is protected by the owner's own confidentiality measures rather than by registration, which is what distinguishes it from other intellectual property. Regulated data is also highly sensitive and heavily protected, but it is classified that way because an external law or standard imposes handling requirements on it, such as payment card or health information; the manufacturing process carries no such external mandate, and its protection obligation arises purely from the business's own interest in confidentiality. Public data is by definition open to anyone, which contradicts a process whose value depends on competitors not knowing it. Human-readable financial data describes a format of financial records, not a secret process."
+  },
+  {
+    "n": 5,
+    "domain": "General Security Concepts",
+    "difficulty": 2,
+    "question": "A payments company is building an internal certificate authority and must store its signing keys in tamper-resistant, FIPS-validated hardware that supports high-volume signing operations across the cluster. Which component fits?",
+    "options": {
+      "A": "A software keystore on the CA server",
+      "B": "A hardware security module",
+      "C": "A self-encrypting USB drive",
+      "D": "A password manager vault"
+    },
+    "answer": "B",
+    "explanation": "A hardware security module is purpose-built to generate, store, and use cryptographic keys inside a tamper-resistant boundary, offers formal FIPS validation, and is engineered for high-throughput signing by networked services. A software keystore leaves keys exposed to host compromise, a self-encrypting USB drive protects stored files rather than performing signing, and a password manager handles credentials, not CA key operations."
+  },
+  {
+    "n": 6,
+    "domain": "Security Operations",
+    "difficulty": 3,
+    "question": "A portal requires users to supply a password and then answer three preselected personal security questions before access is granted. An auditor states that this does not satisfy the organization's multifactor authentication requirement. Why is the auditor correct?",
+    "options": {
+      "A": "Because security questions transmit in cleartext and multifactor authentication requires encryption of every factor",
+      "B": "Because multifactor authentication requires at least three separate credentials to be presented",
+      "C": "Because security questions are not unique to the individual and therefore cannot be an authentication factor at all",
+      "D": "Because both the password and the security answers are things the user knows, so only one factor category is represented"
+    },
+    "answer": "D",
+    "explanation": "Multifactor authentication requires credentials drawn from different categories, namely something you know, something you have, and something you are. A password and a security answer are both knowledge, so presenting them together is multi step single factor authentication regardless of how many items are supplied. Option B is the most tempting because more credentials can look like more factors, but the requirement is about category diversity rather than count; adding a fourth knowledge question would still not satisfy it, while adding one hardware token would."
+  },
+  {
+    "n": 7,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 2,
+    "question": "A security researcher discovers a flaw in a widely used library for which no patch currently exists and no public exploit has been observed in the wild. How should this vulnerability be classified?",
+    "options": {
+      "A": "A zero-day vulnerability",
+      "B": "A known-exploited vulnerability",
+      "C": "A false positive",
+      "D": "A compensating control"
+    },
+    "answer": "A",
+    "explanation": "A zero-day is a vulnerability that is unknown to the vendor or unpatched, meaning defenders have had zero days to prepare a fix. It is not a known-exploited vulnerability unless active exploitation is confirmed, it is not a false positive since the flaw is real, and a compensating control is a mitigation technique, not a category of vulnerability."
+  },
+  {
+    "n": 8,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 2,
+    "question": "A vulnerability on an isolated lab system would cost 25,000 dollars to remediate, but analysis shows the realistic worst case is under 2,000 dollars. Leadership signs a memo documenting the decision to leave it unfixed with periodic review. Which strategy does the memo record?",
+    "options": {
+      "A": "Risk avoidance",
+      "B": "Risk transference",
+      "C": "Risk acceptance",
+      "D": "Risk deterrence"
+    },
+    "answer": "C",
+    "explanation": "When the cost of treatment exceeds the exposure, formally documenting a decision to live with the risk, with an owner and review cadence, is risk acceptance done properly. Avoidance would shut the lab system down, transference would shift the small financial consequence elsewhere, and deterrence describes discouraging attackers rather than a treatment decision about whether to remediate."
+  },
+  {
+    "n": 9,
+    "domain": "Security Architecture",
+    "difficulty": 2,
+    "question": "A school district wants employee web browsing to pass through a device that enforces URL category policies, inspects content for malware, and hides internal client addresses from destination sites. Which device performs this role?",
+    "options": {
+      "A": "A forward proxy",
+      "B": "A reverse proxy",
+      "C": "A VPN concentrator",
+      "D": "A DHCP relay"
+    },
+    "answer": "A",
+    "explanation": "A forward proxy sits between internal users and the internet, terminating outbound requests so it can filter categories, scan content, and present its own address to external servers. A reverse proxy faces the opposite direction, brokering inbound traffic for servers; a VPN concentrator terminates encrypted tunnels for remote users; and a DHCP relay forwards address lease requests between subnets, doing nothing for web policy."
+  },
+  {
+    "n": 10,
+    "domain": "General Security Concepts",
+    "difficulty": 4,
+    "question": "An application stores user passwords by running each password with its unique random value through a deliberately slow, repeated hashing function configured with a high iteration count. An architect asks why a fast general purpose hash was not used instead, since both produce a fixed length digest. What is the primary security benefit of the slow, high iteration approach?",
+    "options": {
+      "A": "It ensures that two users who choose the same password produce different stored digests",
+      "B": "It raises the computational cost of each guess, making large scale offline cracking far slower",
+      "C": "It allows the original password to be recovered by the application during a help desk reset",
+      "D": "It encrypts the password so that the stored value can be decrypted only with the server key"
+    },
+    "answer": "B",
+    "explanation": "Key stretching intentionally makes password hashing expensive, so an attacker who steals the password store must spend far more time per candidate guess, cutting offline cracking throughput by orders of magnitude. Different stored digests for two users with the same password is a real and valuable property of the scheme described, but it comes from the unique random value, the salt, not from the iteration count; salting defeats precomputed tables and stops identical passwords from sharing a digest, while the iteration count is what raises the per-guess cost. Recovering the password during a help desk reset, and decrypting the stored value with a server key, both misstate hashing: hashing is one way, so the plaintext cannot be recovered or decrypted, which is the point of storing a digest rather than the password."
+  },
+  {
+    "n": 11,
+    "domain": "Security Operations",
+    "difficulty": 3,
+    "question": "A mature security team forms a hypothesis that an adversary is using a particular remote administration technique, then queries months of endpoint and network telemetry looking for that behavior even though no alert has fired and no incident has been declared. Which activity is the team performing?",
+    "options": {
+      "A": "Incident eradication",
+      "B": "Vulnerability scanning",
+      "C": "A tabletop exercise",
+      "D": "Threat hunting"
+    },
+    "answer": "D",
+    "explanation": "Threat hunting is proactive, hypothesis driven searching through existing telemetry for adversary behavior that automated detection has not flagged, and it deliberately begins without an alert or a declared incident. Option A is the most tempting for candidates who associate any deep investigation with incident response, but eradication is a phase that occurs after an incident has been confirmed and its purpose is to remove the adversary's presence, not to determine whether one exists. Vulnerability scanning enumerates weaknesses in systems rather than searching for evidence of an active adversary."
+  },
+  {
+    "n": 12,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 2,
+    "question": "Authentication logs at a staffing agency show one common seasonal password attempted once against thousands of different accounts over several days, never triggering lockouts. Which attack pattern is this?",
+    "options": {
+      "A": "A dictionary attack against a single account",
+      "B": "Pass-the-ticket abuse of Kerberos",
+      "C": "Password spraying",
+      "D": "An offline attack on a stolen hash file"
+    },
+    "answer": "C",
+    "explanation": "Trying one likely password across many accounts, slowly, inverts the classic guessing pattern specifically to stay under per-account lockout thresholds; this is password spraying, countered by banning common passwords, MFA, and detection that looks across accounts rather than within one. A dictionary attack hammers one account with many guesses, pass-the-ticket abuses stolen Kerberos tickets, and offline cracking happens against captured hashes, not live logins."
+  },
+  {
+    "n": 13,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 2,
+    "question": "Before an offensive engagement begins at a payments firm, both parties sign a document fixing which systems are in scope, which techniques are barred, the testing schedule, emergency contacts, and how discovered data will be handled. What is this document?",
+    "options": {
+      "A": "The rules of engagement",
+      "B": "The company's acceptable use policy",
+      "C": "A certificate signing request",
+      "D": "The disaster recovery runbook"
+    },
+    "answer": "A",
+    "explanation": "Rules of engagement govern an authorized offensive engagement: scope boundaries, permitted and prohibited techniques, timing, escalation contacts, and evidence handling, protecting both the testers legally and the business operationally. The acceptable use policy binds employees generally rather than a testing engagement, a certificate signing request belongs to PKI issuance, and disaster recovery runbooks script restoration, not testing conduct."
+  },
+  {
+    "n": 14,
+    "domain": "Security Architecture",
+    "difficulty": 4,
+    "question": "A security architect insists that all external TLS endpoints use ephemeral key exchange. If the server's long-term private key is stolen next year, what does this configuration prevent?",
+    "options": {
+      "A": "Any future phishing that spoofs the site",
+      "B": "Certificate expiration warnings for visitors",
+      "C": "Retroactive decryption of previously recorded sessions",
+      "D": "Downgrade of the server's cipher preference order"
+    },
+    "answer": "C",
+    "explanation": "Ephemeral key exchange derives a fresh session secret for every connection and discards it, giving forward secrecy: an adversary who recorded traffic and later obtains the server's private key still cannot recover past session keys. Stolen keys could still support future impersonation until revocation, so phishing is not prevented; expiration warnings relate to certificate validity dates; and cipher preference ordering is a separate negotiation setting."
+  },
+  {
+    "n": 15,
+    "domain": "General Security Concepts",
+    "difficulty": 3,
+    "question": "A security manager publishes a mandatory standard instructing all developers that production database credentials must be retrieved from the enterprise secrets manager at runtime and must never appear in source code. The standard establishes expected behavior but relies on people and later audits to enforce it. Which control type does the published standard represent?",
+    "options": {
+      "A": "Preventive, because it stops credentials from being committed to the repository",
+      "B": "Compensating, because it substitutes for a secrets scanning tool the organization has not purchased",
+      "C": "Corrective, because it tells developers how to remediate hardcoded credentials",
+      "D": "Directive, because it instructs personnel on the required course of action"
+    },
+    "answer": "D",
+    "explanation": "Directive controls guide or mandate behavior through policy, standards, and procedures; enforcement depends on personnel compliance rather than on a technical mechanism. A written standard on credential handling is directive. The standard's intent is to prevent hardcoded secrets, but intent does not determine the control type: a preventive control would be a pre-commit hook or repository scanner that actually blocks the commit. Because this standard relies on people and later audits, it directs behavior rather than preventing it. It is not compensating, since it does not stand in for a missing control such as a scanning tool. And it is not corrective, since corrective controls act after an event to restore the situation, whereas this standard sets expectations in advance."
+  },
+  {
+    "n": 16,
+    "domain": "Security Operations",
+    "difficulty": 3,
+    "question": "An employee is dismissed at 10 a.m. Building access is revoked at once, but the network account is left enabled because the manager wants time to retrieve project files from the mailbox. That evening the account is used from an external address to download a client list. Which identity lifecycle failure is responsible?",
+    "options": {
+      "A": "Inadequate identity proofing during the original onboarding process",
+      "B": "Failure to de-provision the account promptly upon termination",
+      "C": "Absence of a password complexity standard for departing users",
+      "D": "Lack of a federation trust between the directory and the mail platform"
+    },
+    "answer": "B",
+    "explanation": "De-provisioning must disable authentication at the moment employment ends; data retrieval is accomplished by delegating the mailbox or exporting it administratively, which requires no active user account. Leaving the account enabled preserves exactly the access the termination was meant to remove. Option C is the most tempting because the abuse involved a logon and passwords feel like the relevant control, but the account's password was presumably valid and known to its legitimate owner, so no complexity rule would have prevented that person from using it; the defect is that a valid credential was still accepted after the person's authorization ended."
+  },
+  {
+    "n": 17,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 5,
+    "question": "A privileged utility verifies that a path supplied by the user points to a file the user owns, and a moment later opens that same path with elevated rights to write to it. An attacker replaces the path with a symbolic link to a protected system file in the interval between the two operations and gains write access to it. Which vulnerability class has been exploited?",
+    "options": {
+      "A": "Improper error handling that leaks the file system layout",
+      "B": "Directory traversal through unsanitized path separators",
+      "C": "Memory injection into the privileged process address space",
+      "D": "A time of check to time of use race condition"
+    },
+    "answer": "D",
+    "explanation": "A time of check to time of use flaw arises when a program validates a resource and then acts on it as a separate, non-atomic step, allowing an attacker to substitute the resource in the window between the two. The fix is to bind the check and the use to the same resource handle rather than re-resolving the name. Directory traversal also ends with access to a file outside the intended scope, but it succeeds because the path itself was never sanitized; here the path was checked correctly and passed validation, and the defect is purely the timing gap between validation and use. Improper error handling that leaks file system layout reveals information but does not let an attacker write to a file, and memory injection places code in a process's address space, which the symbolic link substitution does not do."
+  },
+  {
+    "n": 18,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 3,
+    "question": "A German customer emails a subscription service demanding that all personal data held about him be deleted, invoking his rights under European privacy law. Assuming no overriding retention duty applies, what must the service do?",
+    "options": {
+      "A": "Ignore the request because data belongs to whoever collected it",
+      "B": "Verify the requester's identity and erase his personal data within the legally required timeframe, including from processors",
+      "C": "Charge him a substantial deletion fee first",
+      "D": "Delete only data collected in the current calendar year"
+    },
+    "answer": "B",
+    "explanation": "European-style privacy law grants data subjects a right to erasure, and organizations must authenticate the requester, then delete the personal data within the mandated period, extending the instruction to processors holding copies, unless a legal retention obligation overrides. Ownership rhetoric does not defeat statutory rights, erasure requests cannot ordinarily be monetized, and rights cover the data held, not just the newest year of it."
+  },
+  {
+    "n": 19,
+    "domain": "Security Architecture",
+    "difficulty": 4,
+    "question": "A company publishes three internal applications to the internet. Security requires that external clients never reach the application servers directly, that TLS be terminated and inspected at a single enforcement point, and that the application servers' real addresses stay hidden. Which device placement satisfies these requirements?",
+    "options": {
+      "A": "A reverse proxy in the screened subnet, in front of the application servers",
+      "B": "A forward proxy on the internal network, controlling employee outbound browsing",
+      "C": "A network tap mirroring traffic to an intrusion detection sensor",
+      "D": "A host based firewall on each application server"
+    },
+    "answer": "A",
+    "explanation": "A reverse proxy accepts inbound connections on behalf of internal servers, terminates and inspects TLS, and conceals back-end addressing, which is the published-application pattern described. A forward proxy also inspects TLS, but it serves internal clients making outbound requests and has no role in protecting inbound published services. A network tap is passive and cannot terminate connections, and host-based firewalls filter per server without providing a single inspection point or hiding the servers."
+  },
+  {
+    "n": 20,
+    "domain": "General Security Concepts",
+    "difficulty": 1,
+    "question": "Redbud Retail installs bollards along the storefront, fencing around the loading dock, and a badge-controlled mantrap at the distribution center lobby. Into which control category do these measures fall?",
+    "options": {
+      "A": "Technical",
+      "B": "Managerial",
+      "C": "Physical",
+      "D": "Operational"
+    },
+    "answer": "C",
+    "explanation": "Bollards, fencing, and access-controlled vestibules are tangible barriers that restrict real-world entry, which is the definition of physical controls. Technical controls are implemented by systems such as firewalls or encryption, managerial controls are governance activities like risk assessments and policies, and operational controls are processes carried out by people, such as guard patrols or training programs."
+  },
+  {
+    "n": 21,
+    "domain": "Security Operations",
+    "difficulty": 4,
+    "question": "A global firm needs access decisions that depend simultaneously on the requester's department, the sensitivity label of the record, the time of day, and whether the device is corporate managed. Its current model assigns permissions purely by job title, which forces the creation of a new job title for each combination. Which access control model directly supports the required decision logic?",
+    "options": {
+      "A": "Attribute based access control",
+      "B": "Role based access control with additional roles defined",
+      "C": "Discretionary access control delegated to record owners",
+      "D": "Mandatory access control using fixed clearance labels"
+    },
+    "answer": "A",
+    "explanation": "Attribute based access control evaluates policies over attributes of the subject, the object, the action, and the environment, so conditions such as department, record sensitivity, time, and device posture combine in a single policy without multiplying identities. Role based access control with more roles is the natural incremental fix, but it is exactly the role explosion the scenario describes as the problem, since each new attribute combination requires another role. Discretionary control puts the decision with individual owners, and mandatory control applies fixed clearance labels that cannot express device or time conditions."
+  },
+  {
+    "n": 22,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 3,
+    "question": "A hospital's imaging workstations run a narrow, unchanging set of vendor applications and are repeatedly infected by novel malware variants that signature based antivirus fails to recognize on first encounter. Which mitigation technique is most appropriate for these particular endpoints?",
+    "options": {
+      "A": "Increase the frequency of antivirus signature updates to hourly",
+      "B": "Deploy a host based intrusion detection system in alert only mode",
+      "C": "Require users to complete additional phishing awareness training each quarter",
+      "D": "Enforce an application allow list so only explicitly approved executables can run"
+    },
+    "answer": "D",
+    "explanation": "An allow list permits only enumerated, approved software to execute and blocks everything else by default, so an unknown variant is stopped regardless of whether a signature exists. It is especially well suited to fixed function endpoints whose approved software set rarely changes, as described. Option A is the most tempting because faster updates feel like the direct fix, but signature based detection is inherently reactive and cannot match a variant no vendor has yet analyzed, which is exactly the failure mode stated. Detection in alert only mode does not block execution, and awareness training does not address malware that these fixed function workstations encounter outside of user email behavior."
+  },
+  {
+    "n": 23,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 3,
+    "question": "A gaming platform wants a continuous stream of vulnerability reports from thousands of independent researchers worldwide, paying only for validated findings according to a published severity scale. Which program model fits?",
+    "options": {
+      "A": "A one-week annual penetration test",
+      "B": "A bug bounty program",
+      "C": "An internal audit rotation",
+      "D": "A vendor questionnaire campaign"
+    },
+    "answer": "B",
+    "explanation": "Bug bounty programs invite a standing crowd of external researchers to probe defined scope continuously, compensating validated findings by severity, which yields diverse techniques and year-round coverage a scheduled engagement cannot match. An annual test provides a snapshot from one team, internal audit rotations examine processes and controls rather than hunting vulnerabilities, and vendor questionnaires assess third parties instead of the platform itself."
+  },
+  {
+    "n": 24,
+    "domain": "Security Architecture",
+    "difficulty": 3,
+    "question": "A rideshare startup's dozens of microservices each implement their own authentication, rate limiting, and logging, producing inconsistent enforcement and duplicated flaws. Which architectural component centralizes these functions at the service boundary?",
+    "options": {
+      "A": "A syslog collector",
+      "B": "A time-series database",
+      "C": "An API gateway",
+      "D": "A container orchestrator's scheduler"
+    },
+    "answer": "C",
+    "explanation": "An API gateway fronts the microservice estate, applying authentication, authorization, rate limiting, and request logging uniformly at one enforcement point, so individual services stop reimplementing security controls inconsistently. A syslog collector aggregates logs after the fact without enforcing anything, a time-series database stores metrics, and an orchestrator's scheduler places workloads on nodes rather than mediating API traffic."
+  },
+  {
+    "n": 25,
+    "domain": "General Security Concepts",
+    "difficulty": 1,
+    "question": "A contractor signs in to the engineering portal successfully but receives an access denied message when opening the finance department's shared folder. Which element of the AAA model produced the denial?",
+    "options": {
+      "A": "Authorization",
+      "B": "Authentication",
+      "C": "Accounting",
+      "D": "Auditing"
+    },
+    "answer": "A",
+    "explanation": "The contractor proved their identity successfully, so authentication passed; the denial came from authorization, the step that decides what an authenticated identity is permitted to do, and finance resources were outside this contractor's permissions. Accounting records what users do for later review, and auditing examines those records, so neither of them blocks a live access attempt."
+  },
+  {
+    "n": 26,
+    "domain": "Security Operations",
+    "difficulty": 1,
+    "question": "Two weeks after resolving a breach, a distributor's response team meets to review the timeline, what detection missed, which playbook steps helped, and what to change. Which incident response activity is this?",
+    "options": {
+      "A": "Chain of custody documentation",
+      "B": "The lessons learned review that closes the incident lifecycle",
+      "C": "Preparation of a new tabletop scenario",
+      "D": "Evidence acquisition for prosecution"
+    },
+    "answer": "B",
+    "explanation": "The lessons learned session is the structured retrospective that converts a painful incident into concrete improvement: updated detections, revised playbooks, closed gaps, and a record future responders can learn from. Chain of custody documents evidence handling during the investigation, tabletop design is a preparation-phase exercise activity, and evidence acquisition happened while the incident was live rather than in a retrospective meeting."
+  },
+  {
+    "n": 27,
+    "domain": "Threats, Vulnerabilities, and Mitigations",
+    "difficulty": 2,
+    "question": "Several USB drives labeled Payroll Q3 are found scattered around an office parking lot. An employee plugs one into a workstation to identify the owner and a hidden payload executes. Which attack vector was used?",
+    "options": {
+      "A": "A deauthentication flood",
+      "B": "An on-path interception of network traffic",
+      "C": "A server-side request forgery",
+      "D": "A removable media baiting attack"
+    },
+    "answer": "D",
+    "explanation": "Seeding tempting removable media and relying on human curiosity to get it connected is a baiting attack through the removable device vector, and the enticing payroll label is the lure. Deauthentication targets wireless sessions, on-path attacks intercept traffic between two parties already communicating, and server-side request forgery abuses a web application into making internal requests; none involve planted hardware."
+  },
+  {
+    "n": 28,
+    "domain": "Security Program Management and Oversight",
+    "difficulty": 2,
+    "question": "In an engagement's first phase, testers study the target company's public filings, employee social profiles, job postings, and DNS records, deliberately sending no packets to any company system. Which activity are they conducting?",
+    "options": {
+      "A": "Active vulnerability scanning",
+      "B": "Privilege escalation",
+      "C": "Passive reconnaissance",
+      "D": "Data exfiltration staging"
+    },
+    "answer": "C",
+    "explanation": "Gathering intelligence exclusively from public sources, without touching the target's systems, is passive reconnaissance, which builds an attack picture while generating no detectable traffic. Active scanning probes targets directly and is inherently observable, privilege escalation happens after a foothold is gained, and exfiltration staging occurs deep in an operation, long after this pre-contact research phase."
+  },
+  {
+    "n": 29,
+    "domain": "Security Architecture",
+    "difficulty": 3,
+    "question": "An organization contracts for alternate facility space that provides floor area, power, cooling, and network drops, but contains no installed servers, no software, and no copy of the production data. Recovery would require shipping and building equipment before operations could resume. Which recovery site type has been contracted?",
+    "options": {
+      "A": "Hot site",
+      "B": "Cold site",
+      "C": "Warm site",
+      "D": "Mobile recovery unit"
+    },
+    "answer": "B",
+    "explanation": "A cold site supplies only the physical environment, so it is the cheapest option and carries the longest recovery time because hardware, software, and data must all be brought in and built before use. A warm site is also cheaper than a hot site and also requires work before cutover, but it already contains installed hardware and often periodically refreshed data, needing only current data restoration and start-up; the space described holds no servers, software, or data, which excludes warm. A hot site is a fully equipped, near-current duplicate that can take over almost immediately, and a mobile recovery unit is a transportable, equipped facility; neither matches empty floor space with utilities."
+  },
+  {
+    "n": 30,
+    "domain": "General Security Concepts",
+    "difficulty": 4,
+    "question": "A browser must decide whether a presented TLS certificate has been revoked. The security team wants clients to query the issuing authority about one specific certificate at the moment of connection, instead of downloading and parsing a large periodically published list of every revoked serial number. Which mechanism meets that requirement?",
+    "options": {
+      "A": "Online Certificate Status Protocol",
+      "B": "Certificate revocation list",
+      "C": "Certificate signing request",
+      "D": "Key escrow retrieval"
+    },
+    "answer": "A",
+    "explanation": "OCSP lets a client ask the certificate authority for the real-time status of a single certificate, returning good, revoked, or unknown, which avoids the bandwidth and staleness problems of a bulk list. A certificate revocation list also answers the revocation question, but a CRL is exactly the large periodically published list the requirement rules out, and between publication intervals it can be stale. A certificate signing request is what an applicant submits to obtain a certificate and has nothing to do with revocation status. Key escrow retrieval recovers a stored private key and is likewise unrelated to checking whether a certificate is revoked."
+  }
+]

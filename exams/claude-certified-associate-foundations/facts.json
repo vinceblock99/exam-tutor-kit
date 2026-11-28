@@ -1,0 +1,385 @@
+{
+  "exam": {
+    "slug": "claude-certified-associate-foundations",
+    "name": "Claude Certified Associate – Foundations",
+    "shortName": "Claude Certified Associate",
+    "officialSourceUrl": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+    "glance": {
+      "cost": {
+        "amount": 99,
+        "currency": "USD"
+      },
+      "passingScore": "720/1000",
+      "governingBody": "Anthropic",
+      "questionCount": 60,
+      "validityYears": 1,
+      "credentialName": "Claude Certified Associate – Foundations",
+      "durationMinutes": 120,
+      "credentialCategory": "certification"
+    },
+    "bankSize": 150,
+    "categories": [
+      {
+        "name": "Configuration and Knowledge Management",
+        "questions": 19
+      },
+      {
+        "name": "Governance, Risk, and Responsible Use",
+        "questions": 22
+      },
+      {
+        "name": "Output Evaluation and Validation",
+        "questions": 30
+      },
+      {
+        "name": "Product and Model Selection",
+        "questions": 19
+      },
+      {
+        "name": "Prompting and Task Execution",
+        "questions": 21
+      },
+      {
+        "name": "Troubleshooting and Optimization",
+        "questions": 15
+      },
+      {
+        "name": "Workflow Integration and Solution Design",
+        "questions": 24
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations",
+      "practiceTest": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Request accommodations through Pearson 10 days or more before the planned exam date",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Please plan to request accommodations 10 days or more before you plan on taking your exam."
+        },
+        {
+          "label": "",
+          "statement": "Accommodations must be approved by Pearson VUE before you schedule",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Accommodations must be requested and approved by Pearson VUE before you schedule your exam."
+        },
+        {
+          "label": "",
+          "statement": "A result can be appealed within 14 days of the exam date, through Pearson VUE support",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "for a concern about your exam result, within 14 days of your exam date."
+        },
+        {
+          "label": "",
+          "statement": "Intended for professionals who use Claude as a productivity tool in operations, marketing, project management, education and communications",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "It is intended for professionals who use Claude as a productivity tool in roles such as operations, marketing, project management, education, and communications."
+        },
+        {
+          "label": "",
+          "statement": "Anthropic recommends adding a personal email to the Credly profile so badges stay accessible after a job change",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "We recommend adding a personal email address to your Credly profile so you keep access to your badges regardless of where you work."
+        },
+        {
+          "label": "",
+          "statement": "The fee shown at checkout reflects any discount that applies to the partner tier",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "The fee shown at checkout reflects any discount that applies to your partner tier."
+        },
+        {
+          "label": "",
+          "statement": "The workspace must be clear of notes, books, phones, secondary monitors and other materials",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Keep your workspace clear of notes, books, phones, secondary monitors, and other materials"
+        },
+        {
+          "label": "",
+          "statement": "Closed book; browser translation tools are not permitted",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Exams are closed book. Browser translation tools are not permitted under the Pearson proctoring platform."
+        },
+        {
+          "label": "",
+          "statement": "A pass triggers a Credly email to claim the badge, usually within minutes for online exams",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "If you pass, you'll receive an email from Credly to claim your badge"
+        },
+        {
+          "label": "",
+          "statement": "Delivered by Pearson VUE, online proctored or at a Pearson test center",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "select either online proctoring or a Pearson test center. The exam is delivered by Pearson VUE."
+        },
+        {
+          "label": "",
+          "statement": "A discount missing at checkout usually means the company domain is not linked to the partner record",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "If you're on one of these tiers and still see full price, your company domain may not be linked to your partner record."
+        },
+        {
+          "label": "",
+          "statement": "The Associate does not count toward Claude Partner Network tier eligibility",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification program page — Anthropic Partner Academy",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/partner-certifications",
+          "sourceQuote": "Does not count toward Claude Partner Network tier eligibility."
+        },
+        {
+          "label": "",
+          "statement": "Adding an email domain to the partner record takes 7 to 10 days; request it before you plan to sit the exam",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Adding a domain requires a record change on our side and takes 7 to 10 days to take effect, so send the request before you plan to sit the exam."
+        },
+        {
+          "label": "",
+          "statement": "The score report shows percent-correct per domain, but those percentages are not used to determine pass or fail",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Section-level percentages are provided to help you understand your performance and are not used to determine your pass or fail result, which is based on your total scaled score."
+        },
+        {
+          "label": "",
+          "statement": "The exam and prep content are available in English and Japanese",
+          "source": "Anthropic",
+          "sourceTitle": "Anthropic Certifications FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "The exam and prep content are available in English and Japanese."
+        },
+        {
+          "label": "",
+          "statement": "The FAQ lists the Claude Certified Associate as the exam that does not count towards partner eligibility",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Exams that do not count towards Claude Partner Network eligibility: Claude Certified Associate"
+        },
+        {
+          "label": "",
+          "statement": "A valid, unexpired, government-issued photo ID whose name matches the registration exactly",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "you must present a valid, unexpired, government-issued photo identification. The name on your ID must match the name on your registration exactly."
+        },
+        {
+          "label": "",
+          "statement": "Pearson suspended exam delivery for residents of Iran, online and at test centers",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Pearson is suspending exam delivery for residents of Iran"
+        },
+        {
+          "label": "",
+          "statement": "The standard-setting outcome and individual item content are not subject to appeal",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "The standard-setting outcome and the content of individual exam items are not subject to appeal."
+        },
+        {
+          "label": "",
+          "statement": "Attempt limits apply per exam; failing one exam does not block registering for another",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Limits apply per exam, so not passing one exam does not prevent you from registering for a different one."
+        },
+        {
+          "label": "",
+          "statement": "If the exam will not launch on a managed device, it can be taken at a Pearson test center",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "If the exam still won't launch on a managed device, you can take it at a Pearson test center instead."
+        },
+        {
+          "label": "",
+          "statement": "Candidates must be at least 18; age is checked against the ID at check-in",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "You must be at least 18 years old to take a Claude Certification exam. Age is verified at check-in against your government-issued ID, whether you test online or at a test center."
+        },
+        {
+          "label": "",
+          "statement": "Cheating or disclosing exam content may mean an invalidated result, a revoked credential and a ban",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Cheating, attempting to access prohibited resources, or disclosing exam content may result in invalidation of your result, revocation of your credential, and a ban from future exams."
+        },
+        {
+          "label": "",
+          "statement": "The minimally qualified candidate has regular hands-on professional Claude use and completes common tasks independently",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "They have regular, hands-on experience using Claude in a professional setting and can independently complete common productivity and workflow tasks on the platform."
+        },
+        {
+          "label": "",
+          "statement": "Submit a name correction request at least 24 hours before the scheduled exam",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "submit your name correction request at least 24 hours before your scheduled exam"
+        },
+        {
+          "label": "",
+          "statement": "Name corrections should be requested at least 24 hours before the exam; they typically take 24–48 business hours",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Name correction requests typically take 24-48 business hours to complete."
+        },
+        {
+          "label": "",
+          "statement": "An unreported name mismatch at check-in means Pearson VUE will not let you test and the fee is forfeited",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "If you arrive at your exam with a name mismatch that wasn't reported to us in advance"
+        },
+        {
+          "label": "",
+          "statement": "Declining the NDA ends the session with no refund",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "If you do not accept the agreement, the exam session ends and no refund is issued."
+        },
+        {
+          "label": "",
+          "statement": "All exam content is confidential under an NDA accepted before the exam; candidates may not disclose or reproduce any of it",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "all exam content, including questions, answer options, and scenarios, is the confidential and proprietary property of Anthropic, and that you will not disclose, reproduce, or distribute any portion of it."
+        },
+        {
+          "label": "",
+          "statement": "The Exam Policy prohibits using AI products or services to assist during the exam",
+          "source": "Anthropic",
+          "sourceTitle": "Anthropic Certification Exam Policy",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F34hhd92iyp94a0gtbr15cy5jk%2Fpublic%2F1782870704%2FAnthropic+Certification+Exam+Policy.pdf",
+          "sourceQuote": "Using AI products or services to assist you during the Exam;"
+        },
+        {
+          "label": "",
+          "statement": "No software-development or API experience is needed",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "There are no mandatory prerequisites or required courses, and no software-development or API experience is needed."
+        },
+        {
+          "label": "",
+          "statement": "Bulk purchase and consolidated billing are not available yet; a voucher storefront is in progress",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Can we buy in bulk or consolidate billing for our team?"
+        },
+        {
+          "label": "",
+          "statement": "Not intended for developers who build against APIs or design agentic systems; that scope belongs to the Claude Architect and Claude Developer credentials",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "This certification is not intended for software developers who build against APIs or design agentic systems, nor for specialists in machine learning, software engineering, or advanced AI system design. Candidates are not expected to design enterprise-scale AI architectures or integrations; that scop"
+        },
+        {
+          "label": "",
+          "statement": "Online candidates must stay within view of the proctor and webcam for the entire session",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0 (effective July 2026)",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "Remain within view of the proctor and webcam for the entire session, if testing online"
+        },
+        {
+          "label": "",
+          "statement": "IDs from Belarus, Cuba, North Korea, Russia, Syria or restricted regions of Ukraine cannot test on OnVUE; test center instead",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Candidates with a government-issued ID from Belarus, Cuba, North Korea, Russia, Syria, or restricted regions of Ukraine are not eligible for OnVUE online proctoring"
+        },
+        {
+          "label": "",
+          "statement": "Pearson publishes the domains a corporate network must allow for OnVUE",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Pearson publishes the full list of domains that must be reachable from your network for OnVUE exam delivery."
+        },
+        {
+          "label": "",
+          "statement": "Registration needs a partner email address on a recognized company domain; personal addresses do not work",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "Registration requires a partner email address on a recognized company domain"
+        },
+        {
+          "label": "",
+          "statement": "The fee is paid by credit card on Anthropic Partner Academy before scheduling with Pearson",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "You pay for the exam by credit card through Anthropic Partner Academy before you're directed to Pearson to schedule."
+        },
+        {
+          "label": "",
+          "statement": "Personal email addresses will not work for registration",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certification FAQ",
+          "sourceUrl": "https://anthropic-partners.skilljar.com/page/faq-certifications",
+          "sourceQuote": "personal email addresses will not work"
+        },
+        {
+          "label": "",
+          "statement": "No mandatory prerequisites or required courses",
+          "source": "Anthropic",
+          "sourceTitle": "Claude Certified Associate – Foundations Exam Guide, version 1.0",
+          "sourceUrl": "https://everpath-course-content.s3-accelerate.amazonaws.com/instructor%2F6nizmqk8tpzpfjvt6qmmav7rh%2Fpublic%2F1783542847%2FClaude+Certified+Associate+%E2%80%93+Foundations+Exam+Guide.pdf",
+          "sourceQuote": "There are no mandatory prerequisites or required courses"
+        }
+      ]
+    }
+  ]
+}

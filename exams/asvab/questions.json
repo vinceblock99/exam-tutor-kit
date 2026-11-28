@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Arithmetic Reasoning (AR)",
+    "difficulty": 4,
+    "question": "Monthly rent is $900. The landlord raises it by 12%. What is the new monthly rent?",
+    "options": {
+      "A": "$108.00",
+      "B": "$792.00",
+      "C": "$910.80",
+      "D": "$1,008.00"
+    },
+    "answer": "D",
+    "explanation": "The increase is 12% of $900 = $108.00, so the new rent is $900 + $108.00 = $1,008.00. Stopping at $108.00 reports only the size of the raise, not the new total. Treating the change as a decrease instead of an increase, $900 × (1−0.12), gives $792.00, the opposite direction. Misplacing a decimal and applying 1.2% instead of 12% gives $910.80, far too small a raise."
+  },
+  {
+    "n": 2,
+    "domain": "Word Knowledge (WK)",
+    "difficulty": 4,
+    "question": "The mechanic offered a plausible explanation for the noise, one that matched exactly what the sensor data showed. In this sentence, plausible most nearly means:",
+    "options": {
+      "A": "proven true",
+      "B": "believable",
+      "C": "false",
+      "D": "confusing"
+    },
+    "answer": "B",
+    "explanation": "Plausible means seeming reasonable or likely to be true, without necessarily being proven. Proven true is tempting because the sentence says the explanation matched the data, but plausible itself only claims believability, not certainty — a plausible story can still turn out to be wrong. False is the opposite, and confusing describes clarity, unrelated to believability. A plausible alibi still needs to be checked against the evidence before anyone accepts it as fact."
+  },
+  {
+    "n": 3,
+    "domain": "Mathematics Knowledge (MK)",
+    "difficulty": 2,
+    "question": "Two angles are supplementary, and one measures 68 degrees. What does the other measure?",
+    "options": {
+      "A": "112 degrees",
+      "B": "22 degrees",
+      "C": "68 degrees",
+      "D": "292 degrees"
+    },
+    "answer": "A",
+    "explanation": "Supplementary angles sum to 180 degrees: 180 − 68 = 112. The 22-degree answer uses 90 — the complementary sum — instead of 180. A memory hook: C for complementary and corner (90°), S for supplementary and straight line (180°)."
+  },
+  {
+    "n": 4,
+    "domain": "General Science (GS)",
+    "difficulty": 3,
+    "question": "DNA is structured as a double helix in which adenine always pairs with which base?",
+    "options": {
+      "A": "Guanine",
+      "B": "Cytosine",
+      "C": "Thymine",
+      "D": "Uracil"
+    },
+    "answer": "C",
+    "explanation": "In DNA, complementary base pairing links adenine with thymine (A-T) and cytosine with guanine (C-G), and these pairs hold the two strands of the double helix together. Guanine and cytosine are both DNA bases, but they pair only with each other, so neither bonds with adenine. Uracil does pair with adenine, but it takes the place of thymine in RNA and is not found in DNA, so it is not part of the DNA double helix."
+  },
+  {
+    "n": 5,
+    "domain": "Electronics Information (EI)",
+    "difficulty": 2,
+    "question": "A circuit has a 12-volt source connected across a 4-ohm resistor. What is the current flowing through the resistor?",
+    "options": {
+      "A": "1.5 amps",
+      "B": "3 amps",
+      "C": "8 amps",
+      "D": "48 amps"
+    },
+    "answer": "B",
+    "explanation": "Ohm's law states current equals voltage divided by resistance: I = V / R = 12 / 4 = 3 amps. Choice D comes from multiplying voltage by resistance instead of dividing, which actually gives power's numeric setup, not current. Choice C reverses the division to R / V. Choice A results from mistakenly dividing by 8 instead of 4. Keeping the formula I = V / R straight, with voltage on top, avoids all three errors."
+  },
+  {
+    "n": 6,
+    "domain": "Mechanical Comprehension (MC)",
+    "difficulty": 3,
+    "question": "A crew is loading heavy equipment into the bed of a pickup truck before a highway drive. To keep the truck as stable as possible against tipping or rolling on turns, where should the heaviest items be placed?",
+    "options": {
+      "A": "As low as possible and centered side-to-side, keeping the combined center of gravity low and near the truck's centerline",
+      "B": "As high as possible, so the load has more clearance and does not shift during braking",
+      "C": "Toward one side, so the lighter side of the truck can act as a counterbalance",
+      "D": "It does not matter where the load sits, since total weight is the only factor in vehicle stability"
+    },
+    "answer": "A",
+    "explanation": "Lowering an object's height above the ground lowers the combined center of gravity, and centering it side-to-side keeps that center near the middle of the truck's wheelbase; both make the vehicle harder to tip or roll in a turn. The as-high-as-possible option raises the center of gravity, exactly what makes a vehicle less stable. The toward-one-side option misunderstands the physics; an off-center load shifts the center of gravity toward that side, making the truck less balanced. The does-not-matter option ignores that placement, not just total weight, strongly affects stability."
+  },
+  {
+    "n": 7,
+    "domain": "Paragraph Comprehension (PC)",
+    "difficulty": 3,
+    "question": "Before Johannes Gutenberg introduced movable-type printing to Europe around 1440, books were copied by hand, a slow process that kept them rare and expensive. His press could produce many identical copies of a page far more quickly than a scribe could copy even one, which sharply lowered the cost of books within a few decades. Wider access to printed material is credited with helping new ideas spread more quickly across Europe than they had before. According to the passage, what effect did Gutenberg's press have on the cost of books?",
+    "options": {
+      "A": "It had little effect on price but increased their availability.",
+      "B": "It made books more expensive due to the cost of the press.",
+      "C": "It eliminated the need for books entirely.",
+      "D": "It sharply lowered the cost of books within a few decades."
+    },
+    "answer": "D",
+    "explanation": "The passage states directly that the press 'sharply lowered the cost of books within a few decades,' matching the fourth choice. The first choice contradicts this by claiming price was barely affected. The second choice reverses the direction of the effect entirely. The third choice is an absurd overstatement with no support; the passage discusses cheaper books, not the disappearance of books."
+  },
+  {
+    "n": 8,
+    "domain": "Auto Information (AI)",
+    "difficulty": 5,
+    "question": "A vehicle's engine temperature climbs toward overheating whenever it idles in stop-and-go traffic, but the temperature gauge returns to normal once the car reaches highway speed. What does this specific pattern point to?",
+    "options": {
+      "A": "A completely seized water pump that is not circulating coolant at all",
+      "B": "A clogged air filter restricting airflow to the engine",
+      "C": "A failed cooling fan that cannot pull enough air through the radiator at low vehicle speeds",
+      "D": "A thermostat stuck in the closed position"
+    },
+    "answer": "C",
+    "explanation": "At highway speed, air rams through the radiator on its own from the car's forward motion, masking a bad cooling fan; at idle or in slow traffic there is little natural airflow, so if the fan is not engaging or has failed, heat builds up specifically under those low-speed conditions and eases once the car speeds up. A thermostat stuck closed or a seized water pump would cause overheating at all speeds, not just at idle, and a clogged air filter affects engine intake air, not cooling airflow through the radiator."
+  },
+  {
+    "n": 9,
+    "domain": "Shop Information (SI)",
+    "difficulty": 2,
+    "question": "A sheet of plywood needs to be cut down to size with a long, straight cut. Which power tool is the standard choice for this task?",
+    "options": {
+      "A": "Circular saw",
+      "B": "Reciprocating saw",
+      "C": "Router",
+      "D": "Angle grinder"
+    },
+    "answer": "A",
+    "explanation": "A circular saw is built to guide a spinning blade along a straight line, often against a fence or straightedge, making it the standard tool for cutting sheet goods like plywood to size. A reciprocating saw's blade moves back and forth and is meant for rough, often awkward demolition or remodeling cuts, not for clean, straight sizing cuts. A router shapes edges and cuts grooves rather than sizing sheet material, and an angle grinder is built for metal cutting and grinding, not wood."
+  },
+  {
+    "n": 10,
+    "domain": "Exam Format and AFQT Scoring",
+    "difficulty": 2,
+    "question": "How long must you wait to retake the ASVAB after your first attempt, and after further attempts?",
+    "options": {
+      "A": "One month after the first test, one month more, then six months between later retests",
+      "B": "One week between any attempts",
+      "C": "One year after every attempt",
+      "D": "Retakes are not permitted"
+    },
+    "answer": "A",
+    "explanation": "Official retest policy: a one-month wait before the first retest, another month before the second, and six months between any retests after that. A separate rule guards against coached spikes: an AFQT gain of 20 or more points within six months triggers a required confirmation test. Plan enlistment timelines around these gates rather than assuming a quick reattempt."
+  },
+  {
+    "n": 11,
+    "domain": "Arithmetic Reasoning (AR)",
+    "difficulty": 3,
+    "question": "An item is priced at $45 before tax. Sales tax is 8%. What is the total cost including tax?",
+    "options": {
+      "A": "$3.60",
+      "B": "$81.00",
+      "C": "$48.60",
+      "D": "$41.40"
+    },
+    "answer": "C",
+    "explanation": "The tax is 8% of $45 = $3.60, and the total is $45 + $3.60 = $48.60. Reporting just $3.60 gives only the tax charged, not the amount actually paid. Misplacing the decimal and using 80% instead of 8% gives a wildly inflated $81.00. Subtracting the tax instead of adding it, as though tax were a discount, gives $41.40."
+  },
+  {
+    "n": 12,
+    "domain": "Word Knowledge (WK)",
+    "difficulty": 2,
+    "question": "Despite winning three national awards, the scientist stayed modest and rarely mentioned her achievements. The word modest most nearly means:",
+    "options": {
+      "A": "small in size",
+      "B": "humble",
+      "C": "boastful",
+      "D": "nervous"
+    },
+    "answer": "B",
+    "explanation": "Modest here means humble, not boastful about one's own achievements or abilities. Small in size is tempting because modest can also describe something plain or limited, like a modest house, but describing a person's attitude, modest instead means unassuming about success. Boastful is the direct opposite, and nervous describes anxiety, unrelated to humility. A modest athlete, for instance, credits the team after scoring the winning goal instead of taking all the credit personally."
+  },
+  {
+    "n": 13,
+    "domain": "Mathematics Knowledge (MK)",
+    "difficulty": 5,
+    "question": "Which values of x satisfy the equation 3x² = 2x + 8?",
+    "options": {
+      "A": "x = 4/3 or x = -2",
+      "B": "x = 4 or x = -8/3",
+      "C": "x = 17 or x = -49/3",
+      "D": "x = 2 or x = -4/3"
+    },
+    "answer": "D",
+    "explanation": "Move every term to one side first: 3x² + 2x - 8 = 0. Then a=3, b=-2, c=-8, so the discriminant is -2²−4(3)(-8) = 100 and √100 = 10. The formula gives x = (2 ± 10) / 6, which is x = 2 or x = -4/3. A sign error on b in the numerator gives x = 4/3 or x = -2. Dividing by a instead of 2a gives x = 4 or x = -8/3. Forgetting to take the square root of the discriminant gives x = 17 or x = -49/3."
+  },
+  {
+    "n": 14,
+    "domain": "General Science (GS)",
+    "difficulty": 5,
+    "question": "Table salt, sodium chloride, is made of sodium and chlorine atoms chemically bonded together in a fixed ratio. Which term correctly describes table salt?",
+    "options": {
+      "A": "Element",
+      "B": "Compound",
+      "C": "Mixture",
+      "D": "Solution"
+    },
+    "answer": "B",
+    "explanation": "Table salt is a compound because it consists of two different elements, sodium and chlorine, chemically bonded together in a fixed, unchanging ratio. Calling it an element is a common mistake, since an element contains only one type of atom, but salt clearly contains two. Mixture and solution are also tempting because salt is often dissolved in water to form a saltwater solution, but salt itself, before dissolving, is not a mixture; its components cannot be separated by physical means the way a mixture's can, only by chemical means."
+  },
+  {
+    "n": 15,
+    "domain": "Electronics Information (EI)",
+    "difficulty": 5,
+    "question": "The same transformer, with 500 turns on the primary and 100 turns on the secondary, draws 2 amps of current on its primary winding. What current flows in the secondary winding?",
+    "options": {
+      "A": "0.4 amps",
+      "B": "2 amps",
+      "C": "10 amps",
+      "D": "50 amps"
+    },
+    "answer": "C",
+    "explanation": "Transformer current is inversely proportional to the turns ratio, the opposite of the voltage relationship: secondary current equals primary current times the primary-to-secondary turns ratio, so 2 x (500 / 100) = 10 amps. Choice A applies the voltage ratio's direction to current instead of inverting it, a common error since the two quantities scale oppositely. Choice D uses 500/10 instead of 500/100. Because this transformer steps voltage down, it must step current up proportionally to conserve power."
+  },
+  {
+    "n": 16,
+    "domain": "Mechanical Comprehension (MC)",
+    "difficulty": 4,
+    "question": "In a compound gear train, a 10-tooth driver gear, Gear A, meshes with a 30-tooth gear, Gear B. Gear B shares a shaft with a 15-tooth gear, Gear C, which meshes with a 45-tooth output gear, Gear D. Gear A turns at 900 RPM clockwise. What is Gear D's speed and direction?",
+    "options": {
+      "A": "100 RPM, counterclockwise, opposite Gear A, forgetting that the second meshing stage reverses direction back again",
+      "B": "900 RPM, clockwise, assuming both gear stages leave the speed unchanged",
+      "C": "About 33.3 RPM, clockwise, from mis-multiplying the two stages' tooth-count ratios",
+      "D": "100 RPM, clockwise, the same direction as Gear A"
+    },
+    "answer": "D",
+    "explanation": "Each meshing stage divides speed by the driven-to-driver tooth ratio and reverses direction: stage one, A to B, gives 900 times 10 divided by 30, or 300 RPM, reversed to counterclockwise. Gear C shares B's shaft, so it also turns 300 RPM counterclockwise. Stage two, C to D, gives 300 times 15 divided by 45, or 100 RPM, reversed again to clockwise, Gear A's original direction, since two reversals cancel. The counterclockwise option stops after one reversal. The 900-RPM option forgets gears change speed at all. The roughly 33.3-RPM option comes from mis-multiplying the tooth ratios."
+  },
+  {
+    "n": 17,
+    "domain": "Paragraph Comprehension (PC)",
+    "difficulty": 5,
+    "question": "The letter to shareholders described the company's disappointing quarter using phrases like 'a challenging operating environment' and 'headwinds beyond our control,' language that avoided any direct mention of the product recall that had dominated news coverage for weeks. A financial analyst noted that the letter's carefully vague wording seemed designed to soften the impression left by the quarter's results. What can be inferred about the author's purpose in choosing the phrases quoted in the passage?",
+    "options": {
+      "A": "To give shareholders a detailed technical explanation of the product recall.",
+      "B": "To downplay the company's own responsibility for the poor results.",
+      "C": "To announce a change in company leadership.",
+      "D": "To comply with a legal requirement to disclose recall costs."
+    },
+    "answer": "B",
+    "explanation": "The vague phrases blame outside forces ('headwinds beyond our control') while avoiding the recall entirely, and the analyst calls the wording an attempt to 'soften the impression,' supporting the second choice. A detailed technical explanation is the opposite of what 'avoided any direct mention' describes. Leadership change is never brought up anywhere in the passage. No legal disclosure requirement is mentioned, so that motive is invented rather than supported."
+  },
+  {
+    "n": 18,
+    "domain": "Auto Information (AI)",
+    "difficulty": 3,
+    "question": "Which set of components makes up a typical disc brake system at one wheel?",
+    "options": {
+      "A": "A master cylinder and a brake booster mounted directly at the wheel",
+      "B": "An anti-lock sensor and a proportioning valve mounted inside the wheel hub",
+      "C": "A brake shoe, a drum, and a wheel cylinder",
+      "D": "A rotor that spins with the wheel and a caliper holding brake pads that squeeze against both sides of the rotor"
+    },
+    "answer": "D",
+    "explanation": "In a disc brake system, a rotor (disc) rotates with the wheel, and a caliper straddling the rotor's edge clamps a pair of pads against both of its faces when hydraulic pressure is applied, creating friction that slows the wheel. A shoe, drum, and wheel cylinder instead describe a drum brake system, while the master cylinder and brake booster are shared components mounted near the pedal, not parts located at each wheel, and an anti-lock sensor is an added feature layered on top of the basic disc hardware."
+  },
+  {
+    "n": 19,
+    "domain": "Shop Information (SI)",
+    "difficulty": 2,
+    "question": "A machinist needs to measure the outside diameter of a metal rod to within a few thousandths of an inch. Which tool is correct?",
+    "options": {
+      "A": "Tape measure",
+      "B": "Framing square",
+      "C": "Caliper",
+      "D": "Spirit level"
+    },
+    "answer": "C",
+    "explanation": "A caliper (vernier, dial, or digital) is built with precision jaws that close directly onto a part, giving readings accurate to a few thousandths of an inch, far beyond what a tape measure can reliably provide. A tape measure's markings are typically only fine enough to read to a sixteenth of an inch and it isn't rigid enough for this kind of precise diameter check. A framing square and a spirit level are both layout tools for angles and level or plumb, not precision diameter measurement."
+  },
+  {
+    "n": 20,
+    "domain": "Exam Format and AFQT Scoring",
+    "difficulty": 2,
+    "question": "On the CAT-ASVAB, what happens after you answer a question correctly?",
+    "options": {
+      "A": "The next item selected is typically harder",
+      "B": "The next item is always easier",
+      "C": "You may return and change earlier answers",
+      "D": "The subtest immediately ends"
+    },
+    "answer": "A",
+    "explanation": "The computer-adaptive ASVAB tailors difficulty: a correct answer typically brings a harder item, an incorrect answer an easier one, homing in on your ability level with fewer questions. Because each answer drives the next selection, adaptive tests do not allow revisiting earlier items — a difference from paper testing that changes strategy: commit carefully the first time."
+  },
+  {
+    "n": 21,
+    "domain": "Arithmetic Reasoning (AR)",
+    "difficulty": 5,
+    "question": "A shirt's price was reduced by 25% for a clearance sale, making it $60. What was the shirt's original price before the reduction?",
+    "options": {
+      "A": "$80.00",
+      "B": "$75.00",
+      "C": "$85.00",
+      "D": "$45.00"
+    },
+    "answer": "A",
+    "explanation": "The sale price is 75% of the ORIGINAL price, so original × 0.75 = $60, giving original = $60 ÷ 0.75 = $80.00. The tempting wrong move is taking 25% of the $60.00 SALE price and adding it back, $60 × 1.25 = $75.00 — that applies the percentage to the wrong base, the discounted price instead of the original. Adding the raw percent number as dollars gives $85.00. Applying the discount a second time instead of reversing it gives $45.00."
+  },
+  {
+    "n": 22,
+    "domain": "Word Knowledge (WK)",
+    "difficulty": 3,
+    "question": "Engineers determined that building the bridge in six months was feasible given the available crew and budget. The word feasible most nearly means:",
+    "options": {
+      "A": "certain",
+      "B": "possible",
+      "C": "impossible",
+      "D": "risky"
+    },
+    "answer": "B",
+    "explanation": "Feasible means capable of being accomplished, realistically possible given the resources at hand. Certain is tempting because a feasible plan sounds solid, but feasible only means doable, not guaranteed to succeed — obstacles can still arise. Impossible is the direct opposite, and risky describes danger or uncertainty, not whether something can be done. A plan can be feasible on paper yet still fail once unexpected problems arise during construction."
+  },
+  {
+    "n": 23,
+    "domain": "Mathematics Knowledge (MK)",
+    "difficulty": 4,
+    "question": "What is √72 written in simplest radical form?",
+    "options": {
+      "A": "3√8",
+      "B": "2√18",
+      "C": "6√2",
+      "D": "36√2"
+    },
+    "answer": "C",
+    "explanation": "Find the largest perfect-square factor of 72: 72 = 36×2, and √36=6, so √72 = 6√2. Pulling out a smaller perfect square instead, like 9×8, gives 3√8, but √8 can still be simplified further, so it is not fully reduced. The same problem happens with 4×18, giving 2√18. Forgetting that √36=6 (not 36 itself) and leaving the whole perfect square under the coefficient gives 36√2."
+  },
+  {
+    "n": 24,
+    "domain": "General Science (GS)",
+    "difficulty": 4,
+    "question": "Which sequence correctly lists the levels of biological classification from broadest to most specific?",
+    "options": {
+      "A": "Species, Genus, Family, Order, Class, Phylum, Kingdom",
+      "B": "Kingdom, Class, Phylum, Family, Order, Genus, Species",
+      "C": "Phylum, Kingdom, Order, Class, Family, Genus, Species",
+      "D": "Kingdom, Phylum, Class, Order, Family, Genus, Species"
+    },
+    "answer": "D",
+    "explanation": "The standard taxonomic hierarchy runs from the broadest group to the most specific: Kingdom, Phylum, Class, Order, Family, Genus, Species, often remembered with a mnemonic like \"King Phillip Came Over For Good Soup.\" The first option is tempting because it lists the same seven levels correctly but in reverse order, running narrow to broad instead of broad to narrow. The other options keep some levels correct but swap the positions of Class and Phylum or Kingdom and Phylum, breaking the standard sequence."
+  },
+  {
+    "n": 25,
+    "domain": "Electronics Information (EI)",
+    "difficulty": 1,
+    "question": "Which unit measures electrical resistance in a circuit?",
+    "options": {
+      "A": "The ohm",
+      "B": "The volt",
+      "C": "The ampere",
+      "D": "The watt"
+    },
+    "answer": "A",
+    "explanation": "Resistance is measured in ohms, electrical pressure in volts, current flow in amperes, and power in watts. Electronics Information leans on this unit map plus Ohm's law tying three of them together (V = I × R) and the power relation (P = V × I). Matching each quantity to its unit is the fastest-scoring question type in the electronics subtest."
+  },
+  {
+    "n": 26,
+    "domain": "Mechanical Comprehension (MC)",
+    "difficulty": 4,
+    "question": "A block-and-tackle hoist has two fixed pulleys mounted on an overhead beam and two movable pulleys attached to a 400-pound engine block, with a single rope threaded so that four rope segments support the movable pulley block. Ignoring friction, how much pulling force is needed, and how much rope must be pulled to raise the block 3 feet?",
+    "options": {
+      "A": "100 lb of force, pulling 3 feet of rope",
+      "B": "400 lb of force, pulling 3 feet of rope",
+      "C": "100 lb of force, pulling 12 feet of rope",
+      "D": "25 lb of force, pulling 12 feet of rope"
+    },
+    "answer": "C",
+    "explanation": "Four supporting rope segments give a mechanical advantage of 4, so the pulling force is 400 lb divided by 4, or 100 lb. An ideal machine trades force for distance, so the rope must travel 4 times as far as the load rises: lifting the block 3 ft takes 12 ft of rope. The 100-lb-and-3-ft option gets the force right but forgets that trade-off. The 400-lb option assumes the pulleys add no advantage. The 25-lb option compounds the pulley count incorrectly, as if the advantage were 16 instead of 4."
+  },
+  {
+    "n": 27,
+    "domain": "Paragraph Comprehension (PC)",
+    "difficulty": 4,
+    "question": "A defensive driving technique called the two-second rule recommends leaving enough space between your car and the one ahead that, if the lead car passed a fixed point like a sign, at least two seconds would pass before your car reached the same point. In poor conditions such as rain or fog, driving instructors recommend doubling this gap to four seconds, since stopping distances increase when roads are wet or visibility is low. A driver following this guidance is caught in a sudden downpour on the highway. Based on the passage, what should the driver most likely do in the downpour?",
+    "options": {
+      "A": "Maintain the standard two-second gap regardless of weather.",
+      "B": "Reduce the following distance since visibility is more important than spacing.",
+      "C": "Stop the vehicle immediately until the rain passes.",
+      "D": "Increase the following distance to about four seconds instead of two."
+    },
+    "answer": "D",
+    "explanation": "The passage states the specific guidance for poor conditions like rain: double the gap to four seconds, which the fourth choice applies directly to the driver's downpour situation. Keeping the standard two-second gap ignores the passage's own instruction for bad weather. Reducing the gap moves in the wrong direction entirely. Stopping immediately is an extreme reaction the passage never recommends; it describes adjusting spacing, not halting."
+  },
+  {
+    "n": 28,
+    "domain": "Auto Information (AI)",
+    "difficulty": 4,
+    "question": "A car needs a jump start most mornings because it cranks slowly or not at all. Once running, the dashboard shows no warning lights, and a voltage check at idle confirms the charging system is putting out a normal charging voltage. What does this pattern point to?",
+    "options": {
+      "A": "A failing alternator that cannot keep the battery charged",
+      "B": "An aging or damaged battery that can no longer hold an adequate charge overnight",
+      "C": "A stuck-open thermostat draining electrical load through the cooling fan",
+      "D": "A slipping serpentine belt preventing any charging at all"
+    },
+    "answer": "B",
+    "explanation": "Because the charging system tests normal once the engine is running, the alternator is doing its job; the problem is that the battery itself is no longer holding the charge it receives, which is typical of an old or damaged battery reaching the end of its service life. This is the classic trap of blaming the alternator for every hard-starting complaint: if charging voltage checks out fine, the alternator is not the cause. A thermostat has no electrical role, and a slipping belt would show up as low or no charging voltage, which was not the case here."
+  },
+  {
+    "n": 29,
+    "domain": "Shop Information (SI)",
+    "difficulty": 2,
+    "question": "A carpenter holds a spirit level vertically against a fence post and adjusts the post until the bubble is centered between its lines. What has the carpenter confirmed about the post?",
+    "options": {
+      "A": "The post is level (perfectly horizontal)",
+      "B": "The post is plumb (perfectly vertical)",
+      "C": "The post is square to the fence rail",
+      "D": "The post is the correct length"
+    },
+    "answer": "B",
+    "explanation": "When a level is held vertically and its bubble centers between the lines, it confirms the surface is plumb, meaning perfectly vertical, straight up and down. 'Level' specifically describes a horizontal surface, checked by holding the tool flat, not upright. Checking square, a 90-degree relationship between two surfaces, requires a squaring tool, not a level, and a level says nothing at all about a post's length, which would require a tape measure."
+  },
+  {
+    "n": 30,
+    "domain": "Exam Format and AFQT Scoring",
+    "difficulty": 2,
+    "question": "An AFQT score of 90 means the examinee performed at what level?",
+    "options": {
+      "A": "As well as or better than 90 percent of the national reference sample",
+      "B": "Answered 90 percent of questions correctly",
+      "C": "Earned 90 points out of a possible 100",
+      "D": "Failed, since passing requires 93"
+    },
+    "answer": "A",
+    "explanation": "AFQT scores are percentiles from 1 to 99 against a national sample of 18-to-23-year-olds: 90 means scoring at or above 90 percent of that reference group — not a percent correct and not raw points. Category I spans 93-99, but categories describe score bands, not pass/fail lines; each service branch sets its own minimum. The percentile misconception is the most common ASVAB scoring error."
+  }
+]

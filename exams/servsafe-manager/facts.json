@@ -1,0 +1,289 @@
+{
+  "exam": {
+    "slug": "servsafe-manager",
+    "name": "ServSafe Manager Certification Exam",
+    "shortName": "ServSafe Manager",
+    "officialSourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+    "glance": {
+      "passingScore": "70%",
+      "governingBody": "National Restaurant Association",
+      "questionCount": 90,
+      "validityYears": 5,
+      "durationMinutes": 120
+    },
+    "bankSize": 239,
+    "categories": [
+      {
+        "name": "Cleaning and Sanitizing",
+        "questions": 40
+      },
+      {
+        "name": "Facilities and Pest Management",
+        "questions": 22
+      },
+      {
+        "name": "Food Safety Management Systems",
+        "questions": 18
+      },
+      {
+        "name": "Foodborne Microorganisms and Allergens",
+        "questions": 30
+      },
+      {
+        "name": "Personal Hygiene and Contamination",
+        "questions": 28
+      },
+      {
+        "name": "Preparation, Cooking, and Serving",
+        "questions": 35
+      },
+      {
+        "name": "Purchasing, Receiving, and Storage",
+        "questions": 26
+      },
+      {
+        "name": "Time and Temperature Control",
+        "questions": 40
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/servsafe-manager",
+      "practiceTest": "https://www.everyexamprep.com/exams/servsafe-manager/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/servsafe-manager/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/servsafe-manager/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The access-code exam requires an exam proctor, at additional cost",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Exam (Access Code) — product page",
+          "sourceUrl": "https://www.servsafe.com/access/SS/catalog/ProductDetail/SSONLINEX",
+          "sourceQuote": "Requires an exam proctor. Additional fees will apply."
+        },
+        {
+          "label": "",
+          "statement": "Check that your jurisdiction accepts the exam before buying",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Exam (Testing Center) — product page",
+          "sourceUrl": "https://www.servsafe.com/access/ss/catalog/productdetail/ssonlinextce",
+          "sourceQuote": "Review regulatory requirements to ensure the online exam is accepted in your area."
+        },
+        {
+          "label": "",
+          "statement": "Chromebooks, tablets and other mobile devices are not supported",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctoring FAQs",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctoring-FAQs",
+          "sourceQuote": "Chrome Books and Mobile devices including tablets are NOT supported"
+        },
+        {
+          "label": "",
+          "statement": "Candidates taking the online proctored exam must present a valid government-issued photo ID such as a driver's license, passport, or military ID, or a valid student school ID.",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctoring FAQs",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctoring-FAQs",
+          "sourceQuote": "Candidates taking the online proctored exam must present a valid government-issued photo ID such as a driver's license, passport, or military ID, or a valid student school ID, to verify their identity before the session begins"
+        },
+        {
+          "label": "",
+          "statement": "Books, notes, websites and calculators are not allowed during the online exam",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctoring FAQs",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctoring-FAQs",
+          "sourceQuote": "Study materials (ie: books, notes, websites, calculators, etc) are not allowed"
+        },
+        {
+          "label": "",
+          "statement": "Online results are usually available almost immediately; the certificate can take up to 24 hours",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctoring FAQs",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctoring-FAQs",
+          "sourceQuote": "results are usually available almost immediately after you submit the exam for grading"
+        },
+        {
+          "label": "",
+          "statement": "A candidate must answer at least 70 percent of the scored questions correctly to pass",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctoring FAQs",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctoring-FAQs",
+          "sourceQuote": "A candidate must answer at least 70 percent of the scored questions correctly to pass and earn the certification"
+        },
+        {
+          "label": "Passing score",
+          "statement": "70%",
+          "source": "National Restaurant Association",
+          "sourceTitle": "ServSafe Food Protection Manager Certification Examinee Handbook",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+          "sourceQuote": "A passing score is 70% or higher. This is obtained by answering at least 56 out of 80 questions correctly"
+        },
+        {
+          "label": "",
+          "statement": "A rescheduling fee applies when a candidate cancels within 24 hours of the scheduled session.",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager Online Proctor Exam Instructions",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/Online-Proctor-Exam-Instructions",
+          "sourceQuote": "A rescheduling fee applies when a candidate cancels within 24 hours of the scheduled session"
+        },
+        {
+          "label": "",
+          "statement": "Each retake needs a new Exam Answer Sheet (print) or Exam Access Code (online)",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager FAQ: Retest policy",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/FAQs/What-is-the-retest-policy-for-the-ServSafe-Food-Pr",
+          "sourceQuote": "purchase a new Exam Access Code to re-take an online exam"
+        },
+        {
+          "label": "",
+          "statement": "Two attempts are allowed within 30 days",
+          "source": "National Restaurant Association (ServSafe)",
+          "sourceTitle": "ServSafe Manager FAQ: Retest policy",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager/FAQs/What-is-the-retest-policy-for-the-ServSafe-Food-Pr",
+          "sourceQuote": "You can take the examination twice within 30 days."
+        },
+        {
+          "label": "",
+          "statement": "Refrigerated ready-to-eat TCS food held over 24 hours is date-marked for a maximum of 7 days at 41°F or less; the day of preparation is Day 1",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2022",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "clearly marked to indicate the date or day by which the FOOD shall be consumed on the PREMISES, sold, or discarded when held at a temperature of 5ºC (41ºF) or less for a maximum of 7 days. The day of preparation shall be counted as Day 1."
+        },
+        {
+          "label": "",
+          "statement": "Written procedures, marking and deadline rules apply to time as control. The four-hour procedure and the conditional six-hour cold-food procedure are distinct from cooling.",
+          "source": "FDA",
+          "sourceTitle": "FDA Food Code 2022 §3-501.19",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "3-501.19 Time as a Public Health Control. (A) Except as specified under ¶ (D) of this section, if time without temperature control is used as the public health control for a working supply of TIME/TEMPERATURE CONTROL FOR SAFETY FOOD before cooking, or for READY-TO-EAT TIME/TEMPERATURE CONTROL FOR SA"
+        },
+        {
+          "label": "",
+          "statement": "Certificates meet the training and testing requirements of the Texas Health and Safety Code, Chapter 438.",
+          "source": "Texas Department of State Health Services",
+          "sourceTitle": "Frequently Asked Questions — Certified Food Manager (CFM) Program",
+          "sourceUrl": "https://www.dshs.texas.gov/licensing-certified-food-manager-training-programs/frequently-asked-questions-certified-food-manager-cfm-program",
+          "sourceQuote": "meeting the training and testing requirements of the Texas Health and Safety Code, Chapter 438"
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "Time limit",
+          "statement": "120 minutes",
+          "source": "National Restaurant Association",
+          "sourceTitle": "ServSafe Food Protection Manager Certification Examinee Handbook",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+          "sourceQuote": "must be returned to the Proctor after two hours from the start of the Examination"
+        },
+        {
+          "label": "Number of questions",
+          "statement": "90 questions",
+          "source": "National Restaurant Association",
+          "sourceTitle": "ServSafe Food Protection Manager Certification Examinee Handbook",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+          "sourceQuote": "The ServSafe Examination has 90 multiple-choice questions"
+        },
+        {
+          "label": "Scored questions",
+          "statement": "80 questions",
+          "source": "National Restaurant Association",
+          "sourceTitle": "ServSafe Food Protection Manager Certification Examinee Handbook",
+          "sourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+          "sourceQuote": "there are 10 pilot questions that are for research purposes only"
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The nine major food allergens are milk, eggs, fish, crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame; sesame became the ninth on January 1, 2023.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "Food Allergies (Major Food Allergens)",
+          "sourceUrl": "https://www.fda.gov/food/nutrition-food-labeling-and-critical-foods/food-allergies",
+          "sourceQuote": "The major food allergens are milk, eggs, fish, Crustacean shellfish, tree nuts, peanuts, wheat, soybeans, and sesame. […] On April 23, 2021, the Food Allergy Safety, Treatment, Education, and Research (FASTER) Act was signed into law, declaring sesame as the 9th major food allergen recognized by the"
+        },
+        {
+          "label": "",
+          "statement": "Ground meat must be cooked to 155°F for 17 seconds.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2022",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "68oC (155oF) for 17 seconds"
+        },
+        {
+          "label": "",
+          "statement": "FDA Food Code §3-401.11(A)(3) specifies 165°F or above instantaneously (less than one second) for poultry and the stuffed foods it lists.",
+          "source": "FDA",
+          "sourceTitle": "FDA Food Code 2022 §3-401.11",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "74oC (165oF) or above for < 1 second (instantaneous) for POULTRY,"
+        },
+        {
+          "label": "",
+          "statement": "Cooked TCS food must cool from 135°F to 70°F within two hours and from 135°F to 41°F within six hours total.",
+          "source": "FDA",
+          "sourceTitle": "FDA Food Code 2022 §3-501.14",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "Within a total of 6 hours from 57ºC (135ºF) to 5ºC (41°F) or less."
+        },
+        {
+          "label": "",
+          "statement": "Cross-contamination is prevented by separating raw and ready-to-eat foods, using separate equipment, and cleaning and sanitizing surfaces.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2026",
+          "sourceUrl": "https://www.fda.gov/media/194741/download?attachment",
+          "sourceQuote": "FOOD shall be protected from cross contamination by: (1) Except as specified in (1)(d) below or when combined as ingredients, separating raw animal FOODS during storage, preparation, holding, and display from: (a) Raw READY-TO-EAT FOOD […] (b) Cooked READY-TO-EAT FOOD […] (2) Except when combined as"
+        },
+        {
+          "label": "",
+          "statement": "The temperature danger zone, where pathogens grow most rapidly, is 41°F to 135°F.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2022",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained: (1) At 57°C (135°F) or above … or (2) At 5°C (41°F) or less."
+        },
+        {
+          "label": "",
+          "statement": "The four-hour option in FDA Food Code §3-501.19(B) is a planned time-as-control procedure with starting-temperature, written-procedure, marking and discard requirements. Section (C) separately permits up to six hours for cold food meeting its conditions; this is not a universal danger-zone allowance.",
+          "source": "FDA",
+          "sourceTitle": "FDA Food Code 2022 §3-501.19",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "3-501.19 Time as a Public Health Control. (A) Except as specified under ¶ (D) of this section, if time without temperature control is used as the public health control for a working supply of TIME/TEMPERATURE CONTROL FOR SAFETY FOOD before cooking, or for READY-TO-EAT TIME/TEMPERATURE CONTROL FOR SA"
+        },
+        {
+          "label": "",
+          "statement": "Food handlers must not work with food when they have vomiting, diarrhea, or jaundice, or are diagnosed with Salmonella, Shigella, E. coli, Hepatitis A, or Norovirus.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2022",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "(a) Vomiting, (b) Diarrhea, (c) Jaundice, (d) Sore throat with fever"
+        },
+        {
+          "label": "",
+          "statement": "Handwashing must use a designated sink for at least 20 seconds with soap and warm running water.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2022",
+          "sourceUrl": "https://www.fda.gov/media/164194/download?attachment",
+          "sourceQuote": "FOOD EMPLOYEES shall clean their hands and exposed portions of their arms, including surrogate prosthetic devices for hands or arms for at least 20 seconds, using a cleaning compound in a HANDWASHING SINK"
+        },
+        {
+          "label": "",
+          "statement": "Hot TCS food is held at 135°F or higher and cold TCS food at 41°F or lower.",
+          "source": "U.S. Food and Drug Administration",
+          "sourceTitle": "FDA Food Code 2026",
+          "sourceUrl": "https://www.fda.gov/media/194741/download?attachment",
+          "sourceQuote": "TIME/TEMPERATURE CONTROL FOR SAFETY FOOD shall be maintained: (1) At 57°C (135°F) or above, except roasts cooked to a temperature and for a time specified in ¶ 3-401.11(B) or reheated as specified in ¶ 3-403.11(E) may be held at a temperature of 54°C (130°F) or above; or (2) At 5°C (41°F) or less."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "exam": {
+    "slug": "power-bi-data-analyst-pl-300",
+    "name": "Microsoft Certified: Power BI Data Analyst Associate (Exam PL-300)",
+    "shortName": "PL-300",
+    "officialSourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+    "glance": {
+      "cost": {
+        "note": "US list price; Microsoft prices the exam by the country or region it is proctored in",
+        "amount": 165,
+        "currency": "USD"
+      },
+      "passingScore": "700 of 1000",
+      "governingBody": "Microsoft",
+      "validityYears": 1,
+      "durationMinutes": 100
+    },
+    "bankSize": 160,
+    "categories": [
+      {
+        "name": "Manage and secure Power BI",
+        "questions": 28
+      },
+      {
+        "name": "Model the data",
+        "questions": 44
+      },
+      {
+        "name": "Prepare the data",
+        "questions": 44
+      },
+      {
+        "name": "Visualize and analyze the data",
+        "questions": 44
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300",
+      "practiceTest": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Case studies present a scenario you can reread while several questions are asked against it",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certifications — Exam frequently asked questions",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "sourceQuote": "The case study exam format uses complex scenarios that more accurately simulate what professionals do on the job. Scenario-based questions included in the case studies are designed to test your ability to identify the critical information needed to solve a problem and then analyze and synthesize it "
+        },
+        {
+          "label": "",
+          "statement": "Microsoft does not publish which specific exams include labs",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam duration and exam experience",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/support/exam-duration-exam-experience",
+          "sourceQuote": "Because labs can be removed at any time due to Azure outages, bandwidth issues, etc., Microsoft does not provide a list of exams with labs."
+        },
+        {
+          "label": "",
+          "statement": "No points are deducted for an incorrect answer",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam scoring and score reports",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+          "sourceQuote": "There's no penalty for guessing. If you choose an incorrect answer, you simply won't earn the point for that question or part. No points are deducted for incorrect answers."
+        },
+        {
+          "label": "",
+          "statement": "No refund for a failed exam or a missed appointment",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certifications — Exam frequently asked questions",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "sourceQuote": "No. Microsoft does not offer refunds for exams you do not pass or exam appointments you miss."
+        },
+        {
+          "label": "",
+          "statement": "Register with a personal Microsoft account; records on a work/school account are lost and unrecoverable if you leave that organization",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "We strongly recommend that you register for an exam with a personal MSA account. If you register with an organizational (work/school) AAD account, your exam records will be lost if you leave your organization and they will be unrecoverable."
+        },
+        {
+          "label": "",
+          "statement": "The renewal assessment is short, open-book and unproctored, and may be retaken as many times as needed before expiration",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certification Renewal",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/renew-your-microsoft-certification",
+          "sourceQuote": "Assessments focus on recent technological and industry updates, so they're shorter than the original exam(s) and are open book. You can take the assessment as many times as you need as long as you pass before your certification expires."
+        },
+        {
+          "label": "",
+          "statement": "After 5 failed attempts, the next attempt is available 12 months from the first attempt",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam and Applied Skills assessment lab retake policies",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/support/retake-policy",
+          "sourceQuote": "If you failed the exam 5 times, you'll be eligible to retake it again 12 months from the date of your first attempt."
+        },
+        {
+          "label": "",
+          "statement": "A scaled score may not equal the percentage of points earned",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam scoring and score reports",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+          "sourceQuote": "it may not equal 70% of the points. A passing score is based on the knowledge and skills needed to demonstrate competence as well as the difficulty of the questions."
+        },
+        {
+          "label": "",
+          "statement": "Per-skill-area score report bars cannot be summed to reconstruct the overall result",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam scoring and score reports",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+          "sourceQuote": "Because each section of the exam (bar on the chart) contains a different number of questions, you cannot combine the results across these sections to determine your overall result."
+        },
+        {
+          "label": "",
+          "statement": "Some exam questions are unscored pretest items used to improve future exams",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Exam scoring and score reports",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exam-scoring-reports",
+          "sourceQuote": "Some questions on the exam may not be included in your score. These questions are used to gather data to update and improve the quality of each exam."
+        },
+        {
+          "label": "",
+          "statement": "Associate certifications expire annually and renew free on Microsoft Learn",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+          "sourceQuote": "Microsoft associate, expert, and specialty certifications expire annually. You can renew by passing a free online assessment on Microsoft Learn."
+        },
+        {
+          "label": "",
+          "statement": "Prices can change and local taxes may be added",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certifications — Exam frequently asked questions",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/frequently-asked-questions",
+          "sourceQuote": "Exam prices are subject to change. In some countries and regions, additional taxes may apply."
+        },
+        {
+          "label": "",
+          "statement": "Preview features can appear when they are commonly used",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+          "sourceQuote": "Most questions cover features that are general availability (GA). The exam may contain questions on Preview features if those features are commonly used."
+        },
+        {
+          "label": "",
+          "statement": "The fee is set per country/region of proctoring",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "Price based on the country or region in which the exam is proctored."
+        },
+        {
+          "label": "",
+          "statement": "Proctored, and may include interactive (lab-style) components",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "This exam will be proctored. You may have interactive components to complete as part of this exam."
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "Time limit",
+          "statement": "100 minutes",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "You will have 100 minutes to complete this assessment."
+        },
+        {
+          "label": "Passing score",
+          "statement": "700 points",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Study guide for Exam PL-300: Microsoft Power BI Data Analyst",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/pl-300",
+          "sourceQuote": "A score of 700 or greater is required to pass."
+        },
+        {
+          "label": "Wait before a retake",
+          "statement": "24 hours",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "You can retake it 24 hours after the first attempt."
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "English, Japanese, Chinese (Simplified), Korean, German, French, Spanish, Portuguese (Brazil), Chinese (Traditional), Italian",
+          "source": "Microsoft Learn",
+          "sourceTitle": "Microsoft Certified: Power BI Data Analyst Associate — Exam PL-300",
+          "sourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+          "sourceQuote": "English, Japanese, Chinese (Simplified), Korean, German, French, Spanish, Portuguese (Brazil), Chinese (Traditional), Italian"
+        }
+      ]
+    }
+  ]
+}

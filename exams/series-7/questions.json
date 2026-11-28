@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Equity and Debt Securities",
+    "difficulty": 2,
+    "question": "A customer fears rising rates but wants corporate exposure. Why does a floating-rate note suit the concern?",
+    "options": {
+      "A": "Its coupon is fixed unusually high to compensate for rising rate risk",
+      "B": "It cannot lose value under any conditions, including credit downgrades",
+      "C": "It converts automatically to common stock once rates rise past a trigger",
+      "D": "Its coupon resets with market rates, so its price stays near par as rates climb"
+    },
+    "answer": "D",
+    "explanation": "Because the coupon tracks a reference rate, a floater's cash flows adjust instead of its price, so the mechanism that makes fixed-coupon bonds fall as rates rise is largely absent — answer D. Choice A is wrong because the coupon is variable, not fixed, and there is no need to set it unusually high since it resets with the market. Choice B is wrong because rate protection is not total immunity — credit deterioration in the issuer can still hurt the note's price. Choice C is wrong because floating-rate notes remain straight debt; nothing about a rate rise converts them into equity unless the note is separately structured as convertible."
+  },
+  {
+    "n": 2,
+    "domain": "Options and Margin",
+    "difficulty": 3,
+    "question": "A company whose shares underlie listed options declares its regular quarterly cash dividend. A customer who is short one of those calls asks whether her strike price will be reduced by the amount of the dividend.",
+    "options": {
+      "A": "Yes, but only when the dividend exceeds ten percent of the share price",
+      "B": "No; ordinary cash dividends are not an adjustment event for standard listed equity options",
+      "C": "No; instead the writer is required to pay the dividend over to the holder of the long call",
+      "D": "Yes; the strike is reduced by the dividend amount on the ex-dividend date"
+    },
+    "answer": "B",
+    "explanation": "Standard listed equity option contracts are adjusted for stock splits, stock dividends and certain extraordinary distributions, but an ordinary quarterly cash dividend is never an adjustment event -- the strike stays exactly where it was. The market instead prices the anticipated dividend into the option's premium ahead of time, which is why deep in-the-money calls are sometimes exercised early to capture the dividend before it goes ex. Choice D is wrong because it invents an adjustment mechanism that does not exist for routine cash dividends; only stock splits, stock dividends and specified extraordinary cash distributions trigger a strike change. Choice A is wrong for the same reason and adds a fabricated ten-percent threshold that has no basis in OCC adjustment rules -- no cash dividend size, however large the routine payout, triggers a strike adjustment on its own. Choice C is the most tempting wrong answer because it borrows a genuine rule from an adjacent context: a customer who is short stock does owe the dividend to the stock lender, but an option writer owes nothing to the holder of a call unless she is actually assigned."
+  },
+  {
+    "n": 3,
+    "domain": "Suitability and Customer Accounts",
+    "difficulty": 4,
+    "question": "A representative notices that an 81-year-old customer has requested three large wire transfers within two weeks to an unfamiliar third party and seems confused about the purpose. What does FINRA permit the firm to do?",
+    "options": {
+      "A": "The firm may place a temporary hold on the disbursement while it investigates suspected financial exploitation",
+      "B": "The firm must close the account immediately and return all assets directly to the customer within five days",
+      "C": "The firm may contact the trusted contact person only after obtaining written consent from the customer",
+      "D": "The firm must process the transfers within two business days, because a competent customer controls her own funds"
+    },
+    "answer": "A",
+    "explanation": "Under FINRA's financial exploitation rule, a member that reasonably believes exploitation of a specified adult has occurred or is being attempted may place a temporary hold on a disbursement while it investigates, and may notify the trusted contact person designated when the account was opened without needing the customer's separate consent for that notification. Choice D is wrong because the rule exists precisely to override the ordinary presumption that a competent adult may move her own money on demand once objective red flags like confusion and unfamiliar transfers appear. Choice B is wrong because closing the account and returning assets does nothing to stop the suspected exploitation and is not a step the rule contemplates. Choice C is wrong because notifying the trusted contact requires no court order or fresh consent from the customer; that contact was established for exactly this situation when the account was opened."
+  },
+  {
+    "n": 4,
+    "domain": "Packaged Products, Annuities and Retirement Plans",
+    "difficulty": 3,
+    "question": "A customer is evaluating an interest as a limited partner in a real estate program. He asks what his exposure would be if partnership obligations exceeded partnership assets and what role he would play in operating decisions.",
+    "options": {
+      "A": "His exposure is unlimited unless the partnership agreement expressly limits it, and he retains full management authority",
+      "B": "His exposure is unlimited, and he shares management authority equally with the general partner in daily operations",
+      "C": "His exposure is limited to his investment plus any recourse debt he assumed, and he may not participate in management",
+      "D": "His exposure is limited to his investment, and he votes on every operating decision the general partner proposes"
+    },
+    "answer": "C",
+    "explanation": "A limited partner's liability is confined by law to the capital he contributed plus any recourse debt he personally assumed, and he may not take an active role in management without risking that protection — which is why Choice C is correct. Choice B is wrong because it claims unlimited exposure and equal, day-to-day management authority with the general partner, both of which contradict the limited partner's statutory protection and passive role. Choice D is wrong because, while it correctly states the liability limit, it wrongly gives the limited partner a vote on every operating decision the general partner proposes; limited partners vote only on fundamental matters like dissolution or removing the general partner. Choice A is wrong because limited-partner liability protection arises from law, not merely from the partnership agreement, and it further errs by granting full management authority, which would jeopardize the limited partner's protected status."
+  },
+  {
+    "n": 5,
+    "domain": "Trading, Settlement and Prohibited Activities",
+    "difficulty": 3,
+    "question": "A portfolio manager routinely enters aggressive buy orders in a thinly traded holding during the final minutes of trading on the last business day of each quarter, and that holding's closing price rises noticeably on precisely those days.",
+    "options": {
+      "A": "This is marking the close, a manipulative practice, because the orders are timed to influence the closing price",
+      "B": "This is front-running, because the manager knows in advance that the closing valuation will be affected",
+      "C": "This is legitimate portfolio management, because the manager genuinely wants to hold the shares long-term",
+      "D": "This is acceptable provided the trades are separately disclosed in the fund's next quarterly shareholder report"
+    },
+    "answer": "A",
+    "explanation": "Marking the close means entering orders at or near the end of a session for the purpose of affecting the closing price, and the pattern here, a thin security, the final minutes, and specifically the quarter-end valuation dates, establishes that purpose rather than coincidence. Choice C is wrong because genuinely wanting to own the shares does not excuse conduct whose timing is designed to move the printed close; intent to influence the price is what makes it manipulative regardless of investment merit. Choice D is wrong because after-the-fact disclosure in a shareholder report does not cure a manipulative practice; marking the close is prohibited at the moment the orders are entered, not merely undisclosed. Choice B is wrong because front-running involves trading ahead of a customer or firm order based on advance knowledge of it, which is not what is happening here; this is price manipulation of the closing print, not misuse of order information."
+  },
+  {
+    "n": 6,
+    "domain": "Municipal Securities",
+    "difficulty": 4,
+    "question": "A registered representative wants to know who writes the rules that govern municipal securities dealers and who actually examines her firm for compliance with those rules.",
+    "options": {
+      "A": "The SEC writes the rules and the MSRB examines broker-dealers and bank dealers for compliance with those rules",
+      "B": "The MSRB writes the rules, while examination and enforcement are carried out by FINRA, the SEC and the bank regulators",
+      "C": "FINRA writes the rules for broker-dealers while the MSRB writes rules only for bank dealers and municipal advisors",
+      "D": "The MSRB writes the rules and also examines every municipal securities dealer for compliance annually"
+    },
+    "answer": "B",
+    "explanation": "The MSRB is a rulemaking body with no examination or enforcement authority of its own; its rules are enforced against securities firms by FINRA and the SEC, and against bank dealers by the appropriate federal bank regulators — which is why Choice B is correct. Choice D is wrong because the MSRB does not examine any dealers itself; every other self-regulatory organization a candidate encounters both writes and enforces its own rules, which makes the MSRB the exception. Choice A is wrong because the SEC does not write the municipal rulebook — the MSRB does — and the MSRB itself has no examination power over broker-dealers or bank dealers. Choice C is wrong because FINRA does not write municipal securities rules at all; the MSRB writes rules for both broker-dealers and bank dealers and municipal advisors alike, not one or the other."
+  },
+  {
+    "n": 7,
+    "domain": "New Issues, Regulations and Business Conduct",
+    "difficulty": 4,
+    "question": "A member firm is distributing a common stock initial public offering. Which of the following prospective buyers may lawfully purchase shares at the public offering price?",
+    "options": {
+      "A": "A portfolio manager of an unaffiliated investment fund, buying shares for her own personal account",
+      "B": "A finder acting in connection with the offering, buying shares for his own account at the offering price",
+      "C": "A retail customer with no securities industry affiliation whose account is carried at a syndicate member",
+      "D": "A registered representative employed at a different FINRA member firm, buying shares for her own account"
+    },
+    "answer": "C",
+    "explanation": "FINRA's restricted-persons rule bars selling a new equity issue at the public offering price to broker-dealers and their associated persons, finders and fiduciaries connected to the offering, and portfolio managers buying for their own accounts; a retail customer with no industry affiliation is not restricted merely because his account happens to be carried at a syndicate member, which is why Choice C is correct. Choice D is wrong because the restriction reaches associated persons of any FINRA member firm, not only employees of the distributing firm. Choice A is wrong because a portfolio manager purchasing for her own personal account is a restricted person regardless of whether her fund is affiliated with the underwriter. Choice B is wrong because a finder connected to the offering is explicitly named as a restricted person under the rule."
+  },
+  {
+    "n": 8,
+    "domain": "Equity and Debt Securities",
+    "difficulty": 3,
+    "question": "A corporation is liquidated in bankruptcy. Its capital structure contains secured mortgage bonds, straight debentures, subordinated debentures, preferred stock and common stock. After wages and taxes are satisfied, in what order are the remaining claims paid?",
+    "options": {
+      "A": "Mortgage bonds, subordinated debentures, straight debentures, common stock, preferred stock",
+      "B": "Straight debentures, mortgage bonds, subordinated debentures, preferred stock, common stock",
+      "C": "Preferred stock, mortgage bonds, straight debentures, subordinated debentures, common stock",
+      "D": "Mortgage bonds, straight debentures, subordinated debentures, preferred stock, common stock"
+    },
+    "answer": "D",
+    "explanation": "In a corporate liquidation, secured creditors are paid first out of their pledged collateral, so mortgage bondholders rank ahead of every unsecured claim; general unsecured creditors, which includes straight debenture holders, come next; subordinated debenture holders are paid after that because their indenture contractually agrees to stand behind other debt; and equity is paid last, with preferred stock ahead of common stock. Choice A is wrong because it ranks subordinated debentures ahead of straight debentures; subordination is precisely an agreement to be paid after senior debt, so it can only lower a claim's priority, never raise it. Choice B is wrong because it pays straight debentures before the secured mortgage bonds; collateral-backed claims are always satisfied ahead of general unsecured debt. Choice C is wrong because it places preferred stock, an equity claim, ahead of both classes of bonds; equity of any kind is subordinate to all debt in a liquidation."
+  },
+  {
+    "n": 9,
+    "domain": "Options and Margin",
+    "difficulty": 3,
+    "question": "A margin customer has $4,000 of SMA available. How much additional marginable stock can she buy using it, without depositing new funds?",
+    "options": {
+      "A": "$2,000 — only half the SMA counts toward a new stock purchase",
+      "B": "$16,000 — SMA provides four times its value under 25% maintenance",
+      "C": "$8,000 — SMA provides buying power of two-to-one under 50% Reg T",
+      "D": "$4,000 — SMA converts dollar for dollar into new purchasing power"
+    },
+    "answer": "C",
+    "explanation": "Using SMA as the required 50% deposit supports a purchase of twice its amount: $4,000 covers Reg T on an $8,000 buy — answer C. Choice D is wrong because it treats SMA as a one-for-one cash substitute, ignoring that it only has to fund half of any new purchase under Reg T. Choice A is wrong because it inverts the leverage, using SMA as though it covered just a quarter of a purchase rather than half. Choice B is wrong because it applies the 25% house maintenance ratio, which governs existing positions, to a new Reg T purchase, which is governed by the 50% initial requirement instead."
+  },
+  {
+    "n": 10,
+    "domain": "Suitability and Customer Accounts",
+    "difficulty": 2,
+    "question": "A firm must deliver its customer relationship summary to a retail investor. By what point does that delivery have to occur?",
+    "options": {
+      "A": "Only when the retail investor submits a written request for the relationship summary in writing",
+      "B": "Annually, delivered together with the fourth-quarter account statement each December",
+      "C": "Within 30 days after the account is opened, matching the new-account record retention rule",
+      "D": "At or before the earliest of a recommendation, the opening of an account, or the placement of an order"
+    },
+    "answer": "D",
+    "explanation": "The customer relationship summary (Form CRS) must reach a retail investor at or before the earliest of making a recommendation, opening an account, or placing an order, so the investor learns about services, fees, and conflicts before committing to anything. Choice C is wrong because a 30-day window genuinely applies to other new-account documentation, but a disclosure meant to inform a decision provides no protection if it arrives after that decision is already made. Choice A is wrong because delivery is mandatory and proactive; the firm cannot wait for the investor to know to ask for a document whose existence the investor may not even be aware of. Choice B is wrong because annual delivery with a year-end statement would mean months could pass between a recommendation and disclosure of the very conflicts that should have informed it."
+  },
+  {
+    "n": 11,
+    "domain": "Packaged Products, Annuities and Retirement Plans",
+    "difficulty": 3,
+    "question": "A variable annuity holder dies during the accumulation phase with the account worth $80,000 after investing $100,000. What does the standard death benefit pay the beneficiary?",
+    "options": {
+      "A": "$160,000 — twice the account value under the enhanced death benefit rider",
+      "B": "$100,000 — at least the premiums contributed, despite the market loss",
+      "C": "$80,000 — only the current market value, with no minimum guarantee",
+      "D": "Nothing; the surrender charge schedule forfeits the entire balance"
+    },
+    "answer": "B",
+    "explanation": "The standard accumulation-phase death benefit guarantees the greater of contract value or net premiums paid, so the insurer makes up the $20,000 shortfall between the $80,000 value and $100,000 invested. Choice C is wrong because it ignores the guarantee floor built into the standard death benefit. Choice D is wrong because surrender charges apply to lifetime withdrawals, not to a death claim, which bypasses them entirely. Choice A describes an optional enhanced (stepped-up or ratchet) death benefit rider that this contract wasn't stated to carry — the standard benefit pays $100,000, not double the account value."
+  },
+  {
+    "n": 12,
+    "domain": "Trading, Settlement and Prohibited Activities",
+    "difficulty": 3,
+    "question": "A customer sold shares short at $70 and the stock now trades at $61. He wants an order that will trigger a purchase to cover if the stock rises to $66, while accepting that the execution price may differ. Which order fits?",
+    "options": {
+      "A": "A buy stop order at 66",
+      "B": "A buy limit order at 66",
+      "C": "A sell stop order at 66",
+      "D": "A buy limit order at 74"
+    },
+    "answer": "A",
+    "explanation": "A buy stop at $66 is above the current $61 market. Once triggered, it becomes a market order to buy, which can close the short position. The stop price is not a guaranteed execution price: a gap or fast market can produce a different fill. Both buy limits, at $66 and at $74, permit a purchase at the limit or lower, so they may execute at the current lower market rather than wait for an upward trigger. Neither buy limit waits for its limit price to be reached from below. A sell stop would sell rather than buy to cover the existing short position."
+  },
+  {
+    "n": 13,
+    "domain": "Municipal Securities",
+    "difficulty": 3,
+    "question": "A customer purchasing a new municipal issue asks the representative for a copy of the prospectus. The representative explains that municipal issuers generally do not produce one. What is the correct explanation?",
+    "options": {
+      "A": "Municipal securities are exempt from the federal antifraud provisions of the Securities Exchange Act, so no offering disclosure is prepared at all",
+      "B": "The MSRB prohibits issuers from delivering offering documents directly to retail purchasers; distribution must run through a registered broker-dealer or bank dealer under Section 15B",
+      "C": "A prospectus is required only when a negotiated municipal issue exceeds the issuer's statutory debt limit set by state constitutional or charter law",
+      "D": "Municipal securities are exempt from the registration and prospectus requirements of the Securities Act of 1933, and disclosure is made through an official statement"
+    },
+    "answer": "D",
+    "explanation": "Municipal securities are exempt securities under the Securities Act of 1933, so no registration statement or statutory prospectus is filed, and disclosure instead comes through an official statement prepared by or for the issuer — which is why Choice D is correct. Choice A is wrong and dangerously so: exemption from registration is not exemption from the federal antifraud provisions, which apply fully to municipal offerings, and an official statement is still prepared even without a statutory prospectus. Choice B is wrong because the MSRB regulates dealer conduct but does not bar issuers or dealers from delivering offering documents to retail purchasers through a broker-dealer or bank dealer; that restriction does not exist. Choice C is wrong because no federal or MSRB rule conditions prospectus delivery on the issue size relative to a statutory debt limit; municipal issuers simply are not subject to the 1933 Act's prospectus requirement at all."
+  },
+  {
+    "n": 14,
+    "domain": "New Issues, Regulations and Business Conduct",
+    "difficulty": 4,
+    "question": "An issuer intends to conduct a private placement in reliance on the traditional Regulation D exemption and asks whether it may run an advertisement in a regional newspaper to locate investors.",
+    "options": {
+      "A": "No; but the issuer may advertise if it limits the offering to accredited investors exclusively",
+      "B": "No; the traditional exemption is conditioned on the absence of general solicitation and general advertising",
+      "C": "Yes; advertising is acceptable provided that the offering is limited to 35 non-accredited investors",
+      "D": "Yes; Regulation D places no restriction on the methods used to solicit prospective investors nationwide"
+    },
+    "answer": "B",
+    "explanation": "The traditional Regulation D private placement exemption depends on the offering being made without general solicitation or general advertising, so a newspaper advertisement destroys the exemption regardless of who ultimately buys — which is why Choice B is correct. Choice C is wrong because the prohibition attaches to the manner of the offering, not to the buyer's accredited status; advertising is disqualifying even if every eventual purchaser turns out to be accredited. Choice D is wrong because Regulation D does restrict solicitation methods for the traditional exemption; only certain Rule 506(c) offerings, not the traditional exemption described here, permit general solicitation. Choice A is wrong because it inverts the rule: the 35-purchaser cap limits how many non-accredited investors may buy, it does not create a carve-out that permits advertising."
+  },
+  {
+    "n": 15,
+    "domain": "Equity and Debt Securities",
+    "difficulty": 3,
+    "question": "A closed-end fund has a net asset value of $18 per share and is trading at $16 per share. A broker recommends that a new investor purchase shares in the fund. Which statement is most accurate?",
+    "options": {
+      "A": "The fund is trading at a discount, which may offer better value, but the discount could narrow or widen.",
+      "B": "The investor should wait until the fund's $16 market price rises to equal the $18 NAV before purchasing.",
+      "C": "The 11% discount guarantees the investor will earn a profit once the fund liquidates its assets.",
+      "D": "The fund is trading at a premium, and the investor should buy before the NAV rises further."
+    },
+    "answer": "A",
+    "explanation": "The fund trades at $16 versus an $18 NAV, an 11% discount ($2 ÷ $18). A discount can represent value since the investor buys assets for less than their calculated worth, but it is not a guarantee of profit because the discount can widen further, since closed-end fund pricing is driven by market sentiment, not NAV alone. Choice D is wrong because $16 below $18 NAV is a discount, not a premium. Choice B is wrong because waiting for market price to equal NAV could mean waiting indefinitely — many closed-end funds trade at a discount or premium for years with no guaranteed convergence. Choice C is wrong because the discount narrowing, or the fund's assets holding their value at liquidation, is not guaranteed; the 11% gap could persist or widen instead."
+  },
+  {
+    "n": 16,
+    "domain": "Options and Margin",
+    "difficulty": 4,
+    "question": "An investor executes a bull call spread by buying a call with a $50 strike and selling a call with a $55 strike. Both expire in 60 days. What is the maximum profit potential on this position?",
+    "options": {
+      "A": "Equal to the $50 strike price of the long call, ignoring the short call's cap",
+      "B": "Limited to the net debit paid to open the $50/$55 call spread",
+      "C": "Limited to the difference between the two strike prices minus the net debit",
+      "D": "Unlimited, since long calls carry uncapped upside once the stock passes $55"
+    },
+    "answer": "C",
+    "explanation": "In a bull call spread, maximum profit occurs when the stock rises above the higher strike ($55). The profit equals the width of the strikes ($5 per share = $500 per contract) minus the net debit paid. This is limited profit. Choice B ignores the spread width. Choice D incorrectly assumes unlimited profit. Choice A ignores the short call's cap."
+  },
+  {
+    "n": 17,
+    "domain": "Suitability and Customer Accounts",
+    "difficulty": 3,
+    "question": "A grandmother wants to open a custodial account for her eight-year-old grandson. She asks whether she can name both of her grandsons on the one account, buy securities on margin in it, and take the money back if she later changes her mind.",
+    "options": {
+      "A": "She may name both grandsons and may reclaim the gift, but may not trade on margin",
+      "B": "She may name only one minor, may not trade on margin, and may not reclaim the gift",
+      "C": "She may name only one minor and may trade on margin, but may not reclaim the gift",
+      "D": "She may name both grandsons, but may not trade on margin and may not reclaim the gift"
+    },
+    "answer": "B",
+    "explanation": "A custodial account has exactly one custodian and one minor beneficiary, the gift into it is irrevocable, and the account may not be margined or used for speculative strategies. It is registered in the minor's name under the minor's Social Security number, and control transfers to him at the age of majority. Choice A is the trap because donors instinctively assume they keep control over money they set aside for a child, but irrevocability is precisely what makes the gift a completed transfer for tax purposes and it cannot be undone."
+  },
+  {
+    "n": 18,
+    "domain": "Packaged Products, Annuities and Retirement Plans",
+    "difficulty": 2,
+    "question": "A customer exchanges shares of a growth fund for shares of the income fund within the same family, paying no new sales charge. What has she triggered anyway?",
+    "options": {
+      "A": "A taxable event — the exchange is a sale of the old shares for tax purposes",
+      "B": "Nothing; family exchanges are invisible to the IRS regardless of gain",
+      "C": "A new holding-period requirement of ten years on the shares received",
+      "D": "A 10% early-withdrawal penalty tax on the exchanged amount"
+    },
+    "answer": "A",
+    "explanation": "An exchange between funds in the same family waives the sales charge but not the tax consequence — redeeming the growth fund shares to buy the income fund realizes any gain or loss on the shares surrendered, taxable that year. Choice B is wrong because the IRS treats a fund exchange as a sale and purchase, not an invisible internal transfer. Choice C is wrong because no exchange privilege imposes a new ten-year holding period. Choice D is wrong because there's no automatic 10% penalty tax on a fund exchange; that figure applies to early distributions from tax-advantaged accounts, not a taxable-account exchange."
+  },
+  {
+    "n": 19,
+    "domain": "Trading, Settlement and Prohibited Activities",
+    "difficulty": 4,
+    "question": "A registered representative receives an email from a client asking for a recommendation on cryptocurrency mining company stock. The rep has no training in cryptocurrency valuation, no firm guidance on crypto securities, and the firm's compliance department has not approved any communications about crypto. What should the rep do?",
+    "options": {
+      "A": "Execute the trade as an unsolicited order without a recommendation, since unsolicited orders never need any compliance pre-approval",
+      "B": "Recommend that the customer consult an independent financial advisor outside the firm instead of contacting compliance",
+      "C": "Recommend the stock because recent positive news articles suggest crypto mining margins will improve next quarter",
+      "D": "Respond that she does not have adequate knowledge or firm approval to make a recommendation, and refer the customer to compliance"
+    },
+    "answer": "D",
+    "explanation": "A representative must not recommend a security without adequate training, knowledge, and firm compliance support. Crypto-related securities pose novel valuation and regulatory questions; without internal guidance, the rep should not attempt a recommendation. The appropriate response is to acknowledge the customer's interest, explain the limitation, and involve compliance or management. Executing an unsolicited order might be permissible if documented, but responding that the firm does not support such recommendations is the more professional and compliant approach. Redirecting the customer outside the firm does not resolve the rep's responsibility."
+  },
+  {
+    "n": 20,
+    "domain": "Municipal Securities",
+    "difficulty": 3,
+    "question": "One call provision lets the issuer redeem on any payment date after ten years; another triggers only if the financed facility is destroyed. Distinguish them.",
+    "options": {
+      "A": "The first is mandatory; the second is discretionary at the issuer's option",
+      "B": "Neither provision is legal without MSRB pre-approval of the indenture",
+      "C": "The first is an optional call; the second a catastrophe (calamity) call",
+      "D": "Both are sinking fund calls, retiring a fixed percentage of the issue yearly"
+    },
+    "answer": "C",
+    "explanation": "The first provision, exercisable at the issuer's discretion after year ten, is an optional call; the second, triggered only by destruction of the financed facility, is a catastrophe (calamity) call. Choice D is wrong because a sinking fund call retires a scheduled percentage of bonds annually by lottery, unlike either provision described here. Choice A is wrong because it reverses the labels — the ten-year provision is optional, not mandatory, and the destruction-triggered one isn't optional at all. Choice B is wrong because both call types are standard, legal features of municipal indentures and require no MSRB pre-approval."
+  },
+  {
+    "n": 21,
+    "domain": "New Issues, Regulations and Business Conduct",
+    "difficulty": 3,
+    "question": "A contingency offering states that unless the minimum is sold, investors get their money back. Where must subscriber funds sit until the contingency is met?",
+    "options": {
+      "A": "Anywhere, provided detailed subscriber records are kept",
+      "B": "In a separate escrow account with an independent bank",
+      "C": "In the underwriter's operating account, commingled with firm capital",
+      "D": "In the issuer's payroll account, pending the contingency's outcome"
+    },
+    "answer": "B",
+    "explanation": "SEC Rule 15c2-4 requires contingency-offering funds to be promptly deposited in a separate escrow account with an independent bank until the stated condition is met, so a failed deal can actually refund investors. Choice C is wrong because commingling subscriber funds with the underwriter's own operating cash is precisely what Rule 15c2-4 prohibits. Choice D is wrong because payroll funds are the issuer's own operating money, not segregated investor funds, and mixing them defeats the escrow purpose. Choice A is wrong because record-keeping alone doesn't satisfy the rule — the funds themselves must be physically segregated in an independent escrow."
+  },
+  {
+    "n": 22,
+    "domain": "Equity and Debt Securities",
+    "difficulty": 3,
+    "question": "The same customer then buys a Treasury note. How does its accrued interest calculation differ from the corporate bond's?",
+    "options": {
+      "A": "Treasuries accrue no interest at all between semiannual coupon dates",
+      "B": "Treasuries use 360-day years and 30-day months, same as corporates",
+      "C": "The buyer receives accrued interest here instead of paying the seller",
+      "D": "Treasuries accrue on actual calendar days over the actual period, not 30/360"
+    },
+    "answer": "D",
+    "explanation": "Government notes and bonds count the actual days elapsed against the actual days in the coupon period, which is why the same holding window produces a slightly different accrued figure than a corporate bond's 30/360 calculation — answer D. Choice A is wrong because interest accrues continuously day by day between coupons; nothing about the actual-day convention means no interest builds up. Choice B is wrong because it describes the corporate convention exactly backwards — Treasuries use actual/actual, not 360-day years and 30-day months. Choice C is wrong because accrued interest always flows from buyer to seller in both markets; the direction of payment does not change between Treasuries and corporates."
+  },
+  {
+    "n": 23,
+    "domain": "Options and Margin",
+    "difficulty": 3,
+    "question": "Securities in a customer's long margin account appreciate substantially. What does the rise do to the account's SMA?",
+    "options": {
+      "A": "Creates SMA equal to half the appreciation, usable even if the market later falls",
+      "B": "Nothing; SMA changes only with cash deposits or withdrawals, never with price moves in the account",
+      "C": "Reduces SMA in proportion to the gain, since equity above the loan grows too",
+      "D": "Converts SMA into an added maintenance requirement equal to the appreciation"
+    },
+    "answer": "A",
+    "explanation": "Appreciation builds excess equity above the 50% Reg T requirement, and half of that rise is credited to the special memorandum account, where it stays available even if the market later falls — answer A. Choice B is wrong because SMA is generated by market appreciation as well as by cash deposits; it is not deposit-only. Choice C is wrong because it has the direction backwards — a gain increases SMA, it does not reduce it, since equity is rising relative to the fixed debit. Choice D is wrong because SMA is a source of buying power, the opposite of a maintenance requirement, and appreciation in a long account does not generate a maintenance call."
+  },
+  {
+    "n": 24,
+    "domain": "Suitability and Customer Accounts",
+    "difficulty": 3,
+    "question": "Two unrelated business partners hold a joint brokerage account and want each partner's share to pass to his own family rather than to the surviving partner. Which registration achieves that, and what happens when one of them dies?",
+    "options": {
+      "A": "Tenants in common, under which the surviving partner takes the entire account",
+      "B": "Joint tenants with right of survivorship, under which each interest passes according to the partnership agreement",
+      "C": "Tenants in common, under which the decedent's proportionate interest passes to his own estate",
+      "D": "Joint tenants with right of survivorship, under which the decedent's interest passes to his own estate"
+    },
+    "answer": "C",
+    "explanation": "In a tenants in common registration each owner holds a stated fractional interest that passes to his own estate at death, which is exactly what these partners want. Joint tenants with right of survivorship produces the opposite result: the survivor takes the entire account by operation of law, outside the will. Choice D is the trap because it names the correct death consequence and attaches it to the wrong registration."
+  },
+  {
+    "n": 25,
+    "domain": "Packaged Products, Annuities and Retirement Plans",
+    "difficulty": 4,
+    "question": "A customer with substantial passive income and a high tolerance for risk asks which category of oil and gas program offers the greatest potential return together with the greatest chance of total loss.",
+    "options": {
+      "A": "An income program, which acquires wells that are already producing",
+      "B": "A developmental program, which drills adjacent to proven reserves",
+      "C": "A balanced program, which combines developmental drilling with producing properties",
+      "D": "An exploratory program, which drills in areas with no established reserves"
+    },
+    "answer": "D",
+    "explanation": "An exploratory (wildcat) program drills in areas with no established reserves, giving it both the highest probability of a dry hole and the largest potential payoff on a discovery, plus the greatest intangible drilling cost deductions to offset passive income — which is why Choice D is correct. Choice A is wrong because an income program buys wells that are already producing, making it the most predictable, lowest-risk category and one that generates depletion allowances rather than large drilling deductions, the opposite of what the customer is seeking. Choice B is wrong because a developmental program drills adjacent to proven reserves, which meaningfully lowers dry-hole risk compared to exploratory drilling and therefore offers a smaller, more predictable potential return. Choice C is wrong because a balanced program deliberately blends developmental drilling with already-producing properties specifically to moderate risk, which is inconsistent with seeking the greatest possible return and the greatest chance of total loss."
+  },
+  {
+    "n": 26,
+    "domain": "Trading, Settlement and Prohibited Activities",
+    "difficulty": 2,
+    "question": "A customer wants to trade in the pre-market session. Which realities must the firm's risk disclosure cover before she does?",
+    "options": {
+      "A": "The complete absence of limit and market order types in that session",
+      "B": "Nothing; extended-hours sessions carry the same risks as regular trading",
+      "C": "Thinner liquidity, wider spreads and prices that may diverge from the regular session",
+      "D": "A guarantee that pre-market prices will match the 9:30 opening exactly"
+    },
+    "answer": "C",
+    "explanation": "Firms must disclose that extended-hours trading carries thinner liquidity, wider bid-ask spreads, and prices that can diverge sharply from the regular session's close or next open, since fewer participants are quoting and news can land when few can react. Choice D is wrong because pre-market prices are not guaranteed to match the 9:30 open; divergence is exactly the risk being disclosed. Choice A is wrong because order types remain available in the pre-market session, just with thinner liquidity behind them. Choice B is wrong because extended-hours risk is materially different from, not equivalent to, regular-session risk."
+  },
+  {
+    "n": 27,
+    "domain": "Municipal Securities",
+    "difficulty": 3,
+    "question": "The long term-maturity portion of a municipal offering is quoted at 98 3/8 rather than on a yield basis. What is this style of quote called?",
+    "options": {
+      "A": "A dollar bond quote — a percentage-of-par price used for term maturities",
+      "B": "A basis quote — the pricing convention used for serial maturities instead",
+      "C": "A when-issued yield, quoted before the bond's settlement date is fixed",
+      "D": "A discount rate quote, the convention used for pricing Treasury bills"
+    },
+    "answer": "A",
+    "explanation": "Term municipal bonds trade on dollar prices — 98 3/8 means $983.75 per $1,000 par — which is why they're nicknamed dollar bonds. Choice B is wrong because a basis quote is how serial maturities of the same deal are priced, on yield rather than dollar price. Choice C is wrong because a when-issued yield describes trading before settlement is fixed, not a pricing convention tied to maturity structure. Choice D is wrong because discount rate quoting is the Treasury-bill convention, not a municipal bond practice."
+  },
+  {
+    "n": 28,
+    "domain": "New Issues, Regulations and Business Conduct",
+    "difficulty": 3,
+    "question": "A small company wants to raise a modest amount from the general public with scaled-down disclosure instead of full registration. Which pathway is built for that?",
+    "options": {
+      "A": "Regulation SHO, the framework governing short sales",
+      "B": "Regulation A's mini-registration tiers",
+      "C": "Rule 144A resales, limited to institutional buyers only",
+      "D": "A firm-commitment IPO under full registration"
+    },
+    "answer": "B",
+    "explanation": "Regulation A offers a lighter 'mini-IPO' path, with offering circulars and tiered dollar caps (Tier 1 and Tier 2), open to the general public rather than restricted to accredited buyers. Choice C is wrong because Rule 144A is a resale exemption confined to qualified institutional buyers, not a way for a small company to raise money from the public. Choice D is wrong because a standard firm-commitment IPO requires full Securities Act registration, the costly route this issuer is trying to avoid. Choice A is wrong because Regulation SHO governs short-sale practices and has nothing to do with raising capital."
+  },
+  {
+    "n": 29,
+    "domain": "Equity and Debt Securities",
+    "difficulty": 4,
+    "question": "A zero-coupon bond is purchased for $400 (per $1,000 par value) and matures in 10 years. The investor does not receive cash payments until maturity. Which issue must the investor address for tax purposes?",
+    "options": {
+      "A": "The investor can choose to amortize the discount using straight-line rather than constant-yield method over the 10-year term.",
+      "B": "The investor must defer all tax liability until the bond is sold or matures, whichever comes first, with no annual reporting.",
+      "C": "The investor must report the annual accretion of discount as ordinary income each year, even though no cash is received.",
+      "D": "The investor owes taxes only on capital gains realized if the bond is sold above the original $400 purchase price before maturity."
+    },
+    "answer": "C",
+    "explanation": "Zero-coupon bonds are issued at a deep discount (here $400 for $1,000 par) and accrete toward par as original issue discount (OID). IRS rules require investors to report the annual accretion as ordinary 'phantom income' each year, even though no cash changes hands until maturity. Choice B is wrong because tax cannot be deferred to sale or maturity — accretion is taxed annually as it accrues. Choice D is wrong because the annual OID accretion is ordinary income, not a capital gain recognized only upon sale; the cost basis rises each year by the accreted amount. Choice A is wrong because the IRS mandates the constant-yield (effective interest) method for amortizing OID over the bond's full term — investors cannot choose straight-line amortization or shorten the period."
+  },
+  {
+    "n": 30,
+    "domain": "Options and Margin",
+    "difficulty": 3,
+    "question": "A customer buys $100,000 of Treasury notes in a margin account and expects to deposit $50,000 under Reg T. Why is the actual requirement far smaller?",
+    "options": {
+      "A": "Treasuries cannot legally be purchased on margin at all under FINRA rules",
+      "B": "The firm waived the Reg T requirement entirely as a one-time customer courtesy",
+      "C": "Reg T drops to zero for any bond regardless of issuer or credit quality",
+      "D": "Government securities are exempt from Reg T; only a modest maintenance requirement applies"
+    },
+    "answer": "D",
+    "explanation": "Regulation T governs corporate securities; exempt securities like Treasuries fall outside it and margin instead at small maintenance percentages that reflect their price stability, so the deposit is far below the 50% Reg T figure — answer D. Choice A is wrong because Treasuries are routinely marginable, just under a different, lower standard than Reg T. Choice B is wrong because the reduced requirement is a regulatory exemption for the security type, not a discretionary courtesy any firm could grant or withhold. Choice C is wrong because corporate bonds remain fully inside Reg T — the exemption follows the issuer being a government entity, not the fact of being a bond at all."
+  }
+]

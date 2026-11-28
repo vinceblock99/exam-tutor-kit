@@ -1,0 +1,334 @@
+{
+  "exam": {
+    "slug": "comptia-security-plus",
+    "name": "CompTIA Security+ (SY0-701)",
+    "shortName": "CompTIA Security+",
+    "officialSourceUrl": "https://www.comptia.org/en-us/certifications/security/",
+    "glance": {
+      "passingScore": "750 (on a scale of 100-900)",
+      "governingBody": "CompTIA",
+      "questionCount": 90,
+      "durationMinutes": 90
+    },
+    "bankSize": 328,
+    "categories": [
+      {
+        "name": "General Security Concepts",
+        "questions": 40
+      },
+      {
+        "name": "Security Architecture",
+        "questions": 59
+      },
+      {
+        "name": "Security Operations",
+        "questions": 92
+      },
+      {
+        "name": "Security Program Management and Oversight",
+        "questions": 65
+      },
+      {
+        "name": "Threats, Vulnerabilities, and Mitigations",
+        "questions": 72
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/comptia-security-plus",
+      "practiceTest": "https://www.everyexamprep.com/exams/comptia-security-plus/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/comptia-security-plus/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/comptia-security-plus/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Candidates may test in person at a Pearson VUE test center or online via the OnVUE remote proctoring platform",
+          "source": "CompTIA",
+          "sourceTitle": "Schedule Your CompTIA Exam",
+          "sourceUrl": "https://www.comptia.org/testing/schedule-exam",
+          "sourceQuote": "CompTIA Online-Proctored Exam Guidelines Includes guidelines on preparing for your OnVUE exam"
+        },
+        {
+          "label": "",
+          "statement": "CompTIA certification exams are delivered through Pearson VUE",
+          "source": "CompTIA",
+          "sourceTitle": "Schedule Your CompTIA Exam",
+          "sourceUrl": "https://www.comptia.org/testing/schedule-exam",
+          "sourceQuote": "Administrator Restrictions Explains the rules and regulations applicable to any individual serving as a Pearson VUE Certified Test Center Administrator who proctors CompTIA certification examinations"
+        },
+        {
+          "label": "",
+          "statement": "The exam is offered in English, Japanese, Portuguese, Spanish, and Thai",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — v7",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "Languages: English, Japanese, Portuguese, Spanish, and Thai"
+        },
+        {
+          "label": "",
+          "statement": "The bulleted examples under each SY0-701 objective are not exhaustive lists",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "The lists of examples provided in bulleted format are not exhaustive lists."
+        },
+        {
+          "label": "",
+          "statement": "Candidates may take the exam online through OnVUE online proctoring, available 24/7",
+          "source": "Pearson VUE",
+          "sourceTitle": "CompTIA — Pearson VUE",
+          "sourceUrl": "https://www.pearsonvue.com/us/en/comptia.html",
+          "sourceQuote": "online testing can be conducted 24/7"
+        },
+        {
+          "label": "",
+          "statement": "CompTIA does not publish exam pass rates",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Candidate Testing Policies",
+          "sourceUrl": "https://www.comptia.org/en-us/resources/test-policies/candidate-testing-policies/",
+          "sourceQuote": "CompTIA does not publish exam passing rates because exam questions and passing rates are subject to change without notice."
+        },
+        {
+          "label": "",
+          "statement": "Questions are multiple-choice and performance-based question types",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "Types of questions Multiple-choice and performance-based"
+        },
+        {
+          "label": "",
+          "statement": "CompTIA recommends a minimum of 2 years of experience in IT administration with a focus on security",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "a minimum of 2 years of experience in IT administration with a focus on security"
+        },
+        {
+          "label": "",
+          "statement": "The SY0-701 objectives also recommend hands-on experience with technical information security",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "hands-on experience with technical information security"
+        },
+        {
+          "label": "",
+          "statement": "CompTIA recommends CompTIA Network+ and two years of experience in a security/systems administrator job role",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — v7",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "Recommended experience: CompTIA Network+ and two years of experience working in a security/ systems administrator job role"
+        },
+        {
+          "label": "",
+          "statement": "Passing the latest exam release or earning a higher-level CompTIA certification renews with no CE fees",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Help Center — What Are the Fees to Renew My Certification?",
+          "sourceUrl": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification",
+          "sourceQuote": "You can skip paying CE fees if you choose one of these renewal options: Pass the latest release of the CompTIA exam (if a newer version is available). Earn a higher-level CompTIA certification."
+        },
+        {
+          "label": "",
+          "statement": "Security+ holders have three years from earning or renewing to meet CE requirements",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Help Center — Which CompTIA Certifications Must Be Renewed?",
+          "sourceUrl": "https://help.comptia.org/hc/en-us/articles/13923899954196-Which-CompTIA-Certifications-Must-Be-Renewed",
+          "sourceQuote": "you'll have three years from the date your certification was earned or renewed to complete the CE Program requirements and maintain your certification."
+        },
+        {
+          "label": "",
+          "statement": "CEUs may be earned through training, higher education, industry activities, and additional certifications to renew without retaking the exam",
+          "source": "CompTIA",
+          "sourceTitle": "Renewing CompTIA Security+ with Multiple Activities",
+          "sourceUrl": "https://www.comptia.org/en-us/resources/ce/renew-options/renewing-security-multiple/",
+          "sourceQuote": "training, higher education, industry activities, and completing additional certifications"
+        },
+        {
+          "label": "",
+          "statement": "Pearson VUE is the official testing provider that schedules CompTIA exams",
+          "source": "Pearson VUE",
+          "sourceTitle": "Pearson VUE — CompTIA Exam Delivery and Scheduling",
+          "sourceUrl": "https://www.pearsonvue.com/us/en/comptia.html",
+          "sourceQuote": "To schedule, reschedule and cancel exam: Continue to log in You'll be redirected to your testing program's website"
+        },
+        {
+          "label": "",
+          "statement": "Security+ V8 uses the exam code SY0-801",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — Security+ Certification V8",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v8/",
+          "sourceQuote": "Exam series code: SY0-801"
+        },
+        {
+          "label": "",
+          "statement": "Security+ V8 (SY0-801) is listed in English only",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — Security+ Certification V8",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v8/",
+          "sourceQuote": "Languages: English Recommended experience: Security administrator with two years of hands-on experience"
+        },
+        {
+          "label": "",
+          "statement": "CompTIA vouchers typically expire one year from purchase, with no extension",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Help Center — What Is an Exam Voucher?",
+          "sourceUrl": "https://help.comptia.org/hc/en-us/articles/11185826883732-What-Is-an-Exam-Voucher",
+          "sourceQuote": "Vouchers expire, typically one year from the purchase date, and the expiration date cannot be extended."
+        },
+        {
+          "label": "",
+          "statement": "All CompTIA exam voucher purchases are non-refundable",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Help Center — What Is an Exam Voucher?",
+          "sourceUrl": "https://help.comptia.org/hc/en-us/articles/11185826883732-What-Is-an-Exam-Voucher",
+          "sourceQuote": "All CompTIA exam voucher purchases are non-refundable."
+        }
+      ]
+    },
+    {
+      "group": "Fees",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The Security+ CE renewal fee is $150 for the three-year period",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Help Center — What Are the Fees to Renew My Certification?",
+          "sourceUrl": "https://help.comptia.org/hc/en-us/articles/14382051258004-What-Are-the-Fees-to-Renew-My-Certification",
+          "sourceQuote": "$150 total for the three-year renewal period: CompTIA Cloud+, CloudNetX, CySA+, DataSys+, DataX, Linux+, Network+, PenTest+, Security+, and SecurityX"
+        },
+        {
+          "label": "",
+          "statement": "The Security+ V7 voucher with Retake Assurance lists at $579",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (V7) exam details",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "item_name\\\":\\\"Security+ Voucher Plus Retake Assurance\\\",\\\"price\\\":579"
+        },
+        {
+          "label": "",
+          "statement": "The Security+ V7 exam voucher lists at $439 in CompTIA's US store",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (V7) exam details",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "item_name\\\":\\\"Security+ Voucher\\\",\\\"price\\\":439"
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The exam measures five content domains",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "DOMAIN PERCENTAGE OF EXAMINATION 1.0 General Security Concepts 12% 2.0 Threats, Vulnerabilities, and Mitigations 22% 3.0 Security Architecture 18% 4.0 Security Operations 28% 5.0 Security Program Management and Oversight 20%"
+        },
+        {
+          "label": "",
+          "statement": "The exam has a length of test of 90 minutes",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "Length of test 90 minutes"
+        },
+        {
+          "label": "",
+          "statement": "The passing score is 750 on a scale of 100 to 900",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — v7",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "Passing score: 750 (on a scale of 100-900)"
+        },
+        {
+          "label": "",
+          "statement": "The exam contains a maximum of 90 questions",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "Number of questions Maximum of 90"
+        },
+        {
+          "label": "",
+          "statement": "Renewing CompTIA Security+ requires earning 50 Continuing Education Units (CEUs)",
+          "source": "CompTIA",
+          "sourceTitle": "Renewing CompTIA Security+ with Multiple Activities",
+          "sourceUrl": "https://www.comptia.org/en-us/resources/ce/renew-options/renewing-security-multiple/",
+          "sourceQuote": "CompTIA Security+ V7 - 50 CEUs Required for Certification Renewal"
+        },
+        {
+          "label": "",
+          "statement": "The English version of exam SY0-701 retires June 11, 2027",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (V7) exam details",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "Retirement: English – June 11, 2027"
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Domain 1.0 General Security Concepts accounts for 12% of the examination",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "1.0 General Security Concepts 12%"
+        },
+        {
+          "label": "",
+          "statement": "Domain 2.0 Threats, Vulnerabilities, and Mitigations accounts for 22% of the examination",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "2.0 Threats, Vulnerabilities, and Mitigations 22%"
+        },
+        {
+          "label": "",
+          "statement": "Domain 3.0 Security Architecture accounts for 18% of the examination",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "3.0 Security Architecture 18%"
+        },
+        {
+          "label": "",
+          "statement": "Domain 4.0 Security Operations accounts for 28% of the examination",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "4.0 Security Operations 28%"
+        },
+        {
+          "label": "",
+          "statement": "Domain 5.0 Security Program Management and Oversight accounts for 20% of the examination",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA Security+ (SY0-701) Certification Exam Objectives (Version 5.0)",
+          "sourceUrl": "https://assets.ctfassets.net/82ripq7fjls2/6TYWUym0Nudqa8nGEnegjG/0f9b974d3b1837fe85ab8e6553f4d623/CompTIA-Security-Plus-SY0-701-Exam-Objectives.pdf",
+          "sourceQuote": "5.0 Security Program Management and Oversight 20%"
+        }
+      ]
+    },
+    {
+      "group": "Dates",
+      "facts": [
+        {
+          "label": "",
+          "statement": "The SY0-701 exam launched in November 2023",
+          "source": "CompTIA",
+          "sourceTitle": "CompTIA — v7",
+          "sourceUrl": "https://www.comptia.org/en-us/certifications/security/v7/",
+          "sourceQuote": "Launch date: November 7, 2023"
+        }
+      ]
+    }
+  ]
+}

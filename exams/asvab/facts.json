@@ -1,0 +1,146 @@
+{
+  "exam": {
+    "slug": "asvab",
+    "name": "ASVAB (Armed Services Vocational Aptitude Battery)",
+    "shortName": "ASVAB",
+    "officialSourceUrl": "https://www.officialasvab.com/",
+    "glance": {
+      "passingScore": "No pass/fail — AFQT percentile (1-99) determines enlistment eligibility; each branch sets minimums",
+      "governingBody": "US Department of Defense (ASVAB program)",
+      "prerequisites": []
+    },
+    "bankSize": 420,
+    "categories": [
+      {
+        "name": "Arithmetic Reasoning (AR)",
+        "questions": 52
+      },
+      {
+        "name": "Auto Information (AI)",
+        "questions": 42
+      },
+      {
+        "name": "Electronics Information (EI)",
+        "questions": 45
+      },
+      {
+        "name": "Exam Format and AFQT Scoring",
+        "questions": 5
+      },
+      {
+        "name": "General Science (GS)",
+        "questions": 46
+      },
+      {
+        "name": "Mathematics Knowledge (MK)",
+        "questions": 47
+      },
+      {
+        "name": "Mechanical Comprehension (MC)",
+        "questions": 45
+      },
+      {
+        "name": "Paragraph Comprehension (PC)",
+        "questions": 45
+      },
+      {
+        "name": "Shop Information (SI)",
+        "questions": 42
+      },
+      {
+        "name": "Word Knowledge (WK)",
+        "questions": 51
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/asvab",
+      "practiceTest": "https://www.everyexamprep.com/exams/asvab/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/asvab/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/asvab/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Valid ID required; late arrivals turned away and rescheduled",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "What to Expect When You Take the ASVAB — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/what-to-expect/",
+          "sourceQuote": "you’ll need to bring valid identification to be admitted into the testing room. Don’t be late—you’ll be turned away and required to reschedule if you are."
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "",
+          "statement": "AFQT categories: I 93-99, II 65-92, IIIA 50-64, IIIB 31-49, IVA 21-30, IVB 16-20, IVC 10-15, V 1-9",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "Understanding ASVAB Scores — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/scores/",
+          "sourceQuote": "AFQT Category Score Range I 93 – 99 II 65 – 92 IIIA 50 – 64 IIIB 31 – 49 IVA 21 – 30 IVB 16 – 20 IVC 10 – 15 V 1 – 9"
+        },
+        {
+          "label": "",
+          "statement": "AFQT computed from AR, MK, PC, and WK standard scores",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "Understanding ASVAB Scores — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/scores/",
+          "sourceQuote": "AFQT scores are computed using the Standard Scores from four ASVAB subtests: Arithmetic Reasoning (AR), Mathematics Knowledge (MK), Paragraph Comprehension (PC), and Word Knowledge (WK)."
+        },
+        {
+          "label": "",
+          "statement": "AFQT reported as percentiles 1-99 vs the 1997 norming sample",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "Understanding ASVAB Scores — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/scores/",
+          "sourceQuote": "AFQT scores are reported as percentiles between 1-99. An AFQT percentile score indicates the percentage of examinees in a reference group that scored at or below that particular score."
+        },
+        {
+          "label": "",
+          "statement": "CAT-ASVAB scored questions/time (no tryouts): GS 15/12min, AR 15/55, WK 15/9, PC 10/27, MK 15/31, EI 15/10, AI 10/7, SI 10/6, MC 15/22, AO 15/18",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "The CAT-ASVAB — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/cat-asvab/",
+          "sourceQuote": "General Science (GS) 15 15 12 25 Arithmetic Reasoning (AR) 15 15 55 113 Word Knowledge (WK) 15 15 9 18 Paragraph Comprehension (PC) 10 15 27 75 Mathematics Knowledge (MK) 15 15 31 65 Electronics Information (EI) 15 15 10 21 Auto Information (AI) 10 15 7 18 Shop Information (SI) 10 15 6 17 Mechanical"
+        },
+        {
+          "label": "",
+          "statement": "AFQT gain of 20+ points within 6 months triggers a required Confirmation Test",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "ASVAB Retest Policy — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/recruiters/asvab-retest-policy/",
+          "sourceQuote": "Applicant has obtained a Critical AFQT Gain (e.g., gain of 20 or more points on AFQT in a 6-month period). In this case, the applicant is required to take a confirmation test (C-Test)."
+        },
+        {
+          "label": "",
+          "statement": "65 MEPS across the U.S. and Puerto Rico, plus MET satellite sites",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "What to Expect When You Take the ASVAB — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/what-to-expect/",
+          "sourceQuote": "There are 65 MEPS located across the U.S. and Puerto Rico. If you do not live near a MEPS, you can take the ASVAB at a satellite location called a Military Entrance Test (MET) site."
+        },
+        {
+          "label": "",
+          "statement": "Retest waits: 1 month, then 1 month, then 6 months for all further retests",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "ASVAB Retest Policy — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/recruiters/asvab-retest-policy/",
+          "sourceQuote": "ASVAB retest policy requires a one-month wait between administration of the initial ASVAB and a retest. To retake the ASVAB a second time, another one-month wait is required. For any additional retests, a six-month wait is required between retests."
+        },
+        {
+          "label": "",
+          "statement": "Standard scores normed to 18-23-year-olds: ~50% score ≥50, ~16% score ≥60",
+          "source": "US Department of Defense (ASVAB Program)",
+          "sourceTitle": "Understanding ASVAB Scores — Official ASVAB",
+          "sourceUrl": "https://www.officialasvab.com/applicants/scores/",
+          "sourceQuote": "About half the population scores at or above a Standard Score of 50 and about 16% of the population scores at or above a Standard Score of 60."
+        }
+      ]
+    }
+  ]
+}

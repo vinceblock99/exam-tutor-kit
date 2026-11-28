@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Cleaning and Sanitizing",
+    "difficulty": 2,
+    "question": "A cook sprays sanitizer on a cutting board and wipes it dry with a paper towel almost immediately, worried about keeping the line moving. Why does this defeat the purpose of sanitizing?",
+    "options": {
+      "A": "Sanitizer needs to stay wet on the surface for its full contact time to reduce pathogens to a safe level",
+      "B": "Paper towels contain bleaching agents that neutralize chlorine and quat sanitizers on contact",
+      "C": "Sanitizer must be applied at 68 degrees Fahrenheit or cooler, and wiping warms the surface",
+      "D": "Wiping the surface dry has no effect on the result, since sanitizer works instantly on contact"
+    },
+    "answer": "A",
+    "explanation": "Every chemical sanitizer needs a minimum wet contact time on the surface to reduce pathogens to a safe level, at least 7 seconds for chlorine and 30 seconds for iodine or quats, so wiping it away almost immediately leaves a surface that looks clean but has not been sanitized. Option B is wrong because paper towels are not chemically treated and do not neutralize sanitizer; the problem is removal, not reaction. Option C is wrong because sanitizers need warm water, at least 75 degrees Fahrenheit for chlorine and quats, not cool water. Option D is wrong because no sanitizer works instantly; contact time decides whether it works at all."
+  },
+  {
+    "n": 2,
+    "domain": "Time and Temperature Control",
+    "difficulty": 2,
+    "question": "A salad bar thermometer shows the chicken salad sitting at 46 degrees Fahrenheit an hour into lunch service. What does this reading require the manager to do?",
+    "options": {
+      "A": "Nothing, because 46 degrees is within the acceptable range for a cold salad bar item",
+      "B": "Replace the ice bath or add ice until the chicken salad reads 41 degrees Fahrenheit or lower",
+      "C": "Move the chicken salad to hot holding at 135 degrees Fahrenheit until it can be recooled to 41 degrees",
+      "D": "Record the reading, recheck at the end of service, and discard the salad only if it has reached 70 degrees Fahrenheit"
+    },
+    "answer": "B",
+    "explanation": "Cold TCS food must be held at 41 degrees Fahrenheit or lower, so chicken salad at 46 degrees has drifted into the danger zone. The correct response is to fix the cold-holding method, packing more ice or resetting the unit, until the food itself reads 41 or below. Option A is wrong because there is no acceptable range above 41 degrees for cold holding. Option C is wrong because moving a cold salad into hot holding does not make it safe. Option D is wrong because the 70 degree ceiling belongs to the six-hour time-as-a-control option, and waiting until the end of service leaves the salad in the danger zone for hours."
+  },
+  {
+    "n": 3,
+    "domain": "Preparation, Cooking, and Serving",
+    "difficulty": 4,
+    "question": "A deli counter prepares a large batch of tuna salad in the morning, portions some of it cold for sandwiches served immediately, and refrigerates the rest for use the next day as a cold sandwich filling again. Does the refrigerated portion need to be reheated to any specific temperature before it is used the next day?",
+    "options": {
+      "A": "No reheating rule applies, because tuna salad made with commercially canned tuna and mayonnaise is not a TCS food and can be kept in the cooler as long as it looks and smells acceptable",
+      "B": "Yes, it must reach 165 degrees Fahrenheit for 15 seconds within two hours before it is used again, because any TCS food that has been cooled and stored overnight is treated as reheated food when it leaves the cooler",
+      "C": "No, because the tuna salad will be served cold again the next day, not hot-held, so the reheating-for-hot-holding temperature does not apply; it only needs to have been cooled and stored correctly and used within its safe date",
+      "D": "Yes, it must reach at least 135 degrees Fahrenheit before being served again, because 135 degrees is the minimum for food that was commercially processed or prepared in advance and is being brought back out for a second day of service"
+    },
+    "answer": "C",
+    "explanation": "The 165 degree reheating requirement exists for food going into hot holding; it does not apply to a cold item that will be served cold again. The tuna salad only needs correct cooling, holding at 41 degrees Fahrenheit or lower, date marking and use within seven days. Option B is wrong because reheating is triggered by hot holding, not by a night in the cooler. Option D is wrong because 135 degrees is the figure for commercially processed food going into hot holding, which this salad never enters. Option A is wrong because tuna salad contains fish and is a TCS food governed by cold holding and date marking, not by appearance or smell."
+  },
+  {
+    "n": 4,
+    "domain": "Foodborne Microorganisms and Allergens",
+    "difficulty": 4,
+    "question": "A sushi restaurant wants to serve raw tuna. What must be true about how the fish was handled before it can be legally served raw?",
+    "options": {
+      "A": "The fish only needs to have been received at 41 degrees Fahrenheit or lower and held there, because a sushi-grade designation on the supplier's invoice certifies that the tuna was inspected for parasites at the dock and parasite-destruction freezing is required only for freshwater species such as trout",
+      "B": "The fish must first be cooked to at least 145 degrees Fahrenheit for 15 seconds and then chilled through the two-stage cooling process, because the Food Code allows fish to be labeled sushi-grade and served without further cooking only after one lethality step has been completed",
+      "C": "Raw fish service is never allowed in a licensed food establishment, because parasites cannot be destroyed by freezing at any temperature reachable in a commercial freezer, and only a consumer advisory on the menu can shift the resulting liability to the guest",
+      "D": "The fish must be documented as having been frozen to a specific time and temperature standard, such as minus 4 degrees Fahrenheit for 7 days or minus 31 degrees Fahrenheit for 15 hours, to destroy parasites, unless the specific tuna species is exempt from this requirement"
+    },
+    "answer": "D",
+    "explanation": "Fish served raw or undercooked must have been frozen for parasite destruction under Food Code 3-402.11, such as minus 4 degrees Fahrenheit for 7 days, with the supplier's freezing records kept on file, unless the fish is one of the exempt species, which include certain tunas. Option A is wrong because sushi-grade is a marketing term with no regulatory meaning, and the freezing rule applies to marine as well as freshwater fish. Option B is wrong because cooking to 145 degrees defeats the purpose of raw service. Option C is wrong because freezing does destroy parasites and raw fish service is permitted with the documentation."
+  },
+  {
+    "n": 5,
+    "domain": "Personal Hygiene and Contamination",
+    "difficulty": 4,
+    "question": "An employee tells a manager, in passing, that someone in the employee's household has just been diagnosed with an illness caused by one of the pathogens that operations are required to report. What obligation does this create?",
+    "options": {
+      "A": "The employee must be excluded from the operation for 30 days and may not return to any food-handling role until every household member has been medically cleared",
+      "B": "The manager must close the operation until the household member has recovered and been cleared by a physician, and must discard all ready-to-eat food prepared that week",
+      "C": "Employees must report when they or a household member are diagnosed with one of these illnesses, and the manager must notify the regulatory authority",
+      "D": "None, because the reporting requirement covers only an employee's own diagnosis, not that of anyone else in the household, and the employee may keep working with food as normal"
+    },
+    "answer": "C",
+    "explanation": "The reporting duty extends beyond the employee's own diagnosis to a household member's diagnosis with one of the Big 6 pathogens, because the employee may already be shedding without symptoms. The manager notifies the regulatory authority and follows its direction. Option D is wrong because a household exposure is exactly what the reporting agreement is designed to surface. Option A is wrong because there is no fixed 30-day exclusion; the authority decides based on the organism and the setting. Option B is wrong because a household diagnosis is not an imminent health hazard requiring closure, and discarding food is not part of the response."
+  },
+  {
+    "n": 6,
+    "domain": "Purchasing, Receiving, and Storage",
+    "difficulty": 3,
+    "question": "A home cook offers to sell the restaurant homemade canned salsa made in her personal kitchen, at a lower price than a commercial supplier. Can the restaurant accept and serve this product?",
+    "options": {
+      "A": "No, because food must come from an approved source, such as a supplier operating under regulatory inspection, and home-processed food does not meet that standard regardless of how it was prepared",
+      "B": "Yes, provided the restaurant relabels each jar with its own name and a seven-day discard date, since the operation then becomes the processor of record for the product it serves",
+      "C": "No, but only because salsa is a low-acid food that supports Clostridium botulinum; home-canned high-acid products such as pickles or fruit preserves may be accepted from a private kitchen",
+      "D": "Yes, as long as the jars arrive sealed and the salsa was hot-packed at 212 degrees Fahrenheit, since a boiling-water canning process meets the same lethality standard a commercial cannery uses"
+    },
+    "answer": "A",
+    "explanation": "Food Code 3-201.11 requires food to come from sources that comply with law, which means a processor operating under regulatory inspection; food prepared or canned in a private home is not an approved source no matter how carefully it was made. Option D is wrong because a home boiling-water process is not verified by anyone and cannot be relied on for a low-acid product. Option B is wrong because relabeling does not change the source. Option C reaches the right conclusion for the wrong reason: the prohibition covers all home-processed food, including high-acid pickles and preserves."
+  },
+  {
+    "n": 7,
+    "domain": "Facilities and Pest Management",
+    "difficulty": 3,
+    "question": "A dishwasher connects a hose to a faucet and lets the free end of the hose sit submerged in a mop sink full of standing water while filling a bucket. What food safety hazard does this create?",
+    "options": {
+      "A": "A hazard only if the mop sink water is visibly dirty, since clear standing water cannot carry enough contamination to matter if it is drawn back into the supply line",
+      "B": "A hazard only because the bucket is not a food-grade container, since backflow can occur only through fixtures that are directly connected to food equipment such as an ice machine",
+      "C": "No hazard, since the hose and the mop sink are fed from the same potable supply and any water drawn back through the hose would be the same water that came out of the faucet",
+      "D": "A backflow hazard, since a submerged hose end removes the air gap that would otherwise prevent contaminated water from being siphoned back into the potable water supply"
+    },
+    "answer": "D",
+    "explanation": "An air gap, the unobstructed vertical space between the water outlet and the flood rim of the receiving vessel, must be at least twice the diameter of the supply opening and never less than one inch (Food Code 5-202.13); a hose end resting under standing water eliminates it, so a drop in supply pressure can siphon mop water into the building's potable system. Option C is wrong because the water in the sink is no longer potable once it has been used. Option A is wrong because pathogens and chemicals are invisible; the hazard exists regardless of appearance. Option B confuses the bucket with the cross-connection, which is at the submerged hose."
+  },
+  {
+    "n": 8,
+    "domain": "Food Safety Management Systems",
+    "difficulty": 2,
+    "question": "Which of the following is one of the five commonly cited risk factors that the FDA identifies as leading to foodborne illness in retail and foodservice operations?",
+    "options": {
+      "A": "Purchasing food from a supplier located outside the state",
+      "B": "Poor personal hygiene among food handlers",
+      "C": "Using a menu that changes seasonally",
+      "D": "Operating a restaurant with more than one dining room"
+    },
+    "answer": "B",
+    "explanation": "Poor personal hygiene is one of the risk factors the FDA identifies as a leading cause of foodborne illness, alongside issues like food from unsafe sources, improper holding temperatures, inadequate cooking, and contaminated equipment; these factors describe practices, not business characteristics like a supplier's location or the number of dining rooms a restaurant has. Option A is the tempting wrong answer because an out-of-state supplier can sound like a food safety red flag, but distance alone says nothing about whether that supplier is an approved, inspected source, which is the actual factor that matters."
+  },
+  {
+    "n": 9,
+    "domain": "Cleaning and Sanitizing",
+    "difficulty": 3,
+    "question": "A line cook washes their hands correctly and then handles ready-to-eat food, but the prep table underneath was never sanitized after raw fish was portioned on it. Under the FDA Food Code's cross-contamination controls, what gap remains in the operation's practice?",
+    "options": {
+      "A": "No gap remains, because correctly washed hands eliminate the need to sanitize any surface they touch",
+      "B": "The only remaining step is to extend the handwashing to 30 seconds before touching the ready-to-eat food",
+      "C": "The table needs to be sanitized only if the raw fish was left on it for more than four hours",
+      "D": "The food-contact surface still needs to be cleaned and sanitized to fully prevent cross-contamination"
+    },
+    "answer": "D",
+    "explanation": "Preventing cross-contamination takes three separate controls: separating raw from ready-to-eat foods, using separate equipment, and cleaning and sanitizing surfaces. Handwashing protects the food from the cook's hands, but the prep table still carries pathogens from the raw fish, so ready-to-eat food placed on it is contaminated no matter how clean the hands are; that is why D is correct. A is wrong because clean hands and a contaminated table are independent hazards. B is wrong because handwashing time (a 20-second process) has nothing to do with the surface. C is wrong because a surface must be cleaned and sanitized whenever the food type changes; the four-hour rule is the maximum interval for a surface in constant use with the same food, not a grace period after raw fish."
+  },
+  {
+    "n": 10,
+    "domain": "Time and Temperature Control",
+    "difficulty": 3,
+    "question": "A newly promoted supervisor tells the crew that freezing kills pathogens, so any product that was temperature-abused can be made safe by putting it into the freezer. How should the manager correct this?",
+    "options": {
+      "A": "Freezing generally halts the growth of pathogens without destroying them, and it does not reverse toxin already formed or time already spent in the danger zone",
+      "B": "Freezing destroys all bacteria present in the food but has no effect on viruses such as Norovirus, which survive and resume activity on thawing",
+      "C": "Freezing kills bacteria only when the product is held at minus 4 degrees Fahrenheit for at least 7 days, the same standard used to make fish safe to serve raw",
+      "D": "Freezing is a form of pasteurization equivalent to cooking to 165 degrees Fahrenheit, and it can replace cooking when the product is served cold"
+    },
+    "answer": "A",
+    "explanation": "Freezing suspends microbial growth; it does not sterilize. Organisms survive in a dormant state and resume multiplying on thawing, and any toxin already produced by Staphylococcus aureus, Bacillus cereus or Clostridium botulinum remains in the food regardless of how cold it gets. Option B is wrong because freezing does not destroy bacteria. Option C is wrong because the minus 4 degree, 7 day rule destroys parasites in fish to be eaten raw, not bacteria in abused product. Option D is wrong because pasteurization is a heat process; no freezing step is accepted as a substitute for cooking."
+  },
+  {
+    "n": 11,
+    "domain": "Preparation, Cooking, and Serving",
+    "difficulty": 3,
+    "question": "During service a cook nests a container of hot soup in an ice bath to cool it, then scoops ice out of that same bath to fill a pitcher of iced tea for the dining room. What is the problem with this?",
+    "options": {
+      "A": "The only issue is the resulting temperature of the tea, not the source of the ice, since ice cannot carry pathogens",
+      "B": "Ice used to cool food or food containers must never afterward be used as an ingredient",
+      "C": "There is no problem, provided the outside of the soup container was cleaned and sanitized first",
+      "D": "The ice should have been rinsed with potable water at 70 degrees or lower before it went into the pitcher"
+    },
+    "answer": "B",
+    "explanation": "FDA Food Code section 3-303.11 says that ice used as a cooling medium for food or food containers may not then be used as food. Keep that ice out of the tea and use a separate, protected supply of beverage ice. Cleaning the outside of the soup container or rinsing the used ice does not create an exception. The rule concerns the ice’s prior use, not just the final temperature of the drink."
+  },
+  {
+    "n": 12,
+    "domain": "Foodborne Microorganisms and Allergens",
+    "difficulty": 2,
+    "question": "A batch of chicken salad made with undercooked poultry sickens several guests with diarrhea and fever roughly a day later. Which organism is most consistent with this pattern?",
+    "options": {
+      "A": "Clostridium botulinum, which causes symptoms unrelated to diarrhea and fever",
+      "B": "Listeria monocytogenes, most associated with unpasteurized dairy and deli meat, not undercooked poultry",
+      "C": "Salmonella, commonly associated with poultry, eggs, and unpasteurized dairy",
+      "D": "Norovirus, which spreads primarily through infected food handlers rather than undercooked poultry"
+    },
+    "answer": "C",
+    "explanation": "Salmonella is strongly linked to poultry, eggs, and unpasteurized dairy, and undercooked chicken that has not reached its required internal temperature is a classic vehicle for it, producing diarrhea and fever within about a day. Option B is the tempting wrong answer because Listeria is a real and serious pathogen a candidate has studied, but it is tied to unpasteurized dairy and deli meat and can grow under refrigeration, which does not match a scenario built around undercooked poultry."
+  },
+  {
+    "n": 13,
+    "domain": "Personal Hygiene and Contamination",
+    "difficulty": 3,
+    "question": "A cook keeps an open can of soda on the prep table and chews gum while portioning salad greens. Which assessment of these two habits is correct?",
+    "options": {
+      "A": "Neither is acceptable in a prep area; staff may drink only from a covered container with a lid and straw, in a place where a spill cannot contaminate food, hands or surfaces",
+      "B": "Both are acceptable in a prep area, as long as the cook washes both hands for 20 seconds before returning to the salad greens and keeps the can at least three feet from the cutting board",
+      "C": "Both are acceptable in this situation because neither habit involves the cook touching the food directly with hands or mouth, and salad greens will be washed again before service",
+      "D": "Chewing gum is acceptable anywhere in the operation because it is not swallowed, while drinks of any kind are never permitted in any part of the building during a shift"
+    },
+    "answer": "A",
+    "explanation": "Eating, chewing gum, smoking and using tobacco are not allowed in food-prep areas, warewashing areas or service areas. Drinking is treated differently: staff may drink from a covered container with a lid and a straw, in a location where a spill cannot reach food, hands or clean surfaces. Option B is wrong because handwashing is the remedy for contaminated hands, but it does not address the open can beside the food or the gum moving saliva to the hands. Option C is wrong because gum and an open can are prohibited in a prep area. Option D is wrong on both counts: gum is prohibited in prep areas, and covered drinks are permitted."
+  },
+  {
+    "n": 14,
+    "domain": "Purchasing, Receiving, and Storage",
+    "difficulty": 3,
+    "question": "A supplier delivers a case of vacuum-sealed, reduced-oxygen-packaged fish that is meant to remain in that packaging in the restaurant's freezer for later use. In what state must this fish arrive?",
+    "options": {
+      "A": "Refrigerated at 45 degrees Fahrenheit or lower, the receiving allowance the Food Code grants to shell eggs and shellfish",
+      "B": "Fresh at 41 degrees Fahrenheit or lower, since freezing would damage the vacuum seal that keeps the fish safe",
+      "C": "Frozen solid, since reduced-oxygen-packaged fish intended to stay in that packaging must be received frozen rather than fresh",
+      "D": "At any temperature up to 70 degrees Fahrenheit, since the vacuum seal removes the oxygen that spoilage bacteria need"
+    },
+    "answer": "C",
+    "explanation": "Reduced-oxygen packaging removes the air that would otherwise inhibit Clostridium botulinum, so fish that will stay in that packaging must be received frozen and kept frozen until it is opened or thawed for use (Food Code 3-502.12); freezing stops the organism from growing in the anaerobic pouch. Option B applies the 41-degree rule for fresh fish, which is not safe for sealed ROP fish. Option D is wrong because removing oxygen favors botulinum, the most dangerous organism, rather than preventing growth. Option A borrows the 45-degree allowance for shell eggs and shellfish, which never applies to fish."
+  },
+  {
+    "n": 15,
+    "domain": "Facilities and Pest Management",
+    "difficulty": 4,
+    "question": "A food truck operator plans to use water hauled in a tank from an off-site location rather than connecting to a municipal water line. What must be true about this water source for it to be acceptable?",
+    "options": {
+      "A": "Hauled water is never permitted for a mobile food operation under any circumstances, since the Food Code requires every food establishment to draw its water from a public water system or from a private well that is tested at least once a year",
+      "B": "Hauled water only needs to be tested once, when the tank is first put into service, since a tank filled from a municipal supply stays potable indefinitely and the hoses used to fill it require no separate approval",
+      "C": "Any clear, odor-free water source is acceptable as long as the tank is new and made of stainless steel, since the Food Code judges hauled water by the condition of the container rather than by where the water was drawn",
+      "D": "The hauled water must come from an approved source and the tank, hose, and fittings used to transport and dispense it must be designed and maintained specifically for potable water, kept separate from any non-potable use"
+    },
+    "answer": "D",
+    "explanation": "Food Code 5-101.11 requires drinking water from an approved source, and 5-104.11 allows water transported in a vehicular tank if the tank, hoses and fittings are approved food-contact materials, used only for potable water, flushed and sanitized before use, and kept from any non-potable connection. Option C judges the water by the tank; a new tank does nothing for water drawn from an unapproved source. Option A is wrong because hauled water is expressly permitted for mobile units. Option B is wrong because potability depends on the source and the equipment every time it is filled, not on a one-time test."
+  },
+  {
+    "n": 16,
+    "domain": "Food Safety Management Systems",
+    "difficulty": 4,
+    "question": "An operation has clear standard operating procedures for handwashing, cleaning and sanitizing, and receiving, but has never implemented a formal HACCP plan. How do these standard operating procedures relate to a HACCP system?",
+    "options": {
+      "A": "They have no relationship to HACCP, since a HACCP plan addresses only the biological hazards at critical control points and the Food Code treats handwashing, sanitizing and receiving as separate facility requirements",
+      "B": "Standard operating procedures like these serve as prerequisite programs, the basic food safety foundation that a HACCP plan is built on top of, rather than a substitute for one when a formal plan is required",
+      "C": "Standard operating procedures replace the need for a HACCP plan in every type of operation, since the Food Code accepts documented SOPs in place of a plan as long as they are reviewed by the regulatory authority each year",
+      "D": "Standard operating procedures apply only to the physical facility, such as plumbing and lighting, while a HACCP plan governs every food handling practice, so an operation with SOPs alone has no control over its food"
+    },
+    "answer": "B",
+    "explanation": "HACCP assumes a foundation of prerequisite programs, the standard operating procedures for handwashing, cleaning and sanitizing, receiving, pest control and similar basics; the plan then targets the specific critical control points of a higher-risk process. Option A is wrong because those basics are what a HACCP plan depends on. Option C is wrong because when the Food Code requires a HACCP plan and variance (3-502.11), SOPs cannot stand in for it. Option D misdescribes SOPs; they cover food handling practices as much as facilities."
+  },
+  {
+    "n": 17,
+    "domain": "Cleaning and Sanitizing",
+    "difficulty": 4,
+    "question": "A manager confirms that a chlorine sanitizing bucket tests at a correct concentration and that staff are timing a full 7-second contact before moving on, yet swab tests from stacked pans still come back poor. The pans are stacked wet immediately after sanitizing to save space. What is the most likely cause?",
+    "options": {
+      "A": "Stacking has no effect on a sanitized surface, because sanitizing reduces pathogens to a safe level at that moment, so the swabs must be picking up residue from the drainboard",
+      "B": "Stacking pans wet traps moisture between surfaces and can allow bacteria to regrow before the pans are used, and it also prevents visual inspection of whether the surfaces are actually clean",
+      "C": "Chlorine sanitizer stops working the moment it dries, so stacking the pans wet is the correct practice; the poor swabs must come from the 7 second contact time, which should be 30 seconds",
+      "D": "The test strip must be malfunctioning, because when concentration and contact time both check out, the only remaining variable is the strip, and a fresh strip lot should be read against a known 100 ppm reference"
+    },
+    "answer": "B",
+    "explanation": "Sanitized items must air dry before they are stacked or stored; stacking pans wet traps moisture between surfaces, and standing water is exactly the condition that lets surviving organisms regrow, while the stack also hides soil a manager would otherwise see. Option C is wrong because sanitizer is meant to be left to dry, and 7 seconds is the correct chlorine contact time. Option D is wrong because a passing strip and a passing contact time do not exclude what happens after sanitizing; the strip is not the variable. Option A is wrong because sanitizing does not sterilize, and the organisms that remain can multiply in trapped moisture."
+  },
+  {
+    "n": 18,
+    "domain": "Time and Temperature Control",
+    "difficulty": 2,
+    "question": "A cook checks the steam table at the start of lunch service and finds the beef stew reading 128 degrees Fahrenheit. What must happen before the stew can be served to guests?",
+    "options": {
+      "A": "The stew must be reheated to at least 165 degrees Fahrenheit for less than one second (instantaneous) within two hours and returned to holding at 135 degrees or higher",
+      "B": "The stew must be discarded immediately, since any drop below 135 degrees Fahrenheit cannot be corrected by reheating",
+      "C": "The stew only needs to be stirred and the steam table turned up, since the surface reading of 128 degrees does not reflect the hotter product at the bottom of the pan",
+      "D": "Nothing, since 128 degrees is within the 10 degree tolerance the Food Code allows for hot-holding equipment on a buffet line"
+    },
+    "answer": "A",
+    "explanation": "Hot TCS food must be held at 135 degrees Fahrenheit or higher, so stew at 128 degrees has dropped into the danger zone and cannot stay on the line. The fix is the standard reheating step: bring it to 165 degrees Fahrenheit for less than one second (instantaneous) within two hours, then return it to holding at 135 degrees or above. Option D is wrong because there is no tolerance below 135 degrees. Option B is wrong because food that has not exceeded the four-hour danger-zone limit can be reheated correctly rather than thrown away. Option C is wrong because stirring and turning up the unit do not reheat the stew to 165 degrees."
+  },
+  {
+    "n": 19,
+    "domain": "Preparation, Cooking, and Serving",
+    "difficulty": 5,
+    "question": "A pizzeria wants to keep pans of sliced pepperoni and shredded cheese on the make line without refrigeration during the lunch rush. Both products come out of a cooler at 41 degrees Fahrenheit. What must be in place for this to be permitted, and what happens to whatever is left over?",
+    "options": {
+      "A": "Each pan may stay on the line all day if the product is stirred every hour to keep the temperature even, then must be returned to the cooler at 41 degrees Fahrenheit at the end of service",
+      "B": "Each pan must be labeled with the time it left the cooler and held no longer than eight hours, then thrown out at the end of that window",
+      "C": "Leftover product may be returned to the cooler and used the next day, provided it still reads below 70 degrees Fahrenheit when it goes back in",
+      "D": "Each pan must be labeled with the time it must be discarded, held no longer than six hours and never above 70 degrees Fahrenheit, then thrown out"
+    },
+    "answer": "D",
+    "explanation": "Time in place of temperature is allowed for cold food under strict conditions: the product leaves refrigeration at 41 degrees Fahrenheit or lower, each pan is labeled with its discard time, it is held no longer than six hours, it never exceeds 70 degrees Fahrenheit, and whatever remains is thrown out. Option A treats stirring as a control and returns product to the cooler, which is forbidden once time is the control. Option B stretches the window to eight hours; six is the maximum for cold food. Option C is wrong because the time is cumulative and irreversible: a reading below 70 degrees does not give back the hours already spent out."
+  },
+  {
+    "n": 20,
+    "domain": "Foodborne Microorganisms and Allergens",
+    "difficulty": 4,
+    "question": "A guest asks a server whether a pasta dish contains tree nuts, and the server is not certain but tells the guest it is probably fine rather than checking. What is wrong with this response?",
+    "options": {
+      "A": "Allergy questions are the guest's own responsibility to research before ordering, because the consumer advisory on the menu already warns every guest that dishes may contain any of the nine major allergens",
+      "B": "Nothing, because pasta is not one of the nine major allergens and a server only has to answer questions about dishes that contain one as a main ingredient",
+      "C": "Staff must know a dish's actual ingredients or verify them before answering an allergy question, since guessing can seriously harm or kill a guest with a genuine allergy",
+      "D": "The server should have refused to answer the question, because the Food Code prohibits servers from discussing allergens and requires guests to be referred to the printed ingredient list at the host stand"
+    },
+    "answer": "C",
+    "explanation": "A food allergy can be life-threatening, so a guest asking about a specific allergen must get an answer based on verified ingredients, from the recipe, the label or the kitchen, not an assumption about what a dish usually contains; tree nuts are one of the nine major allergens and pesto and garnishes often contain them. Option B is wrong because the allergen list names ingredients, not dishes, and any dish can contain one. Option D is wrong because staff are expected to answer allergy questions accurately or find someone who can, not refuse. Option A is wrong because the consumer advisory covers raw and undercooked animal foods, not allergens."
+  },
+  {
+    "n": 21,
+    "domain": "Personal Hygiene and Contamination",
+    "difficulty": 2,
+    "question": "A line cook wants to wear a ring while prepping food. Which type of ring, if any, is allowed under standard food safety hand jewelry rules?",
+    "options": {
+      "A": "Any ring, provided a single-use glove is worn over it, since the glove forms a barrier between the jewelry and the food",
+      "B": "Any ring that fits snugly and cannot slip off, since the rule only targets jewelry that could drop into food",
+      "C": "Only a plain band, with no stones, grooves, or engraving, since anything else can trap soil or fall into food",
+      "D": "No ring of any kind, including a plain band, since the Food Code treats every piece of hand jewelry as a physical hazard"
+    },
+    "answer": "C",
+    "explanation": "Food Code 2-303.11 allows a food handler to wear only a plain ring, such as a wedding band, while preparing food; rings with stones, grooves or engraving trap soil and pathogens and can shed pieces into food. Option B misreads the rule as being only about dropped jewelry, when soil trapped in settings is the main concern. Option D overstates it: a plain band is expressly permitted. Option A treats a glove as a cure-all, but a stone or groove can tear the glove, and the soil trapped beneath the ring is never removed by handwashing while the ring stays on."
+  },
+  {
+    "n": 22,
+    "domain": "Purchasing, Receiving, and Storage",
+    "difficulty": 3,
+    "question": "A delivery of shell eggs arrives and reads 44 degrees Fahrenheit on the receiving clerk's thermometer. Is this delivery acceptable, and what must happen next?",
+    "options": {
+      "A": "It is acceptable, since shell eggs may be received at an air temperature of 45 degrees Fahrenheit or lower and stored under refrigeration at an ambient 45 degrees or lower",
+      "B": "It is acceptable with no further action, since shell eggs are not a TCS food until they are cracked and pooled, so the receiving temperature matters only for quality",
+      "C": "It must be rejected, since shell eggs may only be received frozen or at 32 degrees Fahrenheit or lower, because Salmonella Enteritidis inside the egg keeps multiplying at any temperature above freezing",
+      "D": "It must be rejected, since shell eggs are cold TCS food and must arrive at 41 degrees Fahrenheit or lower like any other refrigerated delivery; the 45-degree allowance applies only to live shellfish"
+    },
+    "answer": "A",
+    "explanation": "Shell eggs are the exception to the 41-degree receiving rule: Food Code 3-202.11 allows them to arrive at an ambient air temperature of 45 degrees Fahrenheit or lower, and 3-501.16 lets them be stored in refrigeration that holds the ambient temperature at 45 degrees or lower. The four-hour cool-down to 41 degrees belongs to milk and molluscan shellstock received at 45 degrees, not to shell eggs. Option D applies the general 41-degree limit and misassigns the 45-degree allowance. Option B is wrong because shell eggs are a TCS food in the shell. Option C invents a frozen-receiving rule; eggs are never received frozen, and 32 degrees would crack them."
+  },
+  {
+    "n": 23,
+    "domain": "Facilities and Pest Management",
+    "difficulty": 3,
+    "question": "An operation buys a used floor-model mixer at a restaurant auction and sets it directly on the kitchen floor tight against the wall. Which two problems should the manager identify before the mixer is put into service?",
+    "options": {
+      "A": "Used equipment may never be purchased for a food operation, and all kitchen equipment must be mounted on casters so it can be rolled away from the wall for cleaning at the end of every shift",
+      "B": "The mixer must be inspected and approved by the regulatory authority before it is used, and it must stand at least three feet away from any wall so the floor behind it can be mopped",
+      "C": "The mixer requires a dedicated electrical circuit of its own, and it must be positioned beneath a ventilation hood before it is put into service, since motors shed grease and heat",
+      "D": "The equipment should carry the certification mark of a recognized standards agency, and stationary floor equipment must sit on legs raising it at least six inches or be sealed to a masonry base"
+    },
+    "answer": "D",
+    "explanation": "Foodservice equipment should carry the mark of a recognized standards agency such as NSF, and stationary floor equipment must sit on legs giving at least six inches of clearance or be sealed to a masonry base, so no unreachable void collects soil and shelters pests. Option A is wrong because used equipment is acceptable if it meets the standard, and casters are one option, not a requirement. Option B is wrong because routine equipment purchases are not pre-approved item by item and no three-foot wall setback exists. Option C is wrong because circuits and hoods are building and fire matters, not the food safety issue raised here."
+  },
+  {
+    "n": 24,
+    "domain": "Food Safety Management Systems",
+    "difficulty": 3,
+    "question": "After an illness complaint, a manager discovers that new hires have been learning the cooling procedure informally, by watching whoever happened to be training them on their first day. Which element of active managerial control is missing?",
+    "options": {
+      "A": "More frequent inspections by the regulatory authority to catch cooling failures earlier",
+      "B": "A written, consistent training program with documented completion and periodic retraining",
+      "C": "A larger number of calibrated thermometers distributed around the kitchen so every cook can check the cooling stages",
+      "D": "A stricter uniform and jewelry policy for kitchen staff, enforced with written warnings"
+    },
+    "answer": "B",
+    "explanation": "Active managerial control depends on staff performing procedures the same way every time, which requires written procedures, structured training delivered consistently, documentation showing who was trained and when, and retraining at intervals and after any failure. Option C is wrong because equipment changes nothing if nobody has been taught what the two cooling stages are. Option D is wrong because hygiene rules are unrelated to the cooling failure described. Option A is wrong because regulatory inspections verify a system from outside; they are not the operation's own control and cannot replace training."
+  },
+  {
+    "n": 25,
+    "domain": "Cleaning and Sanitizing",
+    "difficulty": 5,
+    "question": "A guest vomits on the dining room floor a few feet from the self-service beverage station during a busy service. What must the operation already have in place, and what is the immediate priority?",
+    "options": {
+      "A": "The area should be sprayed with quaternary ammonium at the normal wiping-cloth concentration, allowed the 30-second contact time, wiped dry, and returned to service immediately with the beverage station reopened",
+      "B": "A written procedure for responding to vomiting and diarrheal events; the immediate priority is to segregate the area, protect nearby food and surfaces, and clean and disinfect according to that procedure",
+      "C": "No specific written procedure is required; a porter should mop the area with the standard floor cleaner, set out a wet floor sign until it dries, and note the incident on the closing checklist",
+      "D": "The operation must close for the remainder of the day, discard all exposed food in the dining room, and obtain written approval from the regulatory authority before it may reopen the dining room"
+    },
+    "answer": "B",
+    "explanation": "Operations must have written procedures for cleaning up vomit and diarrhea, because vomiting can spread Norovirus in aerosol form. The procedure covers containing and segregating the area, protecting nearby food and food-contact surfaces, and using a disinfectant effective against the organism. Option C is wrong because the written procedure is a Food Code requirement and a floor cleaner is not a disinfectant. Option D is wrong because a vomiting event is not an imminent health hazard that closes the operation. Option A is wrong because wiping-cloth strength quat is meant for cleaned food-contact surfaces, not a contaminated floor."
+  },
+  {
+    "n": 26,
+    "domain": "Time and Temperature Control",
+    "difficulty": 4,
+    "question": "A cook checks a batch of chili exactly two hours after it came off the heat and finds it sitting at 90 degrees Fahrenheit. What are the only acceptable ways to handle this batch?",
+    "options": {
+      "A": "Keep cooling it, since the remaining four hours of the six-hour total are still available to bring it from 90 down to 41 degrees Fahrenheit",
+      "B": "Transfer it to the freezer at once, since freezing halts growth and the batch can then finish stage two within the four hours that remain",
+      "C": "Reheat it to 165 degrees Fahrenheit for less than one second (instantaneous) and begin the cooling process again from the start, or discard it",
+      "D": "Hold it at 90 degrees Fahrenheit on the line and reheat it to 165 degrees Fahrenheit for 15 seconds immediately before service, then serve it"
+    },
+    "answer": "C",
+    "explanation": "The first cooling stage is a pass-or-fail gate: food that has not dropped from 135 to 70 degrees Fahrenheit within two hours has failed it, and the only options are to reheat to 165 degrees Fahrenheit for less than one second (instantaneous) and restart cooling, or to discard the batch. Option A is wrong because the six-hour total is not a reserve to borrow against. Option B is wrong because freezing suspends growth but does not undo the two hours already lost. Option D is wrong because holding the chili at 90 degrees keeps it in the danger zone for hours, and reheating later does not destroy any heat-stable toxin formed meanwhile."
+  },
+  {
+    "n": 27,
+    "domain": "Preparation, Cooking, and Serving",
+    "difficulty": 4,
+    "question": "A manager takes over foodservice at a nursing home and reviews a menu that includes a raw sprout salad, soft-poached eggs, fresh-squeezed unpasteurized orange juice and medium-rare roast beef. What menu change is required?",
+    "options": {
+      "A": "No change is needed, provided every item reaches the standard minimum internal cooking temperature for its category",
+      "B": "Remove all raw produce from the menu, since every uncooked fruit and vegetable is prohibited for a highly susceptible population",
+      "C": "Post a consumer advisory with a disclosure and reminder and continue serving every current item as written",
+      "D": "Replace raw sprouts and undercooked animal-food dishes with suitable alternatives, and serve pasteurized juice"
+    },
+    "answer": "D",
+    "explanation": "For a nursing-home population, a consumer advisory does not authorize raw seed sprouts, undercooked animal foods, or unpasteurized juice. Replace those menu items with suitable alternatives. The Food Code has detailed provisions and exceptions for pasteurized eggs; this menu’s soft-poached egg dish cannot be justified by an advisory. Ordinary washed raw produce is not all prohibited. Food Code section 3-801.11 is the reference for these highly susceptible population controls."
+  },
+  {
+    "n": 28,
+    "domain": "Foodborne Microorganisms and Allergens",
+    "difficulty": 4,
+    "question": "An operation plans to serve house-cured salmon that will never be cooked before it reaches the guest. What must the operation do about the parasite hazard, and what record keeping goes with it?",
+    "options": {
+      "A": "Buy fish that the supplier has frozen to the required time and temperature, and keep the supplier's documentation on file",
+      "B": "Serve the salmon only to adults, since parasites are a hazard only for highly susceptible populations such as young children",
+      "C": "Cure the salmon in salt and sugar for at least 24 hours, since the curing brine destroys any parasites present in the flesh",
+      "D": "Hold the salmon at 41 degrees Fahrenheit or lower for seven days before serving it, and record the dates on the label"
+    },
+    "answer": "A",
+    "explanation": "Fish that will be served raw or undercooked must be frozen to a specified time and temperature that destroys parasites, and the operation must keep the supplier's letter or record showing this was done. Refrigeration is not freezing, which is why option D is the most tempting wrong answer: it uses a correct cold-holding number in a situation that calls for a freezing step, and holding raw fish at 41 degrees Fahrenheit for a week only shortens its shelf life without touching the parasite. Curing and salting are also not reliable parasite controls, and the hazard is not limited to highly susceptible populations."
+  },
+  {
+    "n": 29,
+    "domain": "Personal Hygiene and Contamination",
+    "difficulty": 2,
+    "question": "Which set of practices is used to prevent cross-contamination in a food operation?",
+    "options": {
+      "A": "Cooking all food to 165 degrees Fahrenheit, holding it above 135 degrees, and cooling it within six hours",
+      "B": "Using one color-coded cutting board for all tasks, wiping it with a dry cloth, and rinsing knives between uses",
+      "C": "Washing hands every 30 minutes, wearing the same gloves through a shift, and relying on cooking to kill pathogens",
+      "D": "Separating raw and ready-to-eat foods, using separate equipment, and cleaning and sanitizing surfaces"
+    },
+    "answer": "D",
+    "explanation": "Cross-contamination is the transfer of pathogens from one food or surface to another, and the three practices that prevent it are keeping raw and ready-to-eat foods apart, giving each its own equipment, and cleaning and sanitizing food-contact surfaces between tasks. A lists time and temperature controls; cooking to 165 degrees Fahrenheit kills pathogens in that food but does nothing about pathogens already moved onto a salad that will never be cooked. B describes exactly the shared-board and dry-wipe habits that cause cross-contamination. C relies on a timed handwash and unchanged gloves, whereas gloves must change between tasks and hands must be washed whenever they become contaminated."
+  },
+  {
+    "n": 30,
+    "domain": "Purchasing, Receiving, and Storage",
+    "difficulty": 4,
+    "question": "A dry storage room keeps bags of rice and flour stacked directly on the floor against the wall, with the room noticeably humid from a nearby dish room vent. What two problems does this setup create?",
+    "options": {
+      "A": "Neither is a real problem as long as the bags are used within seven days of delivery, since the Food Code's date-marking limit for stored product means neither pests nor moisture have time to affect a sealed bag",
+      "B": "Only the humidity is a problem, since the six-inch floor clearance rule applies to open food and cooked product rather than sealed bags, and a bag of rice pushed against a wall is protected by its packaging until it is opened",
+      "C": "Storing food directly on the floor and against the wall makes it harder to clean underneath and around it and exposes it to pests and moisture, while excess humidity itself promotes mold growth and can compromise packaging over time",
+      "D": "Only the floor storage is a problem, since humidity affects only refrigerated and frozen food, where condensation forms on cold packaging; dry goods stored at room temperature are unaffected by the moisture in the air"
+    },
+    "answer": "C",
+    "explanation": "Food Code 3-305.11 requires food to be stored at least six inches off the floor in a clean, dry location where it is not exposed to splash, dust or other contamination; floor and wall contact blocks cleaning and gives pests harborage, and a humid room encourages mold and weakens paper and cardboard packaging. Option B exempts sealed bags, but the clearance rule applies to all packaged food. Option D limits humidity to cold storage; dry goods absorb moisture through their packaging. Option A borrows the seven-day date-marking rule, which applies to refrigerated ready-to-eat TCS food, not dry goods, and a week is ample time for pests and mold."
+  }
+]

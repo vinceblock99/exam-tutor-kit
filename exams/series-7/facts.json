@@ -1,0 +1,388 @@
+{
+  "exam": {
+    "slug": "series-7",
+    "name": "General Securities Representative Exam (Series 7)",
+    "shortName": "Series 7",
+    "officialSourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+    "glance": {
+      "cost": {
+        "amount": 395,
+        "currency": "USD"
+      },
+      "passRate": 0.65,
+      "passingScore": "72",
+      "governingBody": "FINRA",
+      "questionCount": 125,
+      "durationMinutes": 225
+    },
+    "bankSize": 200,
+    "categories": [
+      {
+        "name": "Equity and Debt Securities",
+        "questions": 39
+      },
+      {
+        "name": "Municipal Securities",
+        "questions": 23
+      },
+      {
+        "name": "New Issues, Regulations and Business Conduct",
+        "questions": 19
+      },
+      {
+        "name": "Options and Margin",
+        "questions": 38
+      },
+      {
+        "name": "Packaged Products, Annuities and Retirement Plans",
+        "questions": 26
+      },
+      {
+        "name": "Suitability and Customer Accounts",
+        "questions": 29
+      },
+      {
+        "name": "Trading, Settlement and Prohibited Activities",
+        "questions": 26
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/series-7",
+      "practiceTest": "https://www.everyexamprep.com/exams/series-7/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/series-7/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/series-7/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Most states also require the Series 63 on top of FINRA's SIE and Series 7",
+          "source": "NASAA",
+          "sourceTitle": "NASAA — Exam FAQs",
+          "sourceUrl": "https://www.nasaa.org/exams/exam-faqs/",
+          "sourceQuote": "Most states require an individual to have passed the Series 63 in addition to any exam requirements established by FINRA, such as passing the Securities Industry Essentials exam and the Series 7."
+        },
+        {
+          "label": "",
+          "statement": "Series 63, 65 and 66 need no sponsor; unsponsored candidates enroll via FINRA and pay",
+          "source": "NASAA",
+          "sourceTitle": "NASAA — Exam FAQs",
+          "sourceUrl": "https://www.nasaa.org/exams/exam-faqs/",
+          "sourceQuote": "Do I need to have a sponsor before I take the Series 63, 65, or 66? No."
+        },
+        {
+          "label": "",
+          "statement": "Individuals not associated with a firm open a NASAA exam window through FINRA's TESS",
+          "source": "NASAA",
+          "sourceTitle": "NASAA — Exam FAQs",
+          "sourceUrl": "https://www.nasaa.org/exams/exam-faqs/",
+          "sourceQuote": "Individuals not currently associated with a firm that uses FINRA's Web CRD system to request registration may open an enrollment window for a NASAA exam via FINRA's Test Enrollment Services System (TESS)."
+        },
+        {
+          "label": "",
+          "statement": "Both the Series 7 and the SIE must be passed for the General Securities registration",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 General Securities Representative Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Candidates must pass both the Series 7 exam and the SIE exam to obtain the General Securities registration."
+        },
+        {
+          "label": "",
+          "statement": "FINRA's Series 7 eligibility statement: association with and sponsorship by a FINRA or applicable SRO member firm",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Exam Overview",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Candidates must be associated with and sponsored by a FINRA member firm or other applicable self-regulatory organization (SRO) member firm to be eligible to take FINRA representative-level qualification exams."
+        },
+        {
+          "label": "",
+          "statement": "Cancel or reschedule within 2 business days of the appointment, or no-show, and the full exam fee is forfeited",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Reschedule or Cancel Your Appointment",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/cancellation-policy",
+          "sourceQuote": "If you reschedule or cancel an appointment within two business days of a scheduled appointment or fail to show up, you will be assessed a fee equal to the cost of the exam."
+        },
+        {
+          "label": "",
+          "statement": "MQP participants keep their qualifications by completing CE annually",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Maintaining Qualifications Program (MQP)",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/mqp",
+          "sourceQuote": "the option of maintaining their qualifications for certain terminated registrations by completing continuing education (CE) annually."
+        },
+        {
+          "label": "",
+          "statement": "To enter the MQP a terminated representative must have been registered in that category at least 1 year before termination and must elect to participate within 2 years of termination",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Maintaining Qualifications Program (MQP)",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/mqp",
+          "sourceQuote": "elect to participate within two years from the date of termination of the eligible registrations"
+        },
+        {
+          "label": "",
+          "statement": "Structuring municipal underwritings or other municipal activities beyond customer sales and purchases needs the Series 52",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 General Securities Representative Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "If you want to be qualified to structure municipal securities underwritings or perform activities involving municipal securities that are beyond the scope of selling municipal securities to and purchasing municipal securities from customers, you will have to take and pass the Municipal Securities Re"
+        },
+        {
+          "label": "",
+          "statement": "A Series 7 obtained on or after Nov. 7, 2011 covers only municipal securities sales to and purchases from customers",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 General Securities Representative Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "If you obtained a General Securities Representative (Series 7) registration on or after November 7, 2011, you will be qualified to engage only in municipal securities sales to and purchases from customers."
+        },
+        {
+          "label": "",
+          "statement": "There is no penalty for guessing",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "There is no penalty for guessing."
+        },
+        {
+          "label": "",
+          "statement": "FINRA has no hardship policy for a missed exam",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Reschedule or Cancel Your Appointment",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/cancellation-policy",
+          "sourceQuote": "FINRA does not have a hardship policy if you're unable to take an exam."
+        },
+        {
+          "label": "",
+          "statement": "Online accommodation grounds: immunocompromised and at increased risk, or living more than 150 miles from a test center",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Schedule an Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/schedule-exam",
+          "sourceQuote": "Candidates who are immunocompromised and at an increased risk for severe illness. Candidates who live more than 150 miles from a test center."
+        },
+        {
+          "label": "",
+          "statement": "The 150-mile test uses the address in CRD or TESS; a temporary address is not accepted",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Schedule an Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/schedule-exam",
+          "sourceQuote": "A temporary address will not be accepted for consideration for an online testing accommodation"
+        },
+        {
+          "label": "",
+          "statement": "FINRA and NFA exams other than the SIE can be taken online only with an approved accommodation",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Schedule an Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/schedule-exam",
+          "sourceQuote": "Candidates must request and receive an approved accommodation to schedule to take a FINRA or NFA exam online."
+        },
+        {
+          "label": "",
+          "statement": "Only the SIE can be taken online without meeting additional requirements",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Online Test Delivery FAQ",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exam/online-test-delivery-faqs",
+          "sourceQuote": "Which exams can I take online without meeting additional requirements? Online test delivery is available to candidates with open enrollment windows for the Securities Industry Essentials (SIE) exam."
+        },
+        {
+          "label": "",
+          "statement": "The order in which the SIE and Series 7 are passed does not matter",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — SIE Exam and Exam Restructuring FAQ",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq",
+          "sourceQuote": "The order in which you pass the exams does not matter as long as you pass both exams."
+        },
+        {
+          "label": "",
+          "statement": "Each exam has 130 items: 125 scored and 5 unscored pretest items, randomly distributed",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "Therefore, each candidate's exam consists of a total of 130 items (125 scored and 5 unscored)."
+        },
+        {
+          "label": "",
+          "statement": "Qualifies for solicitation, purchase and sale of all securities products incl. corporate securities, municipal fund securities, options, DPPs, investment company products and variable contracts",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 General Securities Representative Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "A candidate who passes the Series 7 exam is qualified for the solicitation, purchase and/or sale of all securities products, including corporate securities, municipal fund securities, options, direct participation programs, investment company products and variable contracts."
+        },
+        {
+          "label": "",
+          "statement": "FINRA has amended Rule 1210 to cut the retake waits to 15 and 60 days, effective January 19, 2027 (Regulatory Notice 26-18); until then the 30- and 180-day waits apply",
+          "source": "FINRA",
+          "sourceTitle": "Regulatory Notice 26-18: FINRA Adopts Amendments that Shorten the Qualification Examination Retake Waiting Periods",
+          "sourceUrl": "https://www.finra.org/rules-guidance/notices/26-18",
+          "sourceQuote": "FINRA has adopted amendments to Rule 1210.06 (Waiting Periods for Retaking a Failed Examination) that shorten the retake waiting periods for FINRA qualification examinations from 30 calendar days to 15 calendar days after the first and second failed attempts, and from 180 calendar days to 60 calenda"
+        },
+        {
+          "label": "",
+          "statement": "Associated persons may take the SIE and the Series 7 on the same day, seats permitting",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — SIE Exam and Exam Restructuring FAQ",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/sie-and-exam-restructuring-faq",
+          "sourceQuote": "Yes, persons associated with a broker-dealer are permitted to take both the SIE and a qualification exam on the same day."
+        },
+        {
+          "label": "",
+          "statement": "Candidates must pass both the Series 7 and the SIE exams to obtain the General Securities registration qualification",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Exam Overview",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Candidates must pass both the Series 7 exam and the SIE exam to obtain the General Securities registration."
+        },
+        {
+          "label": "",
+          "statement": "Must be associated with and sponsored by a FINRA (or other SRO) member firm",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Series 7 General Securities Representative Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Candidates must be associated with and sponsored by a FINRA member firm or other applicable self-regulatory organization (SRO) member firm to be eligible to take FINRA representative-level qualification exams."
+        },
+        {
+          "label": "",
+          "statement": "Exams are taken at a Prometric test center, or online with a remote proctor for select exams",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Schedule an Exam",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/schedule-exam",
+          "sourceQuote": "to take their exam at a local test center (or for select exams, delivered online with a remote proctor)."
+        },
+        {
+          "label": "",
+          "statement": "Buy limits execute at the limit or lower. Buy stops are entered above market and become market orders when triggered; execution price is not guaranteed.",
+          "source": "SEC Investor.gov",
+          "sourceTitle": "Types of Orders",
+          "sourceUrl": "https://www.investor.gov/introduction-investing/investing-basics/how-stock-markets-work/types-orders",
+          "sourceQuote": "* A market order is an order to buy or sell a security immediately. This type of order guarantees that the order will be executed, but does not guarantee the execution price. A market order generally will execute at or near the current bid (for a sell order) or ask (for a buy order) price. However, "
+        },
+        {
+          "label": "Passing score",
+          "statement": "72%",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Exam Overview",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Passing Score 72 Corequisite"
+        },
+        {
+          "label": "",
+          "statement": "The outline lists Internal Revenue Code Section 529 (Qualified Tuition Programs) and Section 530 (Coverdell Education Savings Accounts) under the account-opening function's retirement and tax-advantaged account topics",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "529 – Qualified Tuition Programs 530 – Coverdell Education Savings Accounts"
+        },
+        {
+          "label": "",
+          "statement": "SEC Rule 15l-1 — Regulation Best Interest",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "15l-1 – Regulation Best Interest"
+        },
+        {
+          "label": "",
+          "statement": "Each person engaged in the investment banking or securities business of a member shall be registered with FINRA as a representative or principal",
+          "source": "FINRA",
+          "sourceTitle": "FINRA Rule 1210 – Registration Requirements",
+          "sourceUrl": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1210",
+          "sourceQuote": "Each person engaged in the investment banking or securities business of a member shall be registered with FINRA as a representative or principal"
+        },
+        {
+          "label": "",
+          "statement": "Federal Reserve Regulation T — Credit by Brokers and Dealers",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "Regulation T – Credit by Brokers and Dealers"
+        },
+        {
+          "label": "",
+          "statement": "An individual seeking to register as a General Securities Representative must pass the SIE and the General Securities Representative qualification examination",
+          "source": "FINRA",
+          "sourceTitle": "FINRA Rule 1220 — Registration Categories",
+          "sourceUrl": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/1220",
+          "sourceQuote": "All other individuals registering as General Securities Representatives after October 1, 2018 shall, prior to or concurrent with such registration, pass the SIE and the General Securities Representative qualification examination."
+        },
+        {
+          "label": "",
+          "statement": "FINRA Rule 2165 — Financial Exploitation of Specified Adults",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "2165 – Financial Exploitation of Specified Adults"
+        },
+        {
+          "label": "",
+          "statement": "FINRA Rule 2210 — Communications with the Public",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "2210 – Communications with the Public"
+        },
+        {
+          "label": "",
+          "statement": "FINRA Rule 4210 — Margin Requirements",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "4210 – Margin Requirements"
+        },
+        {
+          "label": "",
+          "statement": "FINRA Rule 4512 — Customer Account Information",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "4512 – Customer Account Information"
+        },
+        {
+          "label": "",
+          "statement": "FINRA Rule 5130 (Restrictions on the Purchase and Sale of Initial Equity Public Offerings) and Rule 5131 (New Issue Allocations and Distributions) govern who may buy a new equity issue and how it is allocated",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Content Outline (October 2025)",
+          "sourceUrl": "https://www.finra.org/sites/default/files/2025-10/Series_7_Content_Outline.pdf",
+          "sourceQuote": "5130 – Restrictions on the Purchase and Sale of Initial Equity Public Offerings 5131 – New Issue Allocations and Distributions"
+        }
+      ]
+    },
+    {
+      "group": "Fees",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Series 63 $147; Series 65 $187; Series 66 $177",
+          "source": "NASAA",
+          "sourceTitle": "NASAA — Exam FAQs",
+          "sourceUrl": "https://www.nasaa.org/exams/exam-faqs/",
+          "sourceQuote": "The exam fees are: $147 for the Series 63; $187 for the Series 65; and $177 for the Series 66."
+        },
+        {
+          "label": "",
+          "statement": "Series 7: $395 within 2 business days (or no-show); $197.50 within 3–10 business days",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Reschedule or Cancel Your Appointment",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/cancellation-policy",
+          "sourceQuote": "General Securities Representative Exam (GS) $395 $197.50"
+        },
+        {
+          "label": "",
+          "statement": "No fee to cancel or reschedule at least 10 business days ahead",
+          "source": "FINRA",
+          "sourceTitle": "FINRA — Reschedule or Cancel Your Appointment",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/cancellation-policy",
+          "sourceQuote": "you must do so a minimum of 10 business days in advance to avoid any fees."
+        },
+        {
+          "label": "Exam fee",
+          "statement": "$395",
+          "source": "FINRA",
+          "sourceTitle": "Series 7 Exam Overview",
+          "sourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+          "sourceQuote": "Cost $395 Effective Date"
+        }
+      ]
+    }
+  ]
+}

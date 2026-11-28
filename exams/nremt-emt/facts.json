@@ -1,0 +1,129 @@
+{
+  "exam": {
+    "slug": "nremt-emt",
+    "name": "NREMT Emergency Medical Technician (EMT) Exam",
+    "shortName": "NREMT EMT",
+    "officialSourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+    "glance": {
+      "cost": {
+        "amount": 104,
+        "currency": "USD"
+      },
+      "passRate": 0.8,
+      "passingScore": "Pass/Fail (CAT, scaled 950/100-1500)",
+      "governingBody": "NREMT",
+      "questionCount": 120,
+      "durationMinutes": 120
+    },
+    "bankSize": 232,
+    "categories": [
+      {
+        "name": "Airway, Respiration and Ventilation",
+        "questions": 40
+      },
+      {
+        "name": "Cardiology and Resuscitation",
+        "questions": 44
+      },
+      {
+        "name": "EMS Operations",
+        "questions": 60
+      },
+      {
+        "name": "Medical, Obstetrics and Gynecology",
+        "questions": 58
+      },
+      {
+        "name": "Trauma",
+        "questions": 30
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/nremt-emt",
+      "practiceTest": "https://www.everyexamprep.com/exams/nremt-emt/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/nremt-emt/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/nremt-emt/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Scene Size-Up and Safety 15–19%; Primary Assessment 39–43%; Secondary Assessment 5–9%; Patient Treatment and Transport 20–24%; Operations 10–14%.",
+          "source": "NREMT",
+          "sourceTitle": "EMT Candidate Handbook — About the Examination",
+          "sourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+          "sourceQuote": "Scene Size-Up and Safety 15% - 19% Primary Assessment 39% - 43% Secondary Assessment 5% - 9% Patient Treatment and Transport 20% - 24% Operations 10% - 14%"
+        },
+        {
+          "label": "",
+          "statement": "Complete a state-approved EMT course that meets or exceeds the National EMS Education Standards",
+          "source": "NREMT",
+          "sourceTitle": "NREMT — EMT-Full-Education-Program",
+          "sourceUrl": "https://www.nremt.org/Document/EMT-Full-Education-Program",
+          "sourceQuote": "that meets or exceeds the National Emergency Medical Services Education Standards for the EMT"
+        },
+        {
+          "label": "",
+          "statement": "Recertify by retaking the cognitive examination or by completing continuing education",
+          "source": "NREMT",
+          "sourceTitle": "EMT Recertification Requirements and Pathways",
+          "sourceUrl": "https://www.nremt.org/EMT/Recertification",
+          "sourceQuote": "NREMTs can recertify by either taking the cognitive examination or by completing continuing education."
+        },
+        {
+          "label": "",
+          "statement": "Pearson VUE administers the exam at testing centers and via OnVUE online proctored delivery",
+          "source": "Pearson VUE",
+          "sourceTitle": "NREMT Exam Scheduling",
+          "sourceUrl": "https://www.pearsonvue.com/us/en/nremt.html",
+          "sourceQuote": "Pearson VUE administers the National Registry certification examinations at testing centers and via OnVUE online proctored delivery"
+        }
+      ]
+    },
+    {
+      "group": "Fees",
+      "facts": [
+        {
+          "label": "Exam fee",
+          "statement": "$104",
+          "source": "NREMT",
+          "sourceTitle": "NREMT — Certification-Process",
+          "sourceUrl": "https://www.nremt.org/Handbooks/EMT/Certification-Process",
+          "sourceQuote": "The EMT application fee is $104."
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "Time limit",
+          "statement": "120 minutes",
+          "source": "NREMT",
+          "sourceTitle": "NREMT EMT Cognitive Exam",
+          "sourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+          "sourceQuote": "2-hour time limit"
+        },
+        {
+          "label": "Maximum attempts",
+          "statement": "6",
+          "source": "NREMT",
+          "sourceTitle": "NREMT EMT Cognitive Exam",
+          "sourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+          "sourceQuote": "You have six chances to pass the examination."
+        },
+        {
+          "label": "Wait before a retake",
+          "statement": "15 days",
+          "source": "NREMT",
+          "sourceTitle": "NREMT EMT Cognitive Exam",
+          "sourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+          "sourceQuote": "you must wait 15 days from your last examination date before testing again."
+        }
+      ]
+    }
+  ]
+}

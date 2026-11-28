@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Notarial Acts",
+    "difficulty": 4,
+    "question": "An engineer asks a notary to acknowledge the owner's statement on a final subdivision map drawn on plastic film that will not take stamp ink. The notary's seal will not print legibly on it. What does California law allow?",
+    "options": {
+      "A": "Complete the acknowledgment without the seal, typing or printing the notary's name, the county of the notary's principal place of business, and the commission expiration date next to the signature",
+      "B": "Complete the acknowledgment on a separate paper certificate bearing the seal and staple it to the map, because Government Code 8207 requires the seal on every official act without any exception",
+      "C": "Use an embosser instead of the ink stamp, since Government Code 8207 requires an embossed impression whenever the ink seal cannot be photographically reproduced on the document itself",
+      "D": "Decline the notarization and refer the engineer to the county surveyor, because subdivision map certificates may be acknowledged only by the county clerk or the county recorder"
+    },
+    "answer": "A",
+    "explanation": "Government Code 66436(c), reproduced in the Handbook's Notary Public Seal section, deems a notary acknowledgment on a final subdivision map complete for recording without the official seal, so long as the notary's name, the county of the notary's principal place of business, and the commission expiration date are typed or printed below or immediately adjacent to the notary's signature. The Handbook explains that this limited exception exists because maps are drawn on material that will not accept standard stamp ink. Government Code 8207 otherwise requires the seal on all official acts, but 66436(c) is the statutory exception, so a stapled sealed certificate is not the prescribed method. An embosser is permitted only in addition to the photographically reproducible stamp, and nothing reserves map acknowledgments to county officials."
+  },
+  {
+    "n": 2,
+    "domain": "Qualifications, Commission and Fees",
+    "difficulty": 3,
+    "question": "A California notary applicant must satisfy education and screening requirements. Which combination applies for a first commission?",
+    "options": {
+      "A": "An approved three-hour education course and fingerprints, with the examination waived for first-time applicants",
+      "B": "Neither a course nor an examination, only the $15,000 bond and an oath filed with the county clerk within 30 days",
+      "C": "An approved six-hour education course, a written examination, and a background check with fingerprints",
+      "D": "A written examination only, with the six-hour course required solely of applicants seeking reappointment"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8201(a) requires an applicant to be a California resident at least 18 years old, to complete a six-hour course of study approved by the Secretary of State, and to pass the written examination; 8201.1 requires fingerprints for a Department of Justice and FBI background check. Option D is wrong because the six-hour course is required before any first appointment, and only a current commission holder applying before expiration may substitute the three-hour refresher under 8201(b)(2). Option A is wrong because the three-hour course is for reappointment only and the examination is never waived. Option B is wrong because the $15,000 bond under 8212 and the oath filed within 30 days under 8213 come after appointment; they do not replace education, examination or the background check."
+  },
+  {
+    "n": 3,
+    "domain": "Identification of Signers",
+    "difficulty": 2,
+    "question": "A customer wants a jurat on an affidavit and says, 'You don't need my ID for a jurat; I'm swearing to the contents, not proving who I am.' Is he correct about California law?",
+    "options": {
+      "A": "Yes; a jurat certifies only the oath and the signing in the notary's presence, and Government Code 8202 leaves identification of the affiant to the notary's professional discretion",
+      "B": "No; Government Code 8202(a) requires the notary to determine from satisfactory evidence under Civil Code 1185 that the affiant is the person executing the document",
+      "C": "Yes, but only if the affidavit will be filed in a California court, where the clerk verifies the affiant's identity before accepting the filing for the record",
+      "D": "No, but the standard is lower: a jurat may rest on any government-issued photo card, while an acknowledgment requires a document listed in Civil Code 1185"
+    },
+    "answer": "B",
+    "explanation": "Government Code 8202(a) states that when executing a jurat, a notary 'shall administer an oath or affirmation to the affiant and shall determine, from satisfactory evidence as described in Section 1185 of the Civil Code, that the affiant is the person executing the document,' and the jurat form in 8202(d) recites that the affiant 'proved to me on the basis of satisfactory evidence to be the person(s) who appeared before me.' The Handbook lists certifying the signer's identity among the four things a jurat certifies. Identification is therefore mandatory, uses the same Civil Code 1185 standard as an acknowledgment, and does not depend on where the affidavit will be filed."
+  },
+  {
+    "n": 4,
+    "domain": "Notary Journal and Seal",
+    "difficulty": 2,
+    "question": "A notary is completing a journal entry after performing an acknowledgment. Which piece of information belongs in that entry?",
+    "options": {
+      "A": "The residence address of each signer, so the entry can be matched to the certificate",
+      "B": "The name of the person or agency that will receive the document",
+      "C": "The signer's occupation and employer, as evidence of identity",
+      "D": "The signature of each person whose signature is being notarized"
+    },
+    "answer": "D",
+    "explanation": "Government Code 8206(a)(2) lists what a journal entry must contain: the date, time and type of each official act; the character of the instrument; the signature of each person whose signature is notarized; a statement that satisfactory evidence of identity was shown, with the document type, issuing agency, serial number and issue or expiration date, or the credible witness details; the fee charged; and, for deeds, deeds of trust, other real-property documents and powers of attorney, the signer's right thumbprint. A signer's address (A), the document's recipient (B) and the signer's occupation (C) are not required entries, and the address is a common misconception because the certificate's venue names a county, not the signer's home."
+  },
+  {
+    "n": 5,
+    "domain": "Prohibited Acts and Impartiality",
+    "difficulty": 2,
+    "question": "During a signing, the notary observes that the signer keeps looking anxiously at a companion who answers every question for her and appears to pressure her to sign. What must the notary do?",
+    "options": {
+      "A": "Proceed, but record the companion's conduct in the journal entry",
+      "B": "Complete the act promptly, since willingness is not a notary's concern",
+      "C": "Refuse the notarization because the signer appears to be coerced",
+      "D": "Have the companion sign the journal as a credible witness and proceed"
+    },
+    "answer": "C",
+    "explanation": "A notary who has reason to believe a signer is being coerced must refuse; the Handbook treats willingness as a precondition of the act, Government Code 8225 makes coercing a notary into an improper act a misdemeanor, and a certificate stating that an unwilling signer acknowledged the document would be a false certificate under Civil Code 1189(a)(4). Option B is wrong because speed does not cure coercion, and the notary, not the companion, must be satisfied that the signer acts freely. Option D is wrong because a credible witness under Civil Code 1185(b)(1) establishes identity only, must have no interest in the document, and cannot substitute for the signer's own free will. Option A is wrong because a journal note documents the problem without removing it; the act itself may not be performed."
+  },
+  {
+    "n": 6,
+    "domain": "State Law",
+    "difficulty": 3,
+    "question": "A notary knowingly and willfully, intending to defraud, acknowledges a forged signature on a deed of trust against a duplex the borrower does not own. Under Government Code 8214.2, how is the notary's conduct classified?",
+    "options": {
+      "A": "A felony, because the act related to a deed of trust on a single-family residence of not more than four units, with knowledge that it was forged or contained false statements",
+      "B": "A misdemeanor under Government Code 6203 only, because criminal liability for delivering a false certificate does not depend on the type of property the instrument affects",
+      "C": "An infraction punishable by a fine of up to $500, the same classification the Government Code assigns to a willful failure to report a change of address within 30 days",
+      "D": "A civil matter only, remedied by a civil penalty of up to $1,500 under Government Code 8214.15 and a claim against the notary's $15,000 bond"
+    },
+    "answer": "A",
+    "explanation": "Government Code 8214.2(a) provides that a notary 'who knowingly and willfully with intent to defraud performs any notarial act in relation to a deed of trust on real property consisting of a single-family residence containing not more than four dwelling units, with knowledge that the deed of trust contains any false statements or is forged, in whole or in part, is guilty of a felony,' and subdivision (b) states that this penalty is not an exclusive remedy. A duplex is within the four-unit limit. Government Code 6203 separately makes delivery of a knowingly false certificate a misdemeanor, but 8214.2 elevates this deed-of-trust conduct to a felony. The $500 infraction is the penalty for failing to report an address or name change under 8213.5 and 8213.6, and the civil penalty and bond claim are additional remedies, not the only ones."
+  },
+  {
+    "n": 7,
+    "domain": "Notarial Acts",
+    "difficulty": 4,
+    "question": "Sue signed a friend's consulting agreement as a subscribing witness and now appears before a notary to prove the friend's signature. Sue offers her own California driver's license. How must the notary establish Sue's identity as the subscribing witness?",
+    "options": {
+      "A": "By relying on Sue's own driver's license, since Civil Code 1185(b)(3) makes a current DMV license satisfactory evidence for any person who appears before the notary in any capacity",
+      "B": "By the oaths of two credible witnesses who are not known to the notary but who each present identification documents and swear under penalty of perjury that Sue is the subscribing witness",
+      "C": "By the notary's personal knowledge of Sue, if the notary has known her for at least one year, with the length of the acquaintance recorded in the journal entry",
+      "D": "By the oath of a credible witness who is personally known to the notary, who personally knows Sue, and who presents an identification document meeting Civil Code 1185(b)(3) or (4)"
+    },
+    "answer": "D",
+    "explanation": "Civil Code 1196 and the Handbook's proof of execution section require the identity of a subscribing witness to be established by the oath of a credible witness who is personally known to the notary, who personally knows the subscribing witness, and who presents an identification document satisfying Civil Code 1185(b)(3) or (4); the proof certificate in Civil Code 1195(e) recites exactly that. Sue's own license is not the method the statute prescribes for a subscribing witness, even though it would identify her as a signer in an ordinary acknowledgment. Two credible witnesses unknown to the notary is the alternative for identifying a signer under 1185(b)(2), not a subscribing witness. Personal knowledge alone is not a basis for identification in California."
+  },
+  {
+    "n": 8,
+    "domain": "Qualifications, Commission and Fees",
+    "difficulty": 3,
+    "question": "A court reporter asks a notary to handle a deposition: administer the oath to the witness, attend the deposition, and complete the certificate. What is the maximum total the notary may charge under Government Code 8211(c)?",
+    "options": {
+      "A": "$30, a flat fee that covers the oath, attendance, and certificate, since Government Code 8211(c) charges all services connected with a deposition as a single notarial act",
+      "B": "$44: $30 for all services in connection with taking the deposition, plus $7 for administering the oath to the witness and $7 for the certificate to the deposition",
+      "C": "$45: $15 for the oath as a jurat, $15 for the certificate as an acknowledgment, and $15 for attendance, each charged at the standard per-act rate",
+      "D": "$60: $30 for the deposition, $15 for the oath, and $15 for the certificate, each at the fee prescribed for that type of notarial act"
+    },
+    "answer": "B",
+    "explanation": "Government Code 8211(c) allows 'for all services rendered in connection with the taking of any deposition, the sum of thirty dollars ($30), and in addition thereto, the sum of seven dollars ($7) for administering the oath to the witness and the sum of seven dollars ($7) for the certificate to the deposition,' a maximum of $44 in total. The Handbook's fee table lists the same three amounts. The deposition oath and certificate have their own $7 fees and are not charged at the $15 rate that applies to an ordinary jurat under 8211(b) or an acknowledgment under 8211(a). Code of Civil Procedure 2093(b), reproduced in the Handbook, notes that certified shorthand reporters may also collect these deposition fees."
+  },
+  {
+    "n": 9,
+    "domain": "Identification of Signers",
+    "difficulty": 3,
+    "question": "A man released from state prison last month presents his California Department of Corrections and Rehabilitation inmate identification card, issued last year, as his only identification. May the notary rely on it?",
+    "options": {
+      "A": "No; a CDCR inmate card is acceptable only while the inmate is in custody in prison, and a sheriff's inmate identification only while the person is held in a local detention facility",
+      "B": "Yes; the card was issued within five years by a California state agency, which is all that Civil Code 1185(b)(3) requires of the documents on its list, whatever the holder's custody status",
+      "C": "Yes, provided the card bears a photograph, description, signature, and identifying number, which brings it within the Civil Code 1185(b)(4) group of documents",
+      "D": "No, because inmate identification of any kind was removed from Civil Code 1185 and may now be used only by notaries employed by a correctional facility"
+    },
+    "answer": "A",
+    "explanation": "Civil Code 1185(b)(3)(C) accepts 'an inmate identification card issued by the Department of Corrections and Rehabilitation, if the inmate is in custody in prison,' and (b)(3)(D) accepts 'any form of inmate identification issued by a sheriff's department, if the inmate is in custody in a local detention facility.' The custody condition is part of the statute, so a released person cannot use the CDCR card even though it was issued within five years. The physical-feature test in the third option belongs to the (b)(4) group and does not rescue a document whose statutory condition is unmet. Inmate identification remains in the statute and is not limited to notaries who work in correctional facilities."
+  },
+  {
+    "n": 10,
+    "domain": "Notary Journal and Seal",
+    "difficulty": 3,
+    "question": "A police detective investigating a forged deed presents proper credentials and, with probable cause, seizes a notary's journal. What must the notary do after the seizure?",
+    "options": {
+      "A": "Nothing until the journal is returned; the seizing agency alone is responsible for notifying the Secretary of State by facsimile within 24 hours of the seizure",
+      "B": "Refuse to release the journal without a subpoena duces tecum, because Government Code 8206(e) makes a court order the only lawful basis for surrendering it",
+      "C": "Continue making entries on loose pages until the journal is returned, then transfer them into the returned journal in date order",
+      "D": "Obtain a receipt, notify the Secretary of State within 10 days by certified mail or receipted delivery, enclosing the receipt, and start a new sequential journal"
+    },
+    "answer": "D",
+    "explanation": "Government Code 8206(d) permits surrender of the journal to a peace officer investigating a criminal offense who has reasonable suspicion, and seizure on probable cause. After a seizure the notary 'shall obtain a receipt for the journal, and shall notify the Secretary of State by certified mail [or] any other means of physical delivery that provides a receipt within 10 days that the journal was relinquished to a peace officer,' including the period of the journal entries, the commission number, the expiration date, and a photocopy of the receipt; the notary must then obtain a new sequential journal and make no new entries in the seized journal if it is returned. The agency's 24-hour facsimile notice is a separate duty of the officer and does not replace the notary's own. A subpoena or court order under 8206(e) is one route to the journal but not the only one, and loose-page entries would violate the one-sequential-journal rule."
+  },
+  {
+    "n": 11,
+    "domain": "Prohibited Acts and Impartiality",
+    "difficulty": 4,
+    "question": "A notary stands to earn a commission from a real-estate agency if a particular sale closes, and is then asked to notarize the buyer's signature on the closing documents for that same sale. The best reason this creates a prohibited situation is that:",
+    "options": {
+      "A": "Explaining the closing documents to the buyer would be the unauthorized practice of law",
+      "B": "Government Code 8224 bars a notary from ever receiving a commission from an agency",
+      "C": "The notary has a direct financial interest in the transaction being notarized",
+      "D": "A notary employed by a real-estate agency may never notarize that agency's closing documents"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8224 prohibits a notary with a direct financial or beneficial interest from performing any notarial act in the transaction, and a commission payable only if the notarized sale closes is exactly that interest. Option B is wrong because 8224 does not ban commissions as such; it disqualifies a notary who is a principal to or otherwise benefits directly from the transaction. Option D is wrong because 8224 expressly provides that acting as an agent or employee of an interested party is not itself a direct interest, so mere employment by the agency would not disqualify the notary. Option A is wrong because explaining the documents would be a separate practice-of-law problem under Business and Professions Code 6125 and Government Code 8214.1(g), not the reason this notarization is prohibited."
+  },
+  {
+    "n": 12,
+    "domain": "State Law",
+    "difficulty": 2,
+    "question": "Which set of details is a notary expected to record in the notary journal for each act?",
+    "options": {
+      "A": "Only the signer's name and residence address, the fee charged, and the notary's commission number, with no record of the identification used",
+      "B": "The date and time, type of act, type of document, signature of each signer, identification method with document details, and the fee charged",
+      "C": "The signer's Social Security number, employer, and date of birth, together with a photocopy of the identification document presented",
+      "D": "The notary's commission number and the signer's signature only, with the fee and identification details kept in a separate receipt book"
+    },
+    "answer": "B",
+    "explanation": "Government Code 8206(a)(2) requires the journal to record the date, time and type of act, the character of the instrument, the signature of each signer, a statement of satisfactory evidence with the identification document's type, issuing agency, number and issue or expiration date or the credible witness's signature, the fee charged, and a right thumbprint for real property documents and powers of attorney. A is wrong because the residence address is not required and the identification details are mandatory. C is wrong because 8206 never asks for a Social Security number, employer or date of birth, and requires the identification details to be written, not photocopied. D is wrong because the fee and identification details belong in the journal itself, not in a separate receipt book."
+  },
+  {
+    "n": 13,
+    "domain": "Notarial Acts",
+    "difficulty": 2,
+    "question": "A signer appears before a notary and states, \"I confirm this signature is mine and I made it of my own free will.\" The document was already signed at home earlier that day, and the signer takes no oath. Which notarial act is being performed?",
+    "options": {
+      "A": "A jurat",
+      "B": "An acknowledgment",
+      "C": "A sworn affidavit",
+      "D": "An oath of office"
+    },
+    "answer": "B",
+    "explanation": "In an acknowledgment the signer declares the signature is genuine and made willingly; the signer need not sign in the notary's presence and takes no oath. A jurat, by contrast, requires signing in the notary's presence plus an oath or affirmation. The absence of an oath and the fact the document was signed earlier point to an acknowledgment."
+  },
+  {
+    "n": 14,
+    "domain": "Qualifications, Commission and Fees",
+    "difficulty": 2,
+    "question": "A notary applying for reappointment without any break in commission says, 'I was fingerprinted four years ago for my current commission, so I can skip Live Scan this time.' Is she right?",
+    "options": {
+      "A": "Yes; fingerprints are taken once and the Department of Justice's subsequent arrest notification service covers every later application for reappointment",
+      "B": "Yes, provided she submits a signed statement that she has no new arrests or convictions since her prior fingerprints were processed by the Department of Justice",
+      "C": "No; every applicant, whether or not previously commissioned, must submit fingerprints through Live Scan to the Department of Justice and FBI for a background check",
+      "D": "No, but she may substitute ink fingerprint cards mailed to the Secretary of State, since Live Scan is required only for first-time applicants"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8201.1 requires the Secretary of State to have applicants fingerprinted so that the Department of Justice and the Federal Bureau of Investigation can report state and federal convictions and arrests before an appointment is granted. The Handbook's Q&A answers this exact question: all notary public applicants, whether or not they have held a previous commission, must submit fingerprints to the Department of Justice for a background check, and the Department forwards the images to the FBI. The Secretary of State's fingerprint checklist page requires submission electronically through the DOJ's Live Scan program, within one year of the exam date. Subsequent arrest notification under 8201.1(e) supplements, but does not replace, fingerprinting for each application, and a self-certification is not accepted."
+  },
+  {
+    "n": 15,
+    "domain": "Identification of Signers",
+    "difficulty": 3,
+    "question": "An active-duty soldier's only ID is his unexpired military card. It shows his face, his signature, and a Department of Defense ID number, but nothing about height, weight, or eye color. What should the notary do?",
+    "options": {
+      "A": "Decline to rely on it; a military identification card must contain a photograph, description, signature, and identifying number, so the notary asks for another listed document or credible witnesses",
+      "B": "Accept it, because Civil Code 1185(b)(4)(D) lists identification cards issued by any branch of the Armed Forces, and cards issued by the federal government are exempt from the physical description element",
+      "C": "Accept it, because a card issued by the federal government falls in the Civil Code 1185(b)(3) group, which requires only that the document be current or issued within five years",
+      "D": "Decline to rely on it, because California removed military identification cards from Civil Code 1185 when the Department of Defense stopped printing signatures on them"
+    },
+    "answer": "A",
+    "explanation": "Civil Code 1185(b)(4)(D) lists an identification card issued by any branch of the Armed Forces of the United States, but every (b)(4) document must contain a photograph and description of the person, be signed by the person, and bear a serial or other identifying number. The Handbook specifically cautions that current military identification cards might not contain all the required information. A card with no physical description does not meet the statute, so the notary must ask for another acceptable document or use credible witnesses under 1185(b)(1) or (2). Military cards are in the (b)(4) group, not the (b)(3) group, and they have not been removed from the statute."
+  },
+  {
+    "n": 16,
+    "domain": "Notary Journal and Seal",
+    "difficulty": 4,
+    "question": "A California notary's journal is requested by a member of the public who wants to inspect a specific entry. What is the notary's obligation?",
+    "options": {
+      "A": "Refuse all requests from the public, since Government Code 8206 makes the journal confidential except to a peace officer",
+      "B": "Allow the requester to inspect and photograph the entire journal in the notary's presence, at no more than $0.30 per page",
+      "C": "Surrender the journal to the requester for up to 15 business days, obtaining a receipt as required by Government Code 8206",
+      "D": "Provide a photostatic copy of the line item to a person who requests it in writing with the required identifying details"
+    },
+    "answer": "D",
+    "explanation": "Government Code 8206(c) requires the notary, on a written request stating the names of the parties, the type of document and the month and year of notarization, to supply a photostatic copy of the line item for that transaction at no more than $0.30 per page, and 8206.5 requires a response within 15 business days. Option A is wrong because the journal is not confidential to that extent; the public copy right exists alongside the peace officer and subpoena provisions of 8206(d) and (e). Option B is wrong because access is limited to a copy of the single requested line item; the requester may not inspect or photograph other entries. Option C is wrong because 8206(d) makes the journal the notary's exclusive property, surrendered only to the county clerk under 8209 or to a peace officer, never to a member of the public."
+  },
+  {
+    "n": 17,
+    "domain": "Prohibited Acts and Impartiality",
+    "difficulty": 3,
+    "question": "A notary employed by an escrow company is asked to notarize the buyer's deed of trust in an escrow her company is handling; the company earns its escrow fee when the transaction closes. Does the notary have a prohibited financial interest?",
+    "options": {
+      "A": "Yes; the escrow fee gives the notary's employer a financial stake in the closing, and under Government Code 8224 an employee is deemed to share every interest of the employer in the transaction",
+      "B": "Yes, unless the notary waives her salary for the day of the signing so that no compensation can be traced to the transaction being notarized",
+      "C": "No; Government Code 8224 provides that a notary acting as an agent, employee, insurer, attorney, escrow, or lender for an interested person has no direct financial or beneficial interest",
+      "D": "No, but only because a deed of trust names the lender as beneficiary, and the notary's employer is an escrow company rather than the lender named in the instrument"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8224 bars a notary who has a direct financial or beneficial interest in a transaction from performing any notarial act in connection with it, and defines that interest as being named individually as a principal to a financial transaction or as grantor, grantee, mortgagor, mortgagee, trustor, trustee, beneficiary, vendor, vendee, lessor, or lessee in a real property transaction. The section then states that a notary 'has no direct financial or beneficial interest in a transaction where the notary public acts in the capacity of an agent, employee, insurer, attorney, escrow, or lender for a person having a direct financial or beneficial interest.' The Handbook's Conflict of Interest section repeats this exception. The employer's fee is not imputed to the employee, no salary waiver is needed, and the exception does not depend on who is named as beneficiary."
+  },
+  {
+    "n": 18,
+    "domain": "State Law",
+    "difficulty": 2,
+    "question": "During a signing, the signer seems confused about the document and a companion is pressuring them to sign quickly. What must the notary do?",
+    "options": {
+      "A": "Complete the act but note the concern in the journal",
+      "B": "Complete the act only if the signer produces two forms of ID",
+      "C": "Complete the act because the companion consents on the signer's behalf",
+      "D": "Refuse to perform the notarization"
+    },
+    "answer": "D",
+    "explanation": "A notary must refuse to perform a notarization if the signer appears to be coerced or does not understand the transaction; both conditions are present here."
+  },
+  {
+    "n": 19,
+    "domain": "Notarial Acts",
+    "difficulty": 3,
+    "question": "The day after notarizing a grant deed, a notary reviews the journal and realizes the acknowledgment certificate shows the wrong month. What is the proper way to fix the certificate?",
+    "options": {
+      "A": "Have the signer reappear and perform a new notarization with a new certificate bearing the new date and a new journal entry, because no law allows a completed act to be corrected",
+      "B": "Draw a single line through the wrong month on the certificate, write the correct month, then initial and date the change so the original entry remains legible for the recorder",
+      "C": "Prepare a corrected certificate, sign and seal it, mail it to the signer to attach in place of the original, and note the replacement in the margin of the original journal entry",
+      "D": "Leave the certificate alone and file a written correction with the county recorder, who is authorized to amend clerical errors in a notarial certificate on request of the notary"
+    },
+    "answer": "A",
+    "explanation": "The Handbook's Correcting a Notarial Act section is explicit: there are no provisions in the law that allow for the correction of a completed notarial act. If an error is discovered after the act is complete, the notary should notarize the signature again, and all requirements for a notarization apply to the new act, including the signer's personal appearance, identification by satisfactory evidence, a new certificate showing the date of the new act, and a new journal entry. Lining through and initialing is not a method the law provides for a certificate executed under penalty of perjury under Civil Code 1189. Mailing a replacement certificate produces a certificate for an appearance that did not occur on that date, and county recorders have no authority to amend a notary's certificate."
+  },
+  {
+    "n": 20,
+    "domain": "Qualifications, Commission and Fees",
+    "difficulty": 2,
+    "question": "An Arizona resident who commutes daily to a job in Blythe, California, wants a California notary commission so she can notarize for her employer. She is 25 and has no convictions. Does she qualify under Government Code 8201?",
+    "options": {
+      "A": "Yes, because working in California satisfies the residency element of Government Code 8201 as long as the oath and bond are filed in the county where she works rather than where she lives",
+      "B": "No; an applicant must be a legal resident of California at the time of appointment, in addition to being at least 18, completing the approved course, and passing the examination",
+      "C": "Yes, if her employer files a certificate under Government Code 8202.5 stating that the commission is made for the purposes of the employer's business",
+      "D": "No, because a notary must have lived in California for at least five years before applying, and the residency period is verified through the fingerprint background check"
+    },
+    "answer": "B",
+    "explanation": "Government Code 8201(a) requires every person appointed as a notary to (1) be a legal resident of California at the time of appointment, except as provided in Section 8203.1 for military and naval reservations, (2) be at least 18 years of age, (3) have completed a six-hour course of study approved by the Secretary of State, and (4) have passed the written examination; Government Code 8201.1 adds fingerprinting and a background check. Employment in California is not legal residency, and the oath-and-bond filing county under 8213 concerns where the notary's principal place of business is, not eligibility. An 8202.5 certificate applies to state, city, county, and school district employees, not private employers. No five-year residency period exists in the statute."
+  },
+  {
+    "n": 21,
+    "domain": "Identification of Signers",
+    "difficulty": 3,
+    "question": "A Mexican citizen presents a current Mexican passport bearing his photograph, physical description, signature, and passport number. It has no U.S. immigration stamp. Is it satisfactory evidence for a California acknowledgment?",
+    "options": {
+      "A": "Yes; under Civil Code 1185(b)(4)(A) a valid passport from the signer's country of citizenship is acceptable if it carries a photograph, description, signature, and identifying number",
+      "B": "No; a foreign passport is acceptable only if it has been stamped by U.S. Citizenship and Immigration Services to show lawful entry, as the statute required before it was amended",
+      "C": "No; a foreign passport may be accepted only together with a consular identification card issued by the same country, so that the two documents corroborate each other's identifying number",
+      "D": "Yes, but only for an acknowledgment; a jurat requires a document from the Civil Code 1185(b)(3) list, such as a DMV license or a passport issued by the United States"
+    },
+    "answer": "A",
+    "explanation": "Civil Code 1185(b)(4)(A), as amended effective January 1, 2017, lists 'a valid consular identification document issued by a consulate from the applicant's country of citizenship, or a valid passport from the applicant's country of citizenship.' Like every (b)(4) document it must be current or issued within five years and must contain a photograph and description of the person, be signed by the person, and bear a serial or other identifying number, all of which this passport has. The earlier requirement of a U.S. immigration stamp was removed from the statute, so the second option describes a repealed rule. No corroborating consular card is required, and Government Code 8202(a) applies the same Civil Code 1185 standard to jurats."
+  },
+  {
+    "n": 22,
+    "domain": "Notary Journal and Seal",
+    "difficulty": 3,
+    "question": "A commissioned notary dies. Her adult son, who is the executor of her estate, finds her seal and journals in a locked drawer and asks what the law requires him to do with them.",
+    "options": {
+      "A": "Keep the journals with the estate's records for ten years and return the seal to the vendor that manufactured it so its sequential identification number can be canceled",
+      "B": "Deliver the seal and journals to the Secretary of State in Sacramento, which retains a deceased notary's records permanently and archives the seal impression",
+      "C": "Destroy both the seal and the journals, because the records of a deceased notary contain confidential identification information that must not be disclosed",
+      "D": "Promptly notify the Secretary of State of the death, deliver the journals and records to the clerk of the county where her oath is on file, and destroy or deface the seal"
+    },
+    "answer": "D",
+    "explanation": "Government Code 8209(b) provides that on the death of a notary, the personal representative 'shall promptly notify the Secretary of State of the death of the notary public and shall deliver all notarial records and papers of the deceased to the clerk of the county in which the notary public's official oath of office is on file.' Government Code 8207 provides that the notary 'or his or her representative, shall destroy or deface the seal upon termination, resignation, or revocation of the notary's commission,' and the Handbook explains that destruction protects against fraudulent use. Records go to the county clerk, not the Secretary of State; the Handbook notes that journals sent to the Secretary of State are returned to the sender. Journals are never destroyed by the family; under 8209(c) only the county clerk may destroy them, on court order, after ten years without any request."
+  },
+  {
+    "n": 23,
+    "domain": "Prohibited Acts and Impartiality",
+    "difficulty": 3,
+    "question": "A loan officer tells a notary, 'Backdate this acknowledgment to last Friday or we lose the rate lock, and you know it's just a formality.' The notary refuses. What is the loan officer's legal exposure under the notary law?",
+    "options": {
+      "A": "None; only the notary can violate the notary law, and a request that is refused causes no harm to any party to the loan",
+      "B": "A misdemeanor under Government Code 8225 for soliciting, coercing, or influencing a notary to perform an improper notarial act, knowing it to be improper",
+      "C": "A civil penalty of up to $1,500 under Government Code 8214.15, which applies to any person who induces or attempts to induce a false certificate",
+      "D": "A felony under Government Code 8214.2, because the request concerned a loan document and was made with the intent to defraud the lender out of its rate lock"
+    },
+    "answer": "B",
+    "explanation": "Government Code 8225(a) provides that any person who 'solicits, coerces, or in any manner influences a notary public to perform an improper notarial act knowing that act to be an improper notarial act' is guilty of a misdemeanor, and 8225(b) allows prosecution within four years after discovery or completion of the offense, whichever is later. Backdating a certificate is an improper act, so the request itself is the offense whether or not the notary complies. Civil penalties under Government Code 8214.15 are imposed on notaries for grounds listed in 8214.1, not on third parties. Government Code 8214.2 is the felony for a notary who knowingly notarizes a false or forged deed of trust on a single-family residence; it does not reach the loan officer's request."
+  },
+  {
+    "n": 24,
+    "domain": "State Law",
+    "difficulty": 3,
+    "question": "What are the fees a California notary may charge for notarial acts?",
+    "options": {
+      "A": "A percentage of the transaction's value, not to exceed 1 percent per document",
+      "B": "No fee for any act, since Government Code 8211 lists only maximum fees for depositions",
+      "C": "Amounts capped by statute per signature, and charging more is a violation",
+      "D": "Whatever the notary and the signer agree upon in writing before the act"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8211 sets maximum fees: $15 for each signature acknowledged or proved, $15 for a jurat including the oath, $30 for deposition services plus $7 for the oath and $7 for the certificate, and $15 for certifying a copy of a power of attorney, with no fee for voting materials or a veteran's benefit claim; 8214.1(h) makes charging more a ground for revocation, with a civil penalty of up to $750 under 8214.15(b). Option D is wrong because an agreement with the signer cannot raise the fee above the statutory maximum. Option A is wrong because California fees are flat amounts per act or signature, never a percentage of the transaction. Option B is wrong because a notary may charge up to the maximum for every listed act, and 8211 covers acknowledgments, jurats and certified copies, not only depositions."
+  },
+  {
+    "n": 25,
+    "domain": "Notarial Acts",
+    "difficulty": 4,
+    "question": "A title officer brings a printed copy of a deed that was signed and notarized electronically and asks the notary to 'certify this copy' so it can be recorded. Under Government Code 27201.1, what is the notary's role?",
+    "options": {
+      "A": "The notary compares the printout to the electronic file on the title officer's laptop and completes a certified-copy certificate modeled on the one used for copies of powers of attorney under Probate Code 4307",
+      "B": "A disinterested custodian signs a certification under penalty of perjury that the printout accurately reproduces the electronic record, and the notary completes a jurat on that certification",
+      "C": "The notary re-acknowledges the printout by having the grantor appear again, since a tangible copy of an electronic record cannot be recorded without a fresh acknowledgment on paper",
+      "D": "The notary refuses, because California recorders accept only original wet-ink instruments and the electronic notarization must be repeated on paper before the deed can be recorded"
+    },
+    "answer": "B",
+    "explanation": "Government Code 27201.1, summarized in the Handbook's Tangible Copy Certification section, lets a disinterested custodian of an electronic record certify that a tangible copy is a complete and accurate reproduction of that record. The custodian signs the certification under penalty of perjury, and it must be subscribed and sworn to or affirmed before a notary and accompanied by a jurat completed under Government Code 8202. The notary does not compare or certify the copy personally; the copy-certification authority in Probate Code 4307 is limited to powers of attorney. No re-acknowledgment by the grantor is required, and recorders must accept a tangible copy bearing the required certification. A custodian who is the grantee, beneficiary, or otherwise directly benefits from the record cannot serve."
+  },
+  {
+    "n": 26,
+    "domain": "Qualifications, Commission and Fees",
+    "difficulty": 3,
+    "question": "A California notary posts a bond. Whom does the bond protect?",
+    "options": {
+      "A": "The notary, by covering the notary's own losses and legal fees up to the $15,000 bond amount in any lawsuit",
+      "B": "The county clerk's office, which holds the bond as security for the filing fees and recording costs of the oath",
+      "C": "The notary's employer exclusively, since Government Code 8202.7 lets the employer pay the bond premium",
+      "D": "Members of the public harmed by the notary's misconduct, with the notary remaining liable to reimburse the surety"
+    },
+    "answer": "D",
+    "explanation": "Government Code 8212 requires a $15,000 bond from an admitted surety, and 8214 makes the notary and the sureties liable in a civil action to persons injured by official misconduct or neglect. The Handbook states the bond is not insurance for the notary but a limited fund for claims against the notary, who remains personally liable and may be required to reimburse the surety. Option A is wrong because the bond never pays the notary's own losses or attorney's fees. Option B is wrong because the county clerk merely files the bond and transmits it to the recorder under 8213; it holds no security interest. Option C is wrong because an employer that pays the premium under 8202.7 gains no protection from the bond, which runs to the injured public."
+  },
+  {
+    "n": 27,
+    "domain": "Identification of Signers",
+    "difficulty": 3,
+    "question": "A buyer and seller come to a notary to have the seller's signature on a purchase agreement acknowledged. The seller has no identification, and the buyer, whom the notary knows and who has a driver's license, offers to act as credible witness. May the buyer serve?",
+    "options": {
+      "A": "No; a credible witness must have no financial interest in the document and must not be named in it, and the buyer is both named in the agreement and financially interested",
+      "B": "Yes; the buyer is personally known to the notary and presents an acceptable document, which are the only two qualifications Civil Code 1185(b)(1) imposes on a single credible witness",
+      "C": "Yes, if the buyer's spouse serves as a second credible witness, since two witnesses under Civil Code 1185(b)(2) need not be disinterested in the transaction",
+      "D": "No, because a credible witness may never be a party to the same transaction unless the witness also provides a right thumbprint in the notary's journal"
+    },
+    "answer": "A",
+    "explanation": "Civil Code 1185(b)(1)(A)(v) requires the credible witness to swear that 'the witness does not have a financial interest in the document being acknowledged and is not named in the document.' The buyer is named in the purchase agreement and stands to gain from it, so the buyer cannot truthfully take the oath regardless of being known to the notary and having identification. The five sworn statements, not just personal knowledge and a document, are the statute's qualifications. Under 1185(b)(2), two credible witnesses must swear to the same statements as a single witness, so the buyer's spouse cannot cure the buyer's interest. A thumbprint is a journal requirement for certain documents under Government Code 8206(a)(2)(G), not a device that qualifies an interested witness."
+  },
+  {
+    "n": 28,
+    "domain": "Notary Journal and Seal",
+    "difficulty": 3,
+    "question": "Which category of instrument triggers California's additional journal requirement beyond the standard entry, and what is that requirement?",
+    "options": {
+      "A": "Instruments to be filed with a court, such as affidavits, require the signer to sign the journal twice and pay a $30 fee",
+      "B": "Powers of attorney alone require a thumbprint, while deeds and deeds of trust are exempt because the recorder verifies them",
+      "C": "Instruments affecting real property, such as deeds and deeds of trust, require the signer's right thumbprint in the journal",
+      "D": "Instruments with a stated value above $15,000 require a photocopy of the signer's identification stapled into the journal"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8206(a)(2)(G) requires the party signing a deed, quitclaim deed, deed of trust or other document affecting real property, or a power of attorney, to place a right thumbprint in the journal, using another finger if the right thumb is unavailable and noting any physical inability; 8214.23 sets a civil penalty of up to $2,500 for failing to obtain it. Option D is wrong because California has no dollar threshold and never requires a photocopy of identification in the journal; 8206(a)(2)(D) requires the document details to be written. Option A is wrong because court documents carry no special journal requirement and the jurat fee under 8211 is $15, not $30. Option B is wrong because deeds and deeds of trust are the core of the thumbprint rule; the only exemptions are a trustee's deed resulting from foreclosure and a deed of reconveyance."
+  },
+  {
+    "n": 29,
+    "domain": "Prohibited Acts and Impartiality",
+    "difficulty": 2,
+    "question": "A notary is asked to notarize a promissory note under which the notary is named as the lender who will receive the loan repayments. What is the notary's correct course of action?",
+    "options": {
+      "A": "Decline, because the notary has a direct financial interest in the transaction",
+      "B": "Proceed only if a second notary co-signs the certificate",
+      "C": "Proceed after reducing the notary fee to zero",
+      "D": "Proceed, because the notary can vouch personally for the transaction's fairness"
+    },
+    "answer": "A",
+    "explanation": "A notary must not notarize a document in which the notary has a direct financial or beneficial interest. Being the lender who receives repayment is exactly such an interest, so the notary must decline regardless of any claimed fairness or fee waiver."
+  },
+  {
+    "n": 30,
+    "domain": "State Law",
+    "difficulty": 2,
+    "question": "Which combination of elements is typically found on a notary's official seal?",
+    "options": {
+      "A": "The county of the notary's residence, the notary's date of birth, and the surety bond amount of $15,000",
+      "B": "The notary's home address, telephone number, and commission number, with the words \"Notary Public\"",
+      "C": "The notary's name, the words \"Notary Public,\" the commissioning state, and the commission expiration date",
+      "D": "The notary's photograph and signature, the State Seal, and the date the oath of office was filed"
+    },
+    "answer": "C",
+    "explanation": "Government Code 8207 requires the seal to show the notary's name, the State Seal, the words 'Notary Public', the county where the oath and bond are filed, the commission expiration date, and the sequential identification numbers of the notary and the seal vendor, in a photographically reproducible form. Option B is wrong because the notary's home address and telephone number never appear on the seal. Option D is wrong because the seal carries the printed name, not a photograph or signature, and the date the oath was filed is not an element. Option A is wrong because the county shown is where the oath and bond are filed rather than the county of residence, and neither the date of birth nor the $15,000 bond amount under 8212 appears on the seal."
+  }
+]

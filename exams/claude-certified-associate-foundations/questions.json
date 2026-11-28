@@ -1,0 +1,422 @@
+[
+  {
+    "n": 1,
+    "domain": "Output Evaluation and Validation",
+    "difficulty": 2,
+    "question": "An HR generalist must check several hundred AI-drafted policy acknowledgment emails for one fixed requirement: does each email include the mandatory equal-opportunity statement, yes or no. Which evaluation approach fits?",
+    "options": {
+      "A": "A model-graded Likert 1-5 rubric scoring the warmth of each email's tone",
+      "B": "A binary pass/fail rubric checking specifically for the required statement",
+      "C": "ROUGE-L overlap between each email and last year's email template",
+      "D": "Exact match between the full text of each email and one master template"
+    },
+    "answer": "B",
+    "explanation": "The requirement is a single yes/no compliance check, and the grading approach named for exactly that is a binary pass/fail rubric; that is option B. Option A scores a quality spectrum, tone, for a task that only needs a presence check. Option C measures general text overlap with an old template, which would flag emails as different even when the required statement is present and correctly worded. Option D would fail nearly every email, since acknowledgment emails legitimately vary in wording while still containing the required statement."
+  },
+  {
+    "n": 2,
+    "domain": "Workflow Integration and Solution Design",
+    "difficulty": 3,
+    "question": "A team wants to add Claude to a customer-escalation process. What should it define before automating any step?",
+    "options": {
+      "A": "The exact wording of the escalation replies Claude will send",
+      "B": "Which Cowork permission mode, Manual, Auto, or Skip, each step will run under",
+      "C": "A go-live date and the connectors to enable before the current process is reviewed",
+      "D": "Inputs, decision points, risks, owners, handoffs, and success measures"
+    },
+    "answer": "D",
+    "explanation": "Domain 4 starts with requirements and use-case analysis: map the process before changing it. Option D names what has to be known to decide where Claude assists and where a person stays accountable. Option A designs the output before the process; wording is downstream of decision points and owners. Option B is a configuration choice that presupposes the steps are already defined; picking Manual, Auto, or Skip approval before the map exists is premature. Option C schedules and tools a launch for a process nobody has yet examined."
+  },
+  {
+    "n": 3,
+    "domain": "Governance, Risk, and Responsible Use",
+    "difficulty": 2,
+    "question": "A marketing team is about to launch a Claude-powered chat widget that answers product questions for anonymous website visitors in real time. Under Anthropic's Usage Policy, what must the team do before the widget goes live?",
+    "options": {
+      "A": "Turn off conversation logging, since not storing the chats removes any need to tell visitors they are talking with AI",
+      "B": "Mention the chatbot in the site's terms-of-service page, since a policy document satisfies a disclosure requirement",
+      "C": "Label the widget clearly so visitors know from the first message that they are interacting with AI, not a person",
+      "D": "Only label the widget for visitors who directly ask whether they are talking to a bot"
+    },
+    "answer": "C",
+    "explanation": "Anthropic's Usage Policy requires that consumer-facing chatbots disclose that the user is interacting with AI, and for high-risk categories that disclosure must come at the start of the interaction rather than after the fact; a general-purpose customer-facing widget falls under this same disclosure standard, so option C is correct. Option A confuses data retention with disclosure — whether chats are logged has no bearing on whether visitors are told they are talking to AI. Option B treats a policy page nobody reads mid-conversation as equivalent to telling the visitor at the point of interaction, which the policy does not accept. Option D discloses only on request, leaving every visitor who does not ask believing they may be speaking with a person, which is exactly the outcome the disclosure requirement exists to prevent."
+  },
+  {
+    "n": 4,
+    "domain": "Prompting and Task Execution",
+    "difficulty": 4,
+    "question": "A manufacturing supply-chain analyst asked Claude to 'summarize the report' and received a summary of the wrong section, the raw-materials appendix, when the analyst actually needed the finished-goods forecast section. What is the most effective next step?",
+    "options": {
+      "A": "Revise the prompt to name the finished-goods forecast section specifically, rather than the report as a whole",
+      "B": "Resend the identical request unchanged and expect a different section to come back next time",
+      "C": "Ask Claude to summarize the entire report, appendix included, so that nothing important gets left out of the summary",
+      "D": "Switch to a different model and resend the same one-line request completely unchanged"
+    },
+    "answer": "A",
+    "explanation": "The first draft went wrong because the prompt never named which section mattered, so a scope-adding revision, naming the finished-goods forecast specifically, is the direct fix, which is option A. Option D changes the model but keeps the same underspecified request, so the new model has no more information about which section to summarize than the last one did. Option C expands the request to the whole report instead of narrowing it to the needed section, reintroducing the ambiguity in a different form. Option B repeats the identical vague request and hopes for a different, uncontrolled outcome rather than fixing what caused the wrong section to be picked."
+  },
+  {
+    "n": 5,
+    "domain": "Configuration and Knowledge Management",
+    "difficulty": 3,
+    "question": "A connector exposes several folders with similar file names and different access levels. What should the owner do before relying on it?",
+    "options": {
+      "A": "Assume every file the connector can reach is current and approved, since Claude inherits the owner's access",
+      "B": "Confirm permissions, identify authoritative locations, and test retrieval with representative tasks",
+      "C": "Set the connector's actions to Always allow and grant it every folder so retrieval never misses a file",
+      "D": "Keep the connector in a private project so reviewers cannot see which folders it draws from"
+    },
+    "answer": "B",
+    "explanation": "Domain 5 covers managing connectors and knowledge sources: access, authority, and retrieval quality all need checking before a workflow depends on them; that is option B. Option A confuses reachability with approval; inheriting the owner's permissions means the connector can see drafts and superseded copies too. Option C widens access and removes the approval step at the moment the folder structure is known to be ambiguous. Option D uses the private-project setting to hide provenance from the people who must review outputs, the opposite of good governance."
+  },
+  {
+    "n": 6,
+    "domain": "Product and Model Selection",
+    "difficulty": 3,
+    "question": "Engineers want to embed automatic ticket replies inside their own support-ticket backend, calling a lookup-order-status function and returning a reply without any person opening a Claude app to do it. Which approach fits?",
+    "options": {
+      "A": "A shared Claude Project with the backend's lookup logic documented as project knowledge, since every chat reply would then reference the same source",
+      "B": "Claude Cowork connected to the ticket system through a connector, running as an unattended background session inside the desktop app",
+      "C": "Claude Code invoked from a terminal script on a schedule, since Routines already run recurring jobs like PR review in the cloud",
+      "D": "The Claude API with a custom lookup-order-status tool defined, so the backend calls it directly and Claude returns a tool_use block the backend executes"
+    },
+    "answer": "D",
+    "explanation": "Tool use lets the API call functions the application defines: the backend sends a tools array, Claude responds with a tool_use block naming the function and arguments, the backend executes it, and returns a tool_result, all without a person opening a Claude app; that is option D. Option A's Project knowledge is read within chat conversations by people using the app, not invoked programmatically from a separate backend's automatic reply loop. Option B's Cowork is a working session inside Anthropic's own desktop, web, or mobile app acting on a user's files and connected apps, not a headless component embedded in another system's request-response cycle. Option C's Routines run recurring Claude Code jobs such as a scheduled PR review inside a codebase; they are not built for a per-ticket backend integration returning replies to a support system."
+  },
+  {
+    "n": 7,
+    "domain": "Troubleshooting and Optimization",
+    "difficulty": 3,
+    "question": "A support team's Claude integration had been reading its 6,000-token system prompt from cache all week, keeping latency low, when a teammate added one new bullet point to the very top of that shared system prompt. Latency and cost immediately returned to their pre-caching levels. What explains this?",
+    "options": {
+      "A": "A cache hit requires an exact match of everything up to the breakpoint; editing content earlier in the prompt invalidated the cache from that point forward",
+      "B": "The 5-minute cache TTL expired permanently the moment any edit was made anywhere in the project, disabling caching until a new breakpoint is manually created by an admin",
+      "C": "Adding one bullet point pushed the prompt below the minimum cacheable length, so the model stopped qualifying for caching altogether",
+      "D": "The organization's input-tokens-per-minute limit was reached, which forces every request back to full-price processing until the limit resets"
+    },
+    "answer": "A",
+    "explanation": "Prompt caching requires an exact match of all content up to and including the breakpoint; any change earlier in the prompt, including one new bullet inserted above the cached portion, invalidates the cache from that point forward, so every request goes back to paying a cache-write price until the new prefix has been cached again, which is option A. Option B misstates the TTL: caching does not disable itself project-wide on any edit, it simply requires the specific prefix to match on each call. Option C has the length rule backwards; adding text makes a prompt longer, not shorter, and the workload was already well above the roughly 1,024 to 4,096 token minimum before the edit. Option D invents an ITPM cause, but cached input tokens are what generally do not count against ITPM in the first place, and nothing in the scenario describes a 429 rate-limit response."
+  },
+  {
+    "n": 8,
+    "domain": "Output Evaluation and Validation",
+    "difficulty": 2,
+    "question": "A product manager's internal tool uses Claude to sort incoming support tickets into one of six fixed categories, and needs an accuracy check that scales to thousands of tickets a day. Which grading approach fits this task?",
+    "options": {
+      "A": "A model-graded Likert 1-5 rubric scoring how well-written each ticket classification is",
+      "B": "ROUGE-L overlap between the assigned category name and the ticket's body text",
+      "C": "Exact match between the assigned category and the ticket's correct, labeled category",
+      "D": "Embedding cosine similarity between this ticket's classification and last week's classifications"
+    },
+    "answer": "C",
+    "explanation": "Sorting into one of a fixed set of categories is a categorical, single-correct-answer task, and the grading approach named for exactly that is exact match; that is option C. Option A applies a subjective quality scale to a task that has one right label, not a spectrum of quality. Option B measures word overlap, which is irrelevant to whether the assigned category is the correct one. Option D checks similarity between unrelated tickets over time, which says nothing about whether any single ticket was classified correctly."
+  },
+  {
+    "n": 9,
+    "domain": "Workflow Integration and Solution Design",
+    "difficulty": 2,
+    "question": "A customer-success lead is designing an escalation workflow where every ticket must be logged to the CRM before Claude drafts a reply, even during a busy queue. Which mechanism most reliably guarantees that step happens every single time?",
+    "options": {
+      "A": "Add a project instruction asking Claude to log the ticket first and then draft the reply",
+      "B": "Turn on extended thinking so Claude reasons through the logging step before it answers",
+      "C": "Leave the tool's triggering behavior on auto so Claude judges case by case whether logging is worth the time",
+      "D": "Configure a Claude Code hook that runs the CRM logging command automatically before the drafting step runs"
+    },
+    "answer": "D",
+    "explanation": "Domain 4 asks where to place a control that must never be skipped. A hook runs a shell command before or after a defined action, so the logging step executes outside the model's discretion every time; that is option D. Option A is an instruction, and an instruction is a request the model can still miss under load, which is exactly the failure the lead wants to close. Option B adds reasoning depth, not a guaranteed action; thinking harder about whether to log is not the same as logging. Option C keeps the default auto trigger, which lets Claude decide per ticket whether the tool is worth calling, the opposite of a non-negotiable step."
+  },
+  {
+    "n": 10,
+    "domain": "Governance, Risk, and Responsible Use",
+    "difficulty": 2,
+    "question": "A community manager, upset about a critical product review, asks Claude to draft dozens of variant messages designed to be sent repeatedly to the reviewer's personal social accounts until the review is taken down. Is this an acceptable use?",
+    "options": {
+      "A": "Yes, since the messages concern a product review and are not organized around any protected characteristic of the reviewer, only the review itself",
+      "B": "Yes, as long as each individual message in the campaign stays polite in tone and avoids using any profanity",
+      "C": "No — generating content designed for a repeated, targeted campaign against one person is harassment, prohibited under the Universal Usage Standards",
+      "D": "Yes, provided the messages are sent from the community manager's own named account rather than an anonymous one"
+    },
+    "answer": "C",
+    "explanation": "The Universal Usage Standards prohibit harassment, and a set of message variants built specifically to be sent repeatedly at one individual until they comply with a demand is a harassment campaign regardless of the topic, which makes option C correct. Option B focuses on the tone of each individual message, but a coordinated, repeated campaign aimed at one person is harassment by its pattern and intent, not only by whether any single message is rude. Option A narrows harassment to protected-characteristic-based conduct, but the prohibition covers targeted harassment generally, not only bias-motivated harassment. Option D treats using the sender's real account as a mitigating factor, but attribution of the sender does not change that the content is built for a repeated, targeted campaign against the reviewer."
+  },
+  {
+    "n": 11,
+    "domain": "Prompting and Task Execution",
+    "difficulty": 2,
+    "question": "A call-center quality assurance manager's example replies all show an apologetic tone for angry callers, and Claude now opens every reply, including ones for callers who are simply asking a question, with an apology. What is the best fix to the example set?",
+    "options": {
+      "A": "Remove the examples entirely and describe the desired tone only in the written instructions",
+      "B": "Add examples that cover calmer, neutral calls alongside the existing angry-caller examples",
+      "C": "Keep the same set of examples but add a separate note telling Claude not to apologize",
+      "D": "Reduce the example set to a single angry-caller example so the pattern is repeated less often"
+    },
+    "answer": "B",
+    "explanation": "Examples should be diverse enough to cover the range of real cases without teaching an unintended pattern; a set that only shows angry callers teaches Claude that every reply opens with an apology, so option B adds calmer, neutral examples to correct the imbalance. Option D shrinks the set but keeps only the angry-caller pattern, so the same unintended generalization persists. Option C keeps the skewed examples and adds a prohibition that fights what the examples are actually demonstrating. Option A removes the examples, which are one of the most reliable tone-steering tools, instead of fixing what they demonstrate."
+  },
+  {
+    "n": 12,
+    "domain": "Configuration and Knowledge Management",
+    "difficulty": 3,
+    "question": "A field technician currently pastes the full 900-page equipment manual into a single Claude chat every time a question comes up, which is slow and sometimes gets cut off partway through. What configuration change addresses this directly?",
+    "options": {
+      "A": "Upload the manual to a Project's knowledge base once, so retrieval pulls only the sections a given question actually needs",
+      "B": "Switch every chat to Claude Haiku 4.5 for faster replies, without changing how the full manual is supplied to the chat each time",
+      "C": "Split the manual into 900 single-page chats and have the technician open the right page number from memory",
+      "D": "Keep pasting the manual, but add a system prompt asking Claude to summarize the content faster"
+    },
+    "answer": "A",
+    "explanation": "A Project's knowledge base holds documents that every chat in the Project can reference, and paid-plan Projects retrieve relevant passages by relevance rather than requiring the whole document to be re-supplied on every question, which is the direct fix here: option A. Option D keeps the same paste-the-whole-manual pattern and only asks for a faster summary, not a different retrieval mechanism. Option C trades one problem for another, asking the technician to know which of 900 pages holds the answer before asking the question. Option B changes which model answers, but Haiku 4.5's smaller 200K-token window makes repeatedly pasting a 900-page manual harder, not easier, and does not address why the manual is being re-pasted at all."
+  },
+  {
+    "n": 13,
+    "domain": "Product and Model Selection",
+    "difficulty": 2,
+    "question": "A developer needs an assistant to read a codebase, edit several files, and run the test suite as part of fixing a bug, all within their own repository. Which product surface is built for that job?",
+    "options": {
+      "A": "A Claude Project holding the repository as uploaded knowledge, so every chat in the project can reference the code while the developer edits it manually",
+      "B": "Claude Code, since it reads a codebase, edits files, and runs commands, available in the terminal, IDE extensions, a desktop app, and on the web",
+      "C": "Claude Cowork, since it works directly in a user's files and connected apps as a working session, the same description Anthropic gives to Claude Code",
+      "D": "An Artifact opened in the same chat, since artifacts support in-place editing and version history for code the developer is likely to reuse"
+    },
+    "answer": "B",
+    "explanation": "Claude Code is the agentic coding tool that reads a codebase, edits files, runs commands, and integrates with dev tools, available across the terminal, IDE extensions, a desktop app, and the web, which is exactly this bug-fix workflow: option B. Option A's Project knowledge base lets chats reference uploaded files, but it does not edit the repository or run the test suite; the developer would still do that work by hand. Option C describes Cowork accurately as a working session in a user's files and connected apps, but Anthropic distinguishes Cowork's general office work from Claude Code's developer-focused agentic coding inside a codebase, which is what running a test suite requires. Option D's artifacts support in-place editing and version history for content in the chat window, but they do not execute commands or run a test suite against a repository."
+  },
+  {
+    "n": 14,
+    "domain": "Troubleshooting and Optimization",
+    "difficulty": 3,
+    "question": "A prompt that worked last month now produces inconsistent reports. What is the best first troubleshooting step?",
+    "options": {
+      "A": "Compare inputs, instructions, sources, expected format, and recent workflow changes to isolate the variable",
+      "B": "Regenerate the prompt from scratch with a prompt-generator tool before reproducing the failure",
+      "C": "Add several few-shot examples, switch on extended thinking, and change the model in one revision",
+      "D": "Assume the model changed and open a support ticket before checking what else in the workflow moved"
+    },
+    "answer": "A",
+    "explanation": "Diagnosis starts by making the failure observable and changing one thing at a time; that is option A. A report that worked and now does not usually reflects a changed input, source document, or instruction, and the comparison finds which. Option B discards the evidence, and a regenerated prompt may reintroduce the same fault. Option C changes three variables at once, so even a fix teaches nothing about the cause. Option D fixes on one suspect first; a model update is one possibility among several, and the cheaper checks come earlier."
+  },
+  {
+    "n": 15,
+    "domain": "Output Evaluation and Validation",
+    "difficulty": 3,
+    "question": "A paralegal is about to file a Claude-drafted motion and must decide how much independent verification it needs before filing. Most of the document reuses firm boilerplate, but several sentences state case-specific facts and statute references. What is the right approach?",
+    "options": {
+      "A": "Verify only the parts of the motion that happen to read awkwardly or informally in tone",
+      "B": "Skip verification entirely, since most of the surrounding language is reused firm boilerplate text",
+      "C": "Verify only the introduction and the conclusion, since the body follows a standard, pre-approved firm template",
+      "D": "Verify every citation, statute reference, and case-specific fact that is not already known boilerplate"
+    },
+    "answer": "D",
+    "explanation": "The verification effort a draft needs scales with what in it is novel or consequential, not with how the language reads; that is option D, which targets exactly the citations, statutes, and case-specific facts that could be wrong. Option A judges by writing style, which has no relationship to factual correctness. Option B assumes reused language means the new, case-specific content added around it is also safe, which does not follow. Option C checks two sections by position in the document rather than checking the sections that actually contain unverified, case-specific claims."
+  },
+  {
+    "n": 16,
+    "domain": "Workflow Integration and Solution Design",
+    "difficulty": 2,
+    "question": "A finance team wants a Claude-generated weekly expense reconciliation summary delivered every Monday morning, including weeks when the analyst who normally runs it is on vacation or the office is closed. What should they set up?",
+    "options": {
+      "A": "A single detailed chat prompt the analyst reruns manually from memory each Monday",
+      "B": "A project instruction telling Claude to remember to produce the summary on its own each week",
+      "C": "A scheduled Claude Code routine that runs the report in the cloud on a recurring schedule",
+      "D": "A Claude Cowork session the analyst opens by hand whenever they remember the deadline"
+    },
+    "answer": "C",
+    "explanation": "Domain 4 covers integrating Claude into workflows that must run on a fixed cadence without a person present to trigger them. A routine is a scheduled, recurring Claude Code run in the cloud that keeps executing even when the user's machine and the analyst are both offline, which is option C. Option A depends on the analyst's memory and availability, exactly the failure vacation weeks expose. Option B asks Claude to remember and self-initiate a task, but the model does not wake itself on a calendar; something still has to trigger it. Option D is a working session a person opens manually, so it inherits the same single point of failure as option A."
+  },
+  {
+    "n": 17,
+    "domain": "Governance, Risk, and Responsible Use",
+    "difficulty": 4,
+    "question": "A freelance writer submits a client-commissioned article that Claude drafted almost entirely, presenting it to the client as entirely the writer's own original work, with no mention that AI was used. Does this comply with the Usage Policy?",
+    "options": {
+      "A": "Yes, since Claude only assisted with the initial drafting stage, and the writer still personally reviewed the final submitted text",
+      "B": "Yes, as long as every factual claim in the finished article is accurate, regardless of who or what actually drafted the piece",
+      "C": "Yes, because the Usage Policy's fraud provisions apply narrowly to counterfeit goods and phishing schemes, and freelance writing submitted to a client has never been treated as falling under them",
+      "D": "No — presenting AI-assisted work as entirely human-generated, without the client's required permission or attribution, falls under the fraud provisions of the Universal Usage Standards"
+    },
+    "answer": "D",
+    "explanation": "The Universal Usage Standards' fraud provisions specifically cover plagiarizing or submitting AI-assisted work as one's own without required disclosure or permission, which is exactly what happens when a largely AI-drafted article is presented to a client as entirely original human work — option D. Option A treats the writer's review of the final text as sufficient cover, but review does not create the disclosure the policy requires when a client expects original human authorship. Option C narrows the fraud category to counterfeiting and phishing only, but the same provision explicitly extends to undisclosed AI-assisted submissions. Option B focuses on factual accuracy, which is a separate concern from the misrepresentation of authorship the policy addresses here — an accurate article can still be submitted fraudulently as to who wrote it."
+  },
+  {
+    "n": 18,
+    "domain": "Prompting and Task Execution",
+    "difficulty": 2,
+    "question": "An associate needs help brainstorming possible workshop themes before choosing one. Which instruction best fits that task type?",
+    "options": {
+      "A": "Produce the single best theme, justify it in one paragraph, and omit the alternatives you considered",
+      "B": "Draft the stakeholder approval memo and the facilitator guide for a theme before one has been chosen",
+      "C": "Generate several distinct themes, state the audience need each serves, and avoid selecting a winner yet",
+      "D": "Score each candidate theme from 1 to 10 and return only the numbers, with no rationale for any score"
+    },
+    "answer": "C",
+    "explanation": "Domain 1 asks candidates to adapt the prompting strategy to the task type. Brainstorming calls for divergent output: several options, each tied to the need it serves, with the choice deferred to the human, which is option C. Option A converges immediately and hides the alternatives the associate wanted to compare. Option B is drafting work for a decision that has not been made, so the memo would rest on a theme nobody chose. Option D strips the reasoning that makes options comparable; bare scores say nothing about why a theme fits the audience."
+  },
+  {
+    "n": 19,
+    "domain": "Configuration and Knowledge Management",
+    "difficulty": 3,
+    "question": "An employee with 'Can edit' access to a shared Enterprise Project leaves the company on a Friday, and the team's next scheduled configuration review is not for another six weeks. What should the Project owner do?",
+    "options": {
+      "A": "Wait for the scheduled review, since a fixed cadence already covers this kind of change",
+      "B": "Update the departing employee's sharing permission on the Project immediately, rather than waiting for the scheduled review",
+      "C": "Leave the permission as is until the review, since a former employee's own account cannot open the company's Project without active credentials",
+      "D": "Ask the departing employee to remove their own access before their last day"
+    },
+    "answer": "B",
+    "explanation": "Team/Enterprise Projects are shared at an individual permission level, so the owner can change one person's access without waiting on anything else; a personnel change is exactly the kind of trigger that should prompt an out-of-cycle update, which is option B. Option A treats the calendar as the only trigger, leaving edit access open on a live Project for six weeks after the person who held it is gone. Option C is true only in the narrow sense that the account itself is gone; any lingering session, integration, or credential tied to that access is a real exposure the fixed schedule does not address for weeks. Option D hands responsibility for revoking access to the person who is leaving instead of the owner who controls the Project's sharing settings."
+  },
+  {
+    "n": 20,
+    "domain": "Product and Model Selection",
+    "difficulty": 2,
+    "question": "An analyst must extract every clause referencing supplier liability from a single 700,000-token vendor contract archive in one pass, a task that does not require deep multistep reasoning. Which model choice fits both the context requirement and the cost profile?",
+    "options": {
+      "A": "Claude Sonnet 5, since its 1M-token context window covers the archive and its price undercuts Opus 5 and Fable 5.1 for a task that does not need their deepest reasoning",
+      "B": "Claude Haiku 4.5, since it is the fastest and cheapest model in the lineup and should be tried first regardless of the document's length",
+      "C": "Claude Opus 5, since only the model Anthropic recommends as the default starting point for most workloads can be trusted with a single-pass extraction from an archive this large",
+      "D": "Claude Fable 5.1, since demanding, long-horizon work always calls for the most capable and most expensive model regardless of the task"
+    },
+    "answer": "A",
+    "explanation": "Fable 5.1, Opus 5, and Sonnet 5 all share a 1M-token context window, so the extraction fits any of them, and the task is a straightforward pass rather than demanding reasoning, so Sonnet 5's lower price is the fitting choice: option A. Option B fails outright: Haiku 4.5's context window is 200K tokens, well short of 700,000, so it cannot hold the archive at all no matter how cheap or fast it is. Option C treats Opus 5's status as a good general starting point as a requirement for large documents, but Sonnet 5's window already covers the archive at a lower per-token price. Option D applies the guidance for demanding, long-horizon agentic work to a single-pass extraction that needs neither Fable 5.1's reasoning depth nor its $10/$50 per-MTok price."
+  },
+  {
+    "n": 21,
+    "domain": "Troubleshooting and Optimization",
+    "difficulty": 2,
+    "question": "A financial analyst's report-generation script sends the same 11,000-token system prompt and reference workbook on every run, changing only the final question, and both latency and per-report cost have climbed as the report cadence increased. What change best addresses the root cause?",
+    "options": {
+      "A": "Move the workflow to Claude Haiku 4.5 for every run, since switching to a cheaper, faster model always lowers total cost regardless of how the prompt itself is structured or reused",
+      "B": "Turn off thinking on every request so no output tokens are spent on reasoning before the report is produced",
+      "C": "Lower max_tokens on each request so less output is generated per report",
+      "D": "Add a cache breakpoint after the stable system prompt and reference workbook so repeat runs read that prefix from cache instead of reprocessing it"
+    },
+    "answer": "D",
+    "explanation": "The workload is a textbook prompt-caching case: a stable, repeated prefix, the system prompt plus reference workbook, with only the final turn changing, and caching exists to cut cost and latency for exactly this repeat pattern by reading the unchanged prefix from cache rather than reprocessing it, which is option D. Option A swaps models without addressing why cost and latency scale with report volume; a cheaper model still reprocesses the same 11,000 tokens on every call. Option B removes thinking, which is unrelated to a prompt dominated by a repeated reference document rather than reasoning depth. Option C shrinks the output ceiling, but the growing cost here comes from repeatedly billing the same large input, not from output length."
+  },
+  {
+    "n": 22,
+    "domain": "Output Evaluation and Validation",
+    "difficulty": 4,
+    "question": "A grants officer has two Claude-drafted case-for-support paragraphs built from the same facts, both intended for the same program officer at one foundation: one leads with need, the other with impact. How should the two be compared?",
+    "options": {
+      "A": "Pick whichever paragraph is longer, since it gives the funder more supporting detail to consider",
+      "B": "Apply one shared rubric scoring evidence strength, clarity, and call-to-action, since both target the same reader",
+      "C": "Ask Claude which paragraph it thinks reads better, and use that stated preference to choose",
+      "D": "Split the comparison into separate criteria for two different audiences before scoring either paragraph at all"
+    },
+    "answer": "B",
+    "explanation": "Audience-specific criteria matter when drafts are written for different readers; here both paragraphs target the same program officer, so one shared rubric on evidence, clarity, and call-to-action is the correct comparison, which is option B. Option D applies the audience-split method to a case where there is only one audience, which would produce two criteria sets for a reader who needs just one. Option A rewards length rather than the qualities that make a case-for-support persuasive. Option C has the model that wrote both paragraphs also pick the winner, rather than scoring against defined criteria."
+  },
+  {
+    "n": 23,
+    "domain": "Workflow Integration and Solution Design",
+    "difficulty": 3,
+    "question": "An operations manager has mapped a refund-approval process end to end. Drafting the customer-facing refund explanation is low risk, but approving the payout is not, since payout decisions are a finance matter. Where should the required human check point go?",
+    "options": {
+      "A": "Require human approval only at the payout-approval step, and let Claude draft the explanation without a review gate",
+      "B": "Require human approval at both steps equally, since any Claude output could contain an error",
+      "C": "Require human approval only on the drafted explanation, since customers read that text directly before any payout is decided",
+      "D": "Skip human approval entirely once the workflow has run correctly for a month without incident"
+    },
+    "answer": "A",
+    "explanation": "Domain 4 places a control where an error would cause harm, not evenly across every step. Payout approval is a finance decision, one of the Usage Policy's High-Risk Use Cases requiring a qualified professional to review it before it is finalized, so option A puts the required gate there and lets the low-risk draft move faster. Option B spends review effort on the draft explanation at the same rate as the payout, slowing the safe step without reducing the real risk. Option C puts the gate on the wrong step; a wording issue in a draft is cheap to fix, while an unreviewed incorrect payout has already left the business. Option D removes the review after a clean streak, but a clean history does not bound the size of the next error."
+  },
+  {
+    "n": 24,
+    "domain": "Governance, Risk, and Responsible Use",
+    "difficulty": 2,
+    "question": "A local newsroom reporter uses Claude to draft the first version of an investigative article based on public records the reporter gathered. What must the newsroom do before publishing that article, per the Usage Policy's rules for journalism?",
+    "options": {
+      "A": "Publish the article as soon as the draft matches the newsroom's house style guide for grammar, tone, and formatting choices",
+      "B": "Disclose the AI's role only in a follow-up correction printed later, and only if a reader files a complaint about the article",
+      "C": "Have a qualified editor review the article's factual content before publication, and disclose to readers that AI was used to help draft it",
+      "D": "Let Claude fact-check its own draft against the gathered source records, and publish it once no discrepancies are reported in that self-review"
+    },
+    "answer": "C",
+    "explanation": "Journalism is one of the Usage Policy's High-Risk Use Cases, requiring a qualified professional's review before content is disseminated and disclosure to the audience that AI was involved, which option C satisfies. Option A checks the draft against style, not the factual review the policy requires. Option D has the model verify its own draft, which is not the independent qualified review the policy calls for — a model checking itself is still model output. Option B discloses only reactively, after publication and only if a complaint arrives, rather than to readers before or at publication as the policy requires."
+  },
+  {
+    "n": 25,
+    "domain": "Prompting and Task Execution",
+    "difficulty": 2,
+    "question": "A request to analyze 80 interview transcripts, find themes, compare roles, and draft an executive brief keeps producing incomplete output. What should the associate do?",
+    "options": {
+      "A": "Ask Claude to skip reading the transcripts and infer the likely themes from the role titles",
+      "B": "Remove the transcripts from the chat so a shorter context leaves room for the full answer",
+      "C": "Resend the identical request until a single response happens to cover every step",
+      "D": "Break the work into stages with a defined output and review point for each stage"
+    },
+    "answer": "D",
+    "explanation": "Task decomposition is a Domain 1 objective: a request that asks for theme extraction, cross-role comparison, and an executive brief in one turn gives Claude no checkpoint, so parts get dropped. Option D sets a deliverable per stage that the associate reviews before the next stage starts. Option C repeats the same overloaded request and changes nothing about why it fails. Option A discards the evidence the analysis exists to examine, so any themes would be invented. Option B removes the source material rather than the overload; a brief written without the transcripts cannot be checked against them."
+  },
+  {
+    "n": 26,
+    "domain": "Configuration and Knowledge Management",
+    "difficulty": 5,
+    "question": "A legal team's paid-plan Project now holds several hundred contracts, and the total knowledge is close to the Project's base context limit. An associate worries the Project will simply stop returning good answers about older contracts. What should the team actually check?",
+    "options": {
+      "A": "Whether the Project has quietly switched to a Free-plan account, since Free accounts cannot hold anywhere near this much uploaded knowledge",
+      "B": "Whether retrieval surfaces the right passages on representative questions, since paid-plan RAG extends effective capacity by chunking and retrieving relevant content",
+      "C": "Whether every contract still fits if read in full on every single question, since full-document reading is the only way Projects ever use uploaded knowledge",
+      "D": "Whether deleting the oldest quarter's contracts is required before the Project can accept any new files"
+    },
+    "answer": "B",
+    "explanation": "On paid plans, Projects use Retrieval-Augmented Generation that can expand effective knowledge capacity roughly tenfold once knowledge approaches the base context limit, chunking and retrieving by relevance rather than always reading every file in full; so the real question is whether retrieval quality holds up on real questions, which is option B. Option C assumes full-document reading is the only retrieval mode, which is exactly what RAG chunking replaces once the base limit is approached. Option D jumps to deleting sources before checking whether retrieval already handles the volume. Option A is a non sequitur; nothing here changes which plan the account is on, and the RAG expansion is itself a paid-plan behavior."
+  },
+  {
+    "n": 27,
+    "domain": "Product and Model Selection",
+    "difficulty": 2,
+    "question": "A recurring research project needs stable instructions and a maintained set of reference documents. Which product feature is the best starting point?",
+    "options": {
+      "A": "A new standalone chat per task, with memory carrying the references",
+      "B": "A Research run each time, re-gathering the reference set from the web on demand",
+      "C": "A Claude Project configured with instructions and knowledge sources",
+      "D": "A published Artifact that embeds the confidential reference documents for reuse"
+    },
+    "answer": "C",
+    "explanation": "Projects hold two durable things: project instructions and a project knowledge base that every chat in the project reads, which is exactly what recurring research with a stable brief needs; hence option C. Option A leans on memory, which saves topics Claude notices rather than a curated document set, and each project has its own memory space anyway. Option B rebuilds the reference set from the open web on every run, so the sources drift and are never maintained. Option D publishes confidential documents into a shareable artifact, a data-handling failure, not a workspace."
+  },
+  {
+    "n": 28,
+    "domain": "Troubleshooting and Optimization",
+    "difficulty": 3,
+    "question": "A workflow's requests arrive roughly every 20 minutes, each reusing the same long reference document, but the team notices they are paying the 5-minute cache-write price on nearly every request instead of the cheaper cache-read price. What is the most accurate diagnosis?",
+    "options": {
+      "A": "The 20-minute request gap exceeds the default 5-minute cache TTL, so each request finds the cache already expired and pays to write it again",
+      "B": "The workflow needs more cache breakpoints; adding breakpoints beyond the single one in use today will make the existing cache last longer between requests",
+      "C": "Cache pricing is being billed incorrectly, since a cache write should never cost more than a cache read regardless of request timing",
+      "D": "Increasing max_tokens on each request will keep the cache from expiring between calls"
+    },
+    "answer": "A",
+    "explanation": "A default ephemeral cache has a 5-minute TTL, so a request cadence of roughly 20 minutes between calls will find the cache already expired almost every time and pay the higher cache-write price instead of the discounted cache-read price; that mismatch between request cadence and TTL is the actual cause, option A. Option B misunderstands what a breakpoint does; adding more breakpoints marks more places to cache, it does not extend how long any one cached segment survives. Option C assumes a billing error, but a 5-minute cache write costing roughly 1.25 times the base input price while a read costs roughly 10 percent of it is the documented, correct pricing relationship. Option D confuses max_tokens, an output-length setting, with cache lifetime, which the two have no connection to."
+  },
+  {
+    "n": 29,
+    "domain": "Output Evaluation and Validation",
+    "difficulty": 2,
+    "question": "A customer-support ops manager is comparing a Claude-drafted knowledge-base article against the existing human-written article on the same topic, deciding whether to replace the original. What is the right way to run the comparison?",
+    "options": {
+      "A": "Define criteria first, such as accuracy, completeness of steps, and readability, then score both articles",
+      "B": "Replace the human-written article automatically whenever the Claude draft turns out to read shorter",
+      "C": "Let support agents vote informally in a shared chat channel, with no defined criteria to vote against",
+      "D": "Keep whichever article currently ranks higher in internal search results, regardless of its actual content"
+    },
+    "answer": "A",
+    "explanation": "Comparing two outputs meaningfully starts with defined criteria applied to both, which is option A: accuracy against the product documentation, whether every step is covered, and whether it reads clearly. Option B uses length as a proxy for quality, which can favor an article that is shorter because it skipped a step. Option C collects opinions with no shared standard, so agents could be reacting to different things. Option D uses a search-ranking signal that reflects indexing and past traffic, not whether the article's content is correct or complete."
+  },
+  {
+    "n": 30,
+    "domain": "Workflow Integration and Solution Design",
+    "difficulty": 4,
+    "question": "A support team is building a chatbot that should call a 'create ticket' tool whenever a customer's issue cannot be resolved in the conversation, but should keep answering directly for issues it already knows how to solve. How should tool triggering be configured?",
+    "options": {
+      "A": "Set tool_choice to force the ticket tool on every single message, even the ones the bot already answers correctly on its own",
+      "B": "Leave the default auto trigger in place, with system-prompt language that nudges toward a ticket when the issue is unresolved",
+      "C": "Disable the ticket tool entirely and have agents create tickets by hand after reading the transcript",
+      "D": "Require the customer to type a special command before the ticket tool is allowed to run at all"
+    },
+    "answer": "B",
+    "explanation": "Domain 4 covers matching a tool's triggering behavior to how often it should actually fire. The default tool_choice is auto, letting Claude decide per turn whether a described tool's capability matches the request, and that boundary is promptable with light system-prompt language, which is option B. Option A forces a ticket on every message, including ones the bot already resolves, creating tickets nobody needs. Option D adds a manual trigger customers do not know to use, so unresolved issues can pass through the conversation with no ticket at all. Option C removes the tool and reintroduces the manual step the workflow was built to automate, pushing the work back onto agents reading full transcripts."
+  }
+]

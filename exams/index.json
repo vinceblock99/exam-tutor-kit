@@ -1,0 +1,542 @@
+{
+  "exportedOn": "2026-11-28",
+  "exams": [
+    {
+      "slug": "claude-certified-associate-foundations",
+      "name": "Claude Certified Associate – Foundations",
+      "shortName": "Claude Certified Associate",
+      "officialSourceUrl": "https://anthropic-partners.skilljar.com/claude-certified-associate-foundations-certification",
+      "glance": {
+        "cost": {
+          "amount": 99,
+          "currency": "USD"
+        },
+        "passingScore": "720/1000",
+        "governingBody": "Anthropic",
+        "questionCount": 60,
+        "validityYears": 1,
+        "credentialName": "Claude Certified Associate – Foundations",
+        "durationMinutes": 120,
+        "credentialCategory": "certification"
+      },
+      "bankSize": 150,
+      "categories": [
+        {
+          "name": "Configuration and Knowledge Management",
+          "questions": 19
+        },
+        {
+          "name": "Governance, Risk, and Responsible Use",
+          "questions": 22
+        },
+        {
+          "name": "Output Evaluation and Validation",
+          "questions": 30
+        },
+        {
+          "name": "Product and Model Selection",
+          "questions": 19
+        },
+        {
+          "name": "Prompting and Task Execution",
+          "questions": 21
+        },
+        {
+          "name": "Troubleshooting and Optimization",
+          "questions": 15
+        },
+        {
+          "name": "Workflow Integration and Solution Design",
+          "questions": 24
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations",
+        "practiceTest": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/claude-certified-associate-foundations/cheat-sheet"
+      },
+      "factCount": 40,
+      "sampleSize": 30
+    },
+    {
+      "slug": "comptia-security-plus",
+      "name": "CompTIA Security+ (SY0-701)",
+      "shortName": "CompTIA Security+",
+      "officialSourceUrl": "https://www.comptia.org/en-us/certifications/security/",
+      "glance": {
+        "passingScore": "750 (on a scale of 100-900)",
+        "governingBody": "CompTIA",
+        "questionCount": 90,
+        "durationMinutes": 90
+      },
+      "bankSize": 328,
+      "categories": [
+        {
+          "name": "General Security Concepts",
+          "questions": 40
+        },
+        {
+          "name": "Security Architecture",
+          "questions": 59
+        },
+        {
+          "name": "Security Operations",
+          "questions": 92
+        },
+        {
+          "name": "Security Program Management and Oversight",
+          "questions": 65
+        },
+        {
+          "name": "Threats, Vulnerabilities, and Mitigations",
+          "questions": 72
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/comptia-security-plus",
+        "practiceTest": "https://www.everyexamprep.com/exams/comptia-security-plus/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/comptia-security-plus/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/comptia-security-plus/cheat-sheet"
+      },
+      "factCount": 33,
+      "sampleSize": 30
+    },
+    {
+      "slug": "aws-cloud-practitioner",
+      "name": "AWS Certified Cloud Practitioner",
+      "shortName": "AWS CCP (CLF-C02)",
+      "officialSourceUrl": "https://aws.amazon.com/certification/certified-cloud-practitioner/",
+      "glance": {
+        "cost": {
+          "amount": 100,
+          "currency": "USD"
+        },
+        "passingScore": "700/1000",
+        "governingBody": "Amazon Web Services (AWS)",
+        "questionCount": 65,
+        "durationMinutes": 90
+      },
+      "bankSize": 124,
+      "categories": [
+        {
+          "name": "Billing, Pricing, and Support",
+          "questions": 15
+        },
+        {
+          "name": "Cloud Concepts",
+          "questions": 30
+        },
+        {
+          "name": "Cloud Technology and Services",
+          "questions": 42
+        },
+        {
+          "name": "Security and Compliance",
+          "questions": 37
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/aws-cloud-practitioner",
+        "practiceTest": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/aws-cloud-practitioner/cheat-sheet"
+      },
+      "factCount": 21,
+      "sampleSize": 30
+    },
+    {
+      "slug": "power-bi-data-analyst-pl-300",
+      "name": "Microsoft Certified: Power BI Data Analyst Associate (Exam PL-300)",
+      "shortName": "PL-300",
+      "officialSourceUrl": "https://learn.microsoft.com/en-us/credentials/certifications/exams/pl-300/",
+      "glance": {
+        "cost": {
+          "note": "US list price; Microsoft prices the exam by the country or region it is proctored in",
+          "amount": 165,
+          "currency": "USD"
+        },
+        "passingScore": "700 of 1000",
+        "governingBody": "Microsoft",
+        "validityYears": 1,
+        "durationMinutes": 100
+      },
+      "bankSize": 160,
+      "categories": [
+        {
+          "name": "Manage and secure Power BI",
+          "questions": 28
+        },
+        {
+          "name": "Model the data",
+          "questions": 44
+        },
+        {
+          "name": "Prepare the data",
+          "questions": 44
+        },
+        {
+          "name": "Visualize and analyze the data",
+          "questions": 44
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300",
+        "practiceTest": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/power-bi-data-analyst-pl-300/cheat-sheet"
+      },
+      "factCount": 19,
+      "sampleSize": 30
+    },
+    {
+      "slug": "series-7",
+      "name": "General Securities Representative Exam (Series 7)",
+      "shortName": "Series 7",
+      "officialSourceUrl": "https://www.finra.org/registration-exams-ce/qualification-exams/series7",
+      "glance": {
+        "cost": {
+          "amount": 395,
+          "currency": "USD"
+        },
+        "passRate": 0.65,
+        "passingScore": "72",
+        "governingBody": "FINRA",
+        "questionCount": 125,
+        "durationMinutes": 225
+      },
+      "bankSize": 200,
+      "categories": [
+        {
+          "name": "Equity and Debt Securities",
+          "questions": 39
+        },
+        {
+          "name": "Municipal Securities",
+          "questions": 23
+        },
+        {
+          "name": "New Issues, Regulations and Business Conduct",
+          "questions": 19
+        },
+        {
+          "name": "Options and Margin",
+          "questions": 38
+        },
+        {
+          "name": "Packaged Products, Annuities and Retirement Plans",
+          "questions": 26
+        },
+        {
+          "name": "Suitability and Customer Accounts",
+          "questions": 29
+        },
+        {
+          "name": "Trading, Settlement and Prohibited Activities",
+          "questions": 26
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/series-7",
+        "practiceTest": "https://www.everyexamprep.com/exams/series-7/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/series-7/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/series-7/cheat-sheet"
+      },
+      "factCount": 40,
+      "sampleSize": 30
+    },
+    {
+      "slug": "enrolled-agent",
+      "name": "IRS Enrolled Agent Exam (Special Enrollment Examination)",
+      "shortName": "Enrolled Agent",
+      "officialSourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+      "glance": {
+        "passingScore": "Pass all three SEE parts within three years",
+        "governingBody": "Internal Revenue Service (IRS)",
+        "prerequisites": [
+          "Preparer Tax Identification Number (PTIN)"
+        ]
+      },
+      "bankSize": 152,
+      "categories": [
+        {
+          "name": "Part 1: Advising the Individual Taxpayer",
+          "questions": 7
+        },
+        {
+          "name": "Part 1: Deductions and Credits",
+          "questions": 10
+        },
+        {
+          "name": "Part 1: Income and Assets",
+          "questions": 10
+        },
+        {
+          "name": "Part 1: Preliminary Work with Taxpayer Data",
+          "questions": 8
+        },
+        {
+          "name": "Part 1: Specialized Returns for Individuals",
+          "questions": 7
+        },
+        {
+          "name": "Part 1: Taxation",
+          "questions": 9
+        },
+        {
+          "name": "Part 2: Business Entities and Considerations",
+          "questions": 18
+        },
+        {
+          "name": "Part 2: Business Tax Preparation",
+          "questions": 22
+        },
+        {
+          "name": "Part 2: Specialized Returns and Taxpayers",
+          "questions": 11
+        },
+        {
+          "name": "Part 3: Filing Process",
+          "questions": 8
+        },
+        {
+          "name": "Part 3: Practices and Procedures",
+          "questions": 15
+        },
+        {
+          "name": "Part 3: Representation before the IRS",
+          "questions": 15
+        },
+        {
+          "name": "Part 3: Specific Areas of Representation",
+          "questions": 12
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/enrolled-agent",
+        "practiceTest": "https://www.everyexamprep.com/exams/enrolled-agent/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/enrolled-agent/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/enrolled-agent/cheat-sheet"
+      },
+      "factCount": 28,
+      "sampleSize": 30
+    },
+    {
+      "slug": "servsafe-manager",
+      "name": "ServSafe Manager Certification Exam",
+      "shortName": "ServSafe Manager",
+      "officialSourceUrl": "https://www.servsafe.com/ServSafe-Manager",
+      "glance": {
+        "passingScore": "70%",
+        "governingBody": "National Restaurant Association",
+        "questionCount": 90,
+        "validityYears": 5,
+        "durationMinutes": 120
+      },
+      "bankSize": 239,
+      "categories": [
+        {
+          "name": "Cleaning and Sanitizing",
+          "questions": 40
+        },
+        {
+          "name": "Facilities and Pest Management",
+          "questions": 22
+        },
+        {
+          "name": "Food Safety Management Systems",
+          "questions": 18
+        },
+        {
+          "name": "Foodborne Microorganisms and Allergens",
+          "questions": 30
+        },
+        {
+          "name": "Personal Hygiene and Contamination",
+          "questions": 28
+        },
+        {
+          "name": "Preparation, Cooking, and Serving",
+          "questions": 35
+        },
+        {
+          "name": "Purchasing, Receiving, and Storage",
+          "questions": 26
+        },
+        {
+          "name": "Time and Temperature Control",
+          "questions": 40
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/servsafe-manager",
+        "practiceTest": "https://www.everyexamprep.com/exams/servsafe-manager/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/servsafe-manager/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/servsafe-manager/cheat-sheet"
+      },
+      "factCount": 27,
+      "sampleSize": 30
+    },
+    {
+      "slug": "ca-notary",
+      "name": "California Notary Public Exam",
+      "shortName": "California Notary",
+      "officialSourceUrl": "https://www.sos.ca.gov/notary/qualifications",
+      "glance": {
+        "cost": {
+          "note": "exam + application; $20 retake",
+          "amount": 40,
+          "currency": "USD"
+        },
+        "passingScore": "70%",
+        "governingBody": "California Secretary of State",
+        "validityYears": 4
+      },
+      "bankSize": 155,
+      "categories": [
+        {
+          "name": "Identification of Signers",
+          "questions": 27
+        },
+        {
+          "name": "Notarial Acts",
+          "questions": 33
+        },
+        {
+          "name": "Notary Journal and Seal",
+          "questions": 25
+        },
+        {
+          "name": "Prohibited Acts and Impartiality",
+          "questions": 25
+        },
+        {
+          "name": "Qualifications, Commission and Fees",
+          "questions": 28
+        },
+        {
+          "name": "State Law",
+          "questions": 17
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/ca-notary",
+        "practiceTest": "https://www.everyexamprep.com/exams/ca-notary/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/ca-notary/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/ca-notary/cheat-sheet"
+      },
+      "factCount": 40,
+      "sampleSize": 30
+    },
+    {
+      "slug": "asvab",
+      "name": "ASVAB (Armed Services Vocational Aptitude Battery)",
+      "shortName": "ASVAB",
+      "officialSourceUrl": "https://www.officialasvab.com/",
+      "glance": {
+        "passingScore": "No pass/fail — AFQT percentile (1-99) determines enlistment eligibility; each branch sets minimums",
+        "governingBody": "US Department of Defense (ASVAB program)",
+        "prerequisites": []
+      },
+      "bankSize": 420,
+      "categories": [
+        {
+          "name": "Arithmetic Reasoning (AR)",
+          "questions": 52
+        },
+        {
+          "name": "Auto Information (AI)",
+          "questions": 42
+        },
+        {
+          "name": "Electronics Information (EI)",
+          "questions": 45
+        },
+        {
+          "name": "Exam Format and AFQT Scoring",
+          "questions": 5
+        },
+        {
+          "name": "General Science (GS)",
+          "questions": 46
+        },
+        {
+          "name": "Mathematics Knowledge (MK)",
+          "questions": 47
+        },
+        {
+          "name": "Mechanical Comprehension (MC)",
+          "questions": 45
+        },
+        {
+          "name": "Paragraph Comprehension (PC)",
+          "questions": 45
+        },
+        {
+          "name": "Shop Information (SI)",
+          "questions": 42
+        },
+        {
+          "name": "Word Knowledge (WK)",
+          "questions": 51
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/asvab",
+        "practiceTest": "https://www.everyexamprep.com/exams/asvab/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/asvab/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/asvab/cheat-sheet"
+      },
+      "factCount": 9,
+      "sampleSize": 30
+    },
+    {
+      "slug": "nremt-emt",
+      "name": "NREMT Emergency Medical Technician (EMT) Exam",
+      "shortName": "NREMT EMT",
+      "officialSourceUrl": "https://www.nremt.org/Handbooks/EMT/Cognitive-Exam",
+      "glance": {
+        "cost": {
+          "amount": 104,
+          "currency": "USD"
+        },
+        "passRate": 0.8,
+        "passingScore": "Pass/Fail (CAT, scaled 950/100-1500)",
+        "governingBody": "NREMT",
+        "questionCount": 120,
+        "durationMinutes": 120
+      },
+      "bankSize": 232,
+      "categories": [
+        {
+          "name": "Airway, Respiration and Ventilation",
+          "questions": 40
+        },
+        {
+          "name": "Cardiology and Resuscitation",
+          "questions": 44
+        },
+        {
+          "name": "EMS Operations",
+          "questions": 60
+        },
+        {
+          "name": "Medical, Obstetrics and Gynecology",
+          "questions": 58
+        },
+        {
+          "name": "Trauma",
+          "questions": 30
+        }
+      ],
+      "links": {
+        "hub": "https://www.everyexamprep.com/exams/nremt-emt",
+        "practiceTest": "https://www.everyexamprep.com/exams/nremt-emt/practice-test",
+        "studyGuide": "https://www.everyexamprep.com/exams/nremt-emt/study-guide",
+        "cheatSheet": "https://www.everyexamprep.com/exams/nremt-emt/cheat-sheet"
+      },
+      "factCount": 8,
+      "sampleSize": 30
+    }
+  ]
+}

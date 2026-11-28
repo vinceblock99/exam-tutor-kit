@@ -1,0 +1,388 @@
+{
+  "exam": {
+    "slug": "ca-notary",
+    "name": "California Notary Public Exam",
+    "shortName": "California Notary",
+    "officialSourceUrl": "https://www.sos.ca.gov/notary/qualifications",
+    "glance": {
+      "cost": {
+        "note": "exam + application; $20 retake",
+        "amount": 40,
+        "currency": "USD"
+      },
+      "passingScore": "70%",
+      "governingBody": "California Secretary of State",
+      "validityYears": 4
+    },
+    "bankSize": 155,
+    "categories": [
+      {
+        "name": "Identification of Signers",
+        "questions": 27
+      },
+      {
+        "name": "Notarial Acts",
+        "questions": 33
+      },
+      {
+        "name": "Notary Journal and Seal",
+        "questions": 25
+      },
+      {
+        "name": "Prohibited Acts and Impartiality",
+        "questions": 25
+      },
+      {
+        "name": "Qualifications, Commission and Fees",
+        "questions": 28
+      },
+      {
+        "name": "State Law",
+        "questions": 17
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/ca-notary",
+      "practiceTest": "https://www.everyexamprep.com/exams/ca-notary/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/ca-notary/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/ca-notary/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "All applicants must complete a background check that includes Live Scan fingerprints.",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "Fingerprints must be submitted electronically through the California Department of Justice Live Scan Program"
+        },
+        {
+          "label": "",
+          "statement": "Checks must be current or have a void date at least 90 days from the exam date; one check per applicant, no other amounts accepted",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — What to Bring",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/what-to-bring/",
+          "sourceQuote": "Checks must be current OR have a void date at least 90 days from the exam date."
+        },
+        {
+          "label": "",
+          "statement": "Passing candidates are forwarded to the Secretary of State for commissioning and a DOJ/FBI background check on every appointment",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Once candidates pass the exam, their application is forwarded to the Secretary of State's office for processing. The notary public application processing time can be viewed on the Secretary of State's website here. Passing candidates must undergo a background check by the California Department of Ju"
+        },
+        {
+          "label": "",
+          "statement": "First-time California notary public applicants must complete an approved six-hour notary public education course before taking the state examination.",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "you must attach a current Proof of Completion certificate of an approved six-hour notary public education course"
+        },
+        {
+          "label": "",
+          "statement": "Applicants renewing a commission whose current commission has not yet expired may instead take an approved three-hour refresher course.",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "Notaries public who have previously completed an approved six-hour notary public education course and have a current active commission are eligible to take an approved three-hour refresher"
+        },
+        {
+          "label": "",
+          "statement": "A test center closed for weather or emergency has its exam rescheduled, with candidates notified",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Inclement weather or other emergencies may force the closure of a test center on the scheduled test date. In that event, the examination will be rescheduled. All registered candidates will receive notification of the new date and time of the test."
+        },
+        {
+          "label": "",
+          "statement": "All material in the Notary Public Handbook, including updates, is fair game on the exam",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "All of the material in the California Notary Public Handbook (including updates, if any) is subject to examination."
+        },
+        {
+          "label": "",
+          "statement": "Fee paid at the exam site by check, money order or cashier's check to the Secretary of State; cash and temporary checks are not accepted; fees are nonrefundable",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — What to Bring",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/what-to-bring/",
+          "sourceQuote": "Candidates must have a separate check, money order, or cashier's check, made payable to the Secretary of State."
+        },
+        {
+          "label": "",
+          "statement": "The exam is closed-book, multiple-choice, administered by proctors",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "The Notary Public Examination consists of multiple-choice questions. It is a CLOSED-BOOK examination which is administered by proctors."
+        },
+        {
+          "label": "",
+          "statement": "40 of the 45 items are scored; 5 are unscored pretest items",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "There are 40 items on the below content areas. There are also five non-scored items on the exam, these items do not count against a candidate's exam score and are only included to collect information on these questions so they can be used on a future exam."
+        },
+        {
+          "label": "",
+          "statement": "Candidates who do not pass are mailed a fail notice and may apply and test again, subject to the once-per-month limit",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Candidates not passing the exam will be mailed a fail notice. Candidates who fail the exam may apply and test again, but may not test more than once in a calendar month."
+        },
+        {
+          "label": "",
+          "statement": "A driver's license/state DMV ID, Canadian or Mexican driver's license, US or foreign passport/passport card, or US military ID, current or issued within the last 5 years",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — What to Bring",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/what-to-bring/",
+          "sourceQuote": "A driver's license or State DMV I.D. card* A Canadian or Mexican Driver's license U.S. Passport/Passport Card or Passport/Passport Card issued by a foreign government A U.S. Military I.D. Card"
+        },
+        {
+          "label": "",
+          "statement": "The name on the ID must exactly match the full legal name printed on Section 1D of the application",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — What to Bring",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/what-to-bring/",
+          "sourceQuote": "The name listed on your identification must exactly match the name you print on Section 1D of the application (Full Legal Name)."
+        },
+        {
+          "label": "",
+          "statement": "A person appointed as a notary public must be not less than 18 years of age.",
+          "source": "California Legislature",
+          "sourceTitle": "California Government Code Section 8201 (Notary Qualifications)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8201.",
+          "sourceQuote": "must be a legal resident of the state and not less than 18 years of age"
+        },
+        {
+          "label": "Passing score",
+          "statement": "70%",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Qualifications",
+          "sourceUrl": "https://www.sos.ca.gov/notary/qualifications",
+          "sourceQuote": "A score of 70 or more is required to pass the exam"
+        },
+        {
+          "label": "",
+          "statement": "Take the exam at least 6 months before the current commission expires; not encouraged more than 12 months ahead",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "To avoid a break in commission, candidates applying for reappointment should take the exam at least six months prior to the expiration date of their commission. Candidates are not encouraged to test more than twelve months in advance of the commission expiration."
+        },
+        {
+          "label": "",
+          "statement": "A person appointed as a notary public must be a legal resident of the state of California.",
+          "source": "California Legislature",
+          "sourceTitle": "California Government Code Section 8201 (Notary Qualifications)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8201.",
+          "sourceQuote": "a person appointed as a notary public must be a legal resident of the state"
+        },
+        {
+          "label": "",
+          "statement": "If more than 25 business days have passed since the exam, contact CPS HR Consulting",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Secretary of State — Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "If it has been more than 25 business days from your exam date, you can contact CPS HR Consulting at (916) 263-3520 or via email to notaryinfo@cpshr.us for assistance."
+        },
+        {
+          "label": "",
+          "statement": "Results sent approximately 15-20 business days after the exam; not discussed by phone",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Results from your Notary Public Examination will be sent approximately 15-20 business days following the exam. Result information will not be discussed over the phone."
+        },
+        {
+          "label": "",
+          "statement": "Results are emailed or mailed 15-20 business days after the exam; contact CPS HR after 25 business days",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Secretary of State — Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "Results from your Notary Public Examination will be emailed (if you provided an email address on the upper right hand corner of your application) or mailed via United States Postal Service 15-20 business days following the examination."
+        },
+        {
+          "label": "",
+          "statement": "A passing exam result is valid for one year from the date of the exam",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Secretary of State — Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "Test results are valid for one year from the date of the examination."
+        },
+        {
+          "label": "",
+          "statement": "A candidate who fails and can retake before the current commission expires may still use the three-hour refresher certificate; letting the commission expire first requires the six-hour course again",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Secretary of State — Notary Public Frequently Asked Questions",
+          "sourceUrl": "https://www.sos.ca.gov/notary/faqs",
+          "sourceQuote": "If you failed the notary public exam, and you can take the exam again prior to the expiration date of your current notary public commission, the Proof of Completion certificate from the approved three-hour education course would still be valid."
+        },
+        {
+          "label": "",
+          "statement": "The $20 retake fee applies to applicants who failed their last exam, who must bring a copy of their printed fail letter",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — What to Bring",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/what-to-bring/",
+          "sourceQuote": "For candidates who have previously failed the exam and are retaking it, please bring a copy of your printed fail letter to accompany the $20 fee."
+        },
+        {
+          "label": "",
+          "statement": "Candidates may test only once per calendar month; a second same-month score is invalidated and its fee forfeited",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Candidates can test ONLY once per calendar month. If the exam is taken more than once in a calendar month, the second score will be invalid and any fees paid will be forfeited."
+        },
+        {
+          "label": "",
+          "statement": "Scaled score 0-100, 70 passes; not a percent of questions answered correctly",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Notary Exam Information",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/notary-exam-information/",
+          "sourceQuote": "Candidates who take the Notary Public Examination receive a scaled score that ranges from 0 to 100. A scaled score of at least 70 is required to pass the exam. A scaled score is NOT a percent score and cannot be calculated by dividing the number correct by the total number of questions on the examin"
+        },
+        {
+          "label": "",
+          "statement": "Giving or receiving assistance, unauthorized materials, or copying test content leads to disqualification, expulsion and possible legal action",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Security Procedures",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/security-procedures/",
+          "sourceQuote": "Any candidate seen giving or receiving assistance, found with unauthorized materials, or who violates any security regulations will be asked to turn in all examination materials and to leave the test center."
+        },
+        {
+          "label": "",
+          "statement": "Candidates may not talk or communicate with anyone but the proctor, and may not use books, notes or other aids",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Security Procedures",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/security-procedures/",
+          "sourceQuote": "You will not be permitted to talk nor communicate with anyone other than the proctor, nor may you use books, notes, or other aids."
+        },
+        {
+          "label": "",
+          "statement": "A candidate may only leave to use the restroom with the chief proctor's permission, and receives no extra time",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — Security Procedures",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/security-procedures/",
+          "sourceQuote": "Once you have been seated and the examination begins, you may leave the test center ONLY to use the restroom (limited to one candidate at a time) and only after obtaining permission from the Chief Proctor. However, you will not receive additional time to complete the examination."
+        },
+        {
+          "label": "",
+          "statement": "Exams are administered at established test centers throughout California, not remotely",
+          "source": "California Secretary of State",
+          "sourceTitle": "CPS HR Consulting — California Notary Exam (registration landing page)",
+          "sourceUrl": "https://cpshr.us/services/california-notary-exam-2/",
+          "sourceQuote": "The Notary Public Section has contracted with CPS HR Consulting to conduct its regularly scheduled examinations at established test centers throughout the state of California."
+        },
+        {
+          "label": "",
+          "statement": "The term of office of a notary public is for four years commencing with the date specified in the commission.",
+          "source": "California Legislature",
+          "sourceTitle": "California Government Code Section 8204 (Term of Office)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8204.",
+          "sourceQuote": "The term of office of a notary public is for four years commencing with the date specified in the commission."
+        }
+      ]
+    },
+    {
+      "group": "Fees",
+      "facts": [
+        {
+          "label": "",
+          "statement": "A duplicate notary commission certificate costs $10.00.",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Forms, Services, and Fees",
+          "sourceUrl": "https://www.sos.ca.gov/notary/forms",
+          "sourceQuote": "2. Duplicate Commission Certificate --$10.00"
+        },
+        {
+          "label": "Exam fee",
+          "statement": "$40",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Qualifications",
+          "sourceUrl": "https://www.sos.ca.gov/notary/qualifications",
+          "sourceQuote": "The $40.00 exam and application processing fee applies"
+        },
+        {
+          "label": "",
+          "statement": "For taking an acknowledgment or proof of a deed or other instrument, a notary may charge no more than $15 for each signature taken.",
+          "source": "California Legislature",
+          "sourceTitle": "California Government Code Section 8211 (Notary Fees)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8211.",
+          "sourceQuote": "For taking an acknowledgment or proof of a deed or other instrument, a notary may charge no more than $15 for each signature taken."
+        },
+        {
+          "label": "",
+          "statement": "For administering an oath or affirmation to one person and executing the jurat, including the seal, the maximum fee is $15.",
+          "source": "California Legislature",
+          "sourceTitle": "California Government Code Section 8211 (Notary Fees)",
+          "sourceUrl": "https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=GOV&sectionNum=8211.",
+          "sourceQuote": "For administering an oath or affirmation to one person and executing the jurat, including the seal, the maximum fee is $15."
+        },
+        {
+          "label": "",
+          "statement": "An applicant who must retake the written examination pays a $20.00 exam retake fee.",
+          "source": "California Secretary of State",
+          "sourceTitle": "Notary Public Forms, Services, and Fees",
+          "sourceUrl": "https://www.sos.ca.gov/notary/forms",
+          "sourceQuote": "Exam retake (Fee payable at exam site in the form of a check or money order only) ----$20.00"
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "In a California acknowledgment the notary certifies that the signer personally appeared on the date and in the county indicated, was identified by satisfactory evidence, and acknowledged executing the document; no oath is administered.",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Notary Public Handbook (January 2026 edition)",
+          "sourceUrl": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+          "sourceQuote": "In the certificate of acknowledgment, the notary public certifies: That the signer personally appeared before the notary public on the date indicated in the county indicated; To the identity of the signer; and That the signer acknowledged executing the document."
+        },
+        {
+          "label": "",
+          "statement": "A California notary must refuse to notarize a document that is incomplete, and cannot complete an acknowledgment or jurat unless the signer personally appears and is identified by satisfactory evidence.",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Notary Public Handbook (January 2026 edition)",
+          "sourceUrl": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+          "sourceQuote": "A notary public may not notarize a document that is incomplete. If presented with a document for notarization, which the notary public knows from the notary public's experience to be incomplete or is without doubt on its face incomplete, the notary public must refuse to notarize the document. (Gover"
+        },
+        {
+          "label": "",
+          "statement": "A California notary must identify the signer by satisfactory evidence: a listed identification document (current or issued within five years), or the oath of one credible witness personally known to the notary, or the oaths of two credible witnesses. Personal knowledge alone is not sufficient.",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Notary Public Handbook (January 2026 edition)",
+          "sourceUrl": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+          "sourceQuote": "Identity is established if the notary public is presented with satisfactory evidence of the signer's identity (Civil Code section 1185(a)). Satisfactory Evidence—\"Satisfactory Evidence\" means the absence of any information, evidence, or other circumstances which would lead a reasonable person to bel"
+        },
+        {
+          "label": "",
+          "statement": "A California notary's sequential journal records the date, time and type of each act, the character of the instrument, the signature of each person whose signature is notarized, and a statement of the satisfactory evidence relied on, including the identifying document's type, issuing agency, number and date.",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Notary Public Handbook (January 2026 edition)",
+          "sourceUrl": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+          "sourceQuote": "A notary public is required to keep one active sequential journal at a time of all acts performed as a notary public. […] The journal shall include the items shown below. (Government Code section 8206(a)) Date, time and type of each official act (e.g., acknowledgment, jurat). Character of every inst"
+        },
+        {
+          "label": "",
+          "statement": "In a California jurat, identified by the words \"Subscribed and sworn to (or affirmed)\", the signer personally appears, signs in the notary's presence, and the notary administers an oath or affirmation and certifies the signer's identity.",
+          "source": "California Secretary of State",
+          "sourceTitle": "California Notary Public Handbook (January 2026 edition)",
+          "sourceUrl": "https://notary.cdn.sos.ca.gov/forms/notary-handbook-current.pdf",
+          "sourceQuote": "The jurat is identified by the wording \"Subscribed and sworn to (or affirmed)\" contained in the form. In the jurat, the notary public certifies: That the signer personally appeared before the notary public on the date indicated and, in the county indicated; That the signer signed the document in the"
+        }
+      ]
+    }
+  ]
+}

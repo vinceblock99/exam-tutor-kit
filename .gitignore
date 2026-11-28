@@ -1,0 +1,3 @@
+progress/*
+!progress/TEMPLATE.md
+.DS_Store

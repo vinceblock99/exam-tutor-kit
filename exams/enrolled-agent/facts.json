@@ -1,0 +1,322 @@
+{
+  "exam": {
+    "slug": "enrolled-agent",
+    "name": "IRS Enrolled Agent Exam (Special Enrollment Examination)",
+    "shortName": "Enrolled Agent",
+    "officialSourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+    "glance": {
+      "passingScore": "Pass all three SEE parts within three years",
+      "governingBody": "Internal Revenue Service (IRS)",
+      "prerequisites": [
+        "Preparer Tax Identification Number (PTIN)"
+      ]
+    },
+    "bankSize": 152,
+    "categories": [
+      {
+        "name": "Part 1: Advising the Individual Taxpayer",
+        "questions": 7
+      },
+      {
+        "name": "Part 1: Deductions and Credits",
+        "questions": 10
+      },
+      {
+        "name": "Part 1: Income and Assets",
+        "questions": 10
+      },
+      {
+        "name": "Part 1: Preliminary Work with Taxpayer Data",
+        "questions": 8
+      },
+      {
+        "name": "Part 1: Specialized Returns for Individuals",
+        "questions": 7
+      },
+      {
+        "name": "Part 1: Taxation",
+        "questions": 9
+      },
+      {
+        "name": "Part 2: Business Entities and Considerations",
+        "questions": 18
+      },
+      {
+        "name": "Part 2: Business Tax Preparation",
+        "questions": 22
+      },
+      {
+        "name": "Part 2: Specialized Returns and Taxpayers",
+        "questions": 11
+      },
+      {
+        "name": "Part 3: Filing Process",
+        "questions": 8
+      },
+      {
+        "name": "Part 3: Practices and Procedures",
+        "questions": 15
+      },
+      {
+        "name": "Part 3: Representation before the IRS",
+        "questions": 15
+      },
+      {
+        "name": "Part 3: Specific Areas of Representation",
+        "questions": 12
+      }
+    ],
+    "links": {
+      "hub": "https://www.everyexamprep.com/exams/enrolled-agent",
+      "practiceTest": "https://www.everyexamprep.com/exams/enrolled-agent/practice-test",
+      "studyGuide": "https://www.everyexamprep.com/exams/enrolled-agent/study-guide",
+      "cheatSheet": "https://www.everyexamprep.com/exams/enrolled-agent/cheat-sheet"
+    }
+  },
+  "groups": [
+    {
+      "group": "Requirements and rules",
+      "facts": [
+        {
+          "label": "",
+          "statement": "CE must come from an IRS-approved continuing education provider",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Maintain Your Enrolled Agent Status — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/maintain-your-enrolled-agent-status",
+          "sourceQuote": "Use an IRS approved continuing education provider"
+        },
+        {
+          "label": "",
+          "statement": "EA status is earned by passing a three-part IRS test or through former IRS experience; it is the highest IRS credential",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Enrolled Agent Information — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information",
+          "sourceQuote": "An enrolled agent is a person who has earned the privilege of representing taxpayers before the Internal Revenue Service by either passing a three-part comprehensive IRS test covering individual and business tax returns, or through experience as a former IRS employee. Enrolled agent status is the hi"
+        },
+        {
+          "label": "",
+          "statement": "Enrollment is via Form 23 with fee, electronically on Pay.gov or by mail",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Apply for enrollment and pay enrollment fee electronically using Pay.gov Form 23 or by downloading Form 23, Application for Enrollment to Practice Before the Internal Revenue Service PDF and mailing the completed form and a check to the IRS."
+        },
+        {
+          "label": "",
+          "statement": "Certain former IRS employees are exempt from the exam",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Certain IRS employees , by virtue of past technical experience, are exempt from the exam requirement."
+        },
+        {
+          "label": "",
+          "statement": "EAs renew every three years, complete CE, and renew the PTIN annually",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Renew your status as an enrolled agent every three years Obtain continuing education Renew your PTIN annually"
+        },
+        {
+          "label": "",
+          "statement": "EAs have unlimited practice rights like attorneys and CPAs",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Enrolled Agent Information — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information",
+          "sourceQuote": "Enrolled agents, like attorneys and certified public accountants (CPAs), have unlimited practice rights. This means they are unrestricted as to which taxpayers they can represent, what types of tax matters they can handle, and which IRS offices they can represent clients before."
+        },
+        {
+          "label": "",
+          "statement": "A PTIN is the first step",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Obtain a preparer tax identification number (PTIN)"
+        },
+        {
+          "label": "",
+          "statement": "Renewal via Form 8554 (Pay.gov or paper), cycle by last SSN digit",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Maintain Your Enrolled Agent Status — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/maintain-your-enrolled-agent-status",
+          "sourceQuote": "Renewal cycle: Generally, every 3 years based on last digit of SSN. … Renew online using Pay.gov Form 8554 Renew on paper using Form 8554"
+        },
+        {
+          "label": "",
+          "statement": "A suitability check covers tax compliance and criminal background",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Pass a suitability check, which will include tax compliance to ensure that you have filed all necessary tax returns and there are no outstanding tax liabilities, and criminal background."
+        },
+        {
+          "label": "",
+          "statement": "2026 registration and scheduling run through PSI Services",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Registration and scheduling for the 2026 EA-SEE test cycle are now open. Candidates can register and schedule appointments through PSI Services."
+        },
+        {
+          "label": "",
+          "statement": "All three SEE parts must be passed within three years",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Achieve passing scores on all three parts of the SEE within three years."
+        }
+      ]
+    },
+    {
+      "group": "Numbers",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Minimum 16 hours per year, 2 of them ethics",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Maintain Your Enrolled Agent Status — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/maintain-your-enrolled-agent-status",
+          "sourceQuote": "Obtain a minimum of 16 hours per year (2 of which must be on ethics)"
+        },
+        {
+          "label": "",
+          "statement": "72 hours of CE every 3 years (66 qualifying + 6 ethics)",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Maintain Your Enrolled Agent Status — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/maintain-your-enrolled-agent-status",
+          "sourceQuote": "Obtain 72 hours (66 hours of qualifying CE and 6 hours of ethics) every three years based on your renewal cycle"
+        },
+        {
+          "label": "",
+          "statement": "3 years to pass all parts",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Achieve passing scores on all three parts of the SEE within three years."
+        }
+      ]
+    },
+    {
+      "group": "What is tested",
+      "facts": [
+        {
+          "label": "",
+          "statement": "Part 1 — Advising the Individual Taxpayer — 11 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Advising the Individual Taxpayer – 11 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 1 — Deductions and Credits — 17 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Deductions and Credits – 17 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 1 — Income and Assets — 17 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Income and Assets – 17 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 1 — Preliminary Work with Taxpayer Data — 14 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Preliminary Work with Taxpayer Data – 14 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 1 — Specialized Returns for Individuals — 11 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Specialized Returns for Individuals – 11 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 1 — Taxation — 15 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Taxation – 15 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 2 — Business Entities and Considerations — 30 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Business Entities and Considerations- 30 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 2 — Business Tax Preparation — 37 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Business Tax Preparation – 37 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 2 — Specialized Returns and Taxpayers — 18 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Specialized Returns and Taxpayers – 18 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 3 — Filing Process — 14 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Filing Process – 14 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 3 — Practices and Procedures — 26 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Practices and Procedures – 26 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 3 — Representation before the IRS — 25 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Representation before the IRS – 25 questions"
+        },
+        {
+          "label": "",
+          "statement": "Part 3 — Specific Areas of Representation — 20 questions",
+          "source": "PSI Services / Internal Revenue Service",
+          "sourceTitle": "IRS SEE — Candidate Information Bulletin (PSI)",
+          "sourceUrl": "https://test-takers.psigov.us/api/content/bulletin/12238",
+          "sourceQuote": "Specific Areas of Representation – 20 questions"
+        }
+      ]
+    },
+    {
+      "group": "Dates",
+      "facts": [
+        {
+          "label": "",
+          "statement": "2026-03-01: EA-SEE administered by PSI Services, no longer Prometric",
+          "source": "Internal Revenue Service (IRS)",
+          "sourceTitle": "Become an Enrolled Agent — IRS",
+          "sourceUrl": "https://www.irs.gov/tax-professionals/enrolled-agents/become-an-enrolled-agent",
+          "sourceQuote": "Effective March 1, 2026, the IRS Enrolled Agent Special Enrollment Exam (EA-SEE) is no longer developed and administered by Prometric, LLC. A new vendor, PSI Services, has been selected to develop and administer the exam."
+        }
+      ]
+    }
+  ]
+}
